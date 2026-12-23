@@ -1,5 +1,5 @@
 """Fetching, feed reading, number checks and Gemini calls. Standard library only."""
-import base64, datetime as dt, email.utils, html, json, os, re, time
+import base64, datetime as dt, email.utils, html, json, os, re, threading, time
 import concurrent.futures as cf
 import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
@@ -13,6 +13,21 @@ def get(url, timeout=30, data=None, headers=None):
     req = urllib.request.Request(url, data=data, headers={**UA, **(headers or {})})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
+
+
+def within(seconds, fn):
+    """Run fn with a hard wall-clock limit. A socket timeout alone misses replies that trickle in."""
+    box = {}
+    def run():
+        try: box["ok"] = fn()
+        except Exception as e: box["err"] = e
+    t = threading.Thread(target=run, daemon=True)
+    t.start(); t.join(seconds)
+    if t.is_alive():
+        raise TimeoutError(f"no complete reply in {seconds}s")
+    if "err" in box:
+        raise box["err"]
+    return box["ok"]
 
 
 def get_json(url, **k):
@@ -136,11 +151,11 @@ def gemini(models, prompt, schema, images=(), label="", lite=()):
     for rnd, group in enumerate((models, models, list(lite) or models, list(lite) or models)):
         for m in [x for x in group if x not in dead]:
             t0 = time.time()
-            if rnd < 2 and lite and t0 - start > 360:
+            if rnd < 2 and lite and t0 - start > 300:
                 break
             try:
-                r = json.loads(get(f"{API}/models/{m}:generateContent", 150, body,
-                                   {"Content-Type": "application/json", "x-goog-api-key": key}))
+                r = json.loads(within(150, lambda: get(f"{API}/models/{m}:generateContent", 145, body,
+                                                       {"Content-Type": "application/json", "x-goog-api-key": key})))
                 c = (r.get("candidates") or [{}])[0]
                 txt = "".join(p.get("text", "") for p in c.get("content", {}).get("parts", []) if not p.get("thought"))
                 out = json.loads(txt)

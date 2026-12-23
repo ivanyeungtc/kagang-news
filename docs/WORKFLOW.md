@@ -94,7 +94,7 @@ Page: https://ivanyeungtc.github.io/kagang-news/preview/ · Workflow: [`edition.
 | 18:38 | Update | Yes |
 | 20:22 | Gas, markets, weather and tides only | No |
 
-GitHub may start scheduled runs late. A full run takes about 10 to 25 minutes.
+GitHub may start scheduled runs late or skip them, so each time has backups: 07:52 and 08:37, 12:41 and 13:26, 19:11 and 19:56, and 20:53. A run does nothing if its slot is already built. `state.json` records the last build of each kind under `built`. A build between midnight and 05:00 still belongs to the day before. A full run takes about 10 to 25 minutes.
 
 ```mermaid
 flowchart TD
@@ -117,6 +117,10 @@ flowchart TD
 | `auto/build.py` | Runs everything |
 | `auto/corrections.json` | Corrections, as `[{"shown": "YYYY-MM-DD", "text": "..."}]` |
 | `preview/state.json` | Today's stories, incidents, restaurants, calendar and history |
+
+**Front page order:** impact first, but every 12 hours of age costs a story one impact step. Nothing over a day old leads the paper unless there is no newer story.
+
+**Checks:** the second Gemini pass covers stories, their analysis, the calendar, restaurants and cyber incidents. An incident is marked resolved only when a source says so. Code then compares figures with the sources, in digits and in Chinese numerals such as 三十萬 and 四成.
 
 **Limits:** the free Gemini tier allowed 20 requests a day for each model when tested on 2026-12-23. The builder rotates through seven models and falls back to lighter ones when they are busy. If Gemini writes nothing, the previous page stays online. If one group of tabs fails, the next run retries it.
 

@@ -6,10 +6,10 @@ data  refresh gas, markets, weather and tides only (no Gemini)
 import concurrent.futures as cf, datetime as dt, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import data as D
-from news import IMP, TABS, accept, order, verify, write_group
+from news import IMP, TABS, accept, verify, write_group
 from photos import add_photos
 from render import page, pins
-from util import CALLS, NOW, keep_supported, read_feeds, values, within
+from util import CALLS, NOW, keep_supported, places, read_feeds, values, within
 from util import unsupported
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -18,6 +18,18 @@ MODE = sys.argv[1] if len(sys.argv) > 1 else "full"
 TODAY = NOW.date().isoformat()
 LOG = []
 HK = dt.timezone(dt.timedelta(hours=8))
+
+
+# Vancouver start times. GitHub can start a scheduled run late or never, so edition.yml asks more than once
+# for each slot, and due() lets only the first run that arrives do the work.
+SLOTS = {"full": ("07:23", "12:08", "18:38"), "data": ("20:22",)}
+
+
+def due(built, mode, now=NOW):
+    """True if the latest slot for this mode has not been built yet."""
+    past = [d for n in (0, 1) for t in SLOTS[mode] if (d := dt.datetime.combine(now.date() - dt.timedelta(days=n), dt.time.fromisoformat(t), now.tzinfo)) <= now]
+    last = built.get(mode)
+    return not last or dt.datetime.fromisoformat(last) < max(past)
 
 
 def same(a, b):
@@ -97,7 +109,7 @@ def news(cfg, st):
         try:
             r = write_group(cfg, tabs, mine, st, TODAY)
             r["wrote"] = len(r["stories"])
-            verify(cfg, r, by_id, tabs, LOG)
+            verify(cfg, r, by_id, tabs, LOG, [x["name"] for x in st["incidents"]])
             return r
         except RuntimeError as e:
             LOG.append(str(e))
@@ -108,7 +120,7 @@ def news(cfg, st):
             failed += 1
             continue
         wrote = r["wrote"]
-        n = accept(r, by_id, st, TODAY, LOG)
+        n = accept(r, by_id, st, st["date"], LOG)
         print(f"{'+'.join(tabs)}: {len(mine)} items, {wrote} written, {len(r["stories"])} passed the check, {n} added")
         for c in r.get("comments", []):
             if c["tab"] in tabs and c["text"] and any(s["tab"] == c["tab"] for s in st["stories"]):
@@ -130,7 +142,7 @@ def news(cfg, st):
             day = x["pub"].astimezone(HK).date().isoformat()
             st["hsi"] = [o for o in st["hsi"] if o["d"] != day] + [{"d": day, "v": h["value"]}]
             st["hsi"] = sorted(st["hsi"], key=lambda o: o["d"])[-20:]
-        gone = {n for n in r.get("resolved", [])}
+        gone = {c["no"] for c in r.get("resolved", [])}
         if len(gone) <= 5:
             st["incidents"] = [x for n, x in enumerate(st["incidents"], 1) if n not in gone]
         for c in r.get("incidents", []):
@@ -177,14 +189,25 @@ def main():
     cfg = load(f"{HERE}/config.json")
     sp = f"{OUT}/state.json"
     st = load(sp if os.path.exists(sp) else f"{HERE}/seed.json")
-    for k, v in (("comments", {}), ("cache", {}), ("status", [])): st.setdefault(k, v)
+    for k, v in (("comments", {}), ("cache", {}), ("status", []), ("built", {})): st.setdefault(k, v)
+    if os.environ.get("SCHEDULED") and not due(st["built"], MODE):
+        print(f"The {MODE} build for this slot is already done. Nothing to do.")
+        return
     if MODE == "full":
-        if st["date"] != TODAY: new_day(st)
+        if st["date"] != TODAY and (NOW.hour >= 5 or not st["date"]): new_day(st)      # a build after midnight still belongs to the day before
         status = news(cfg, st)
         st["status"] = [[{k: f[k] for k in ("n", "t")}, len(i), er] for f, i, er in status]
         try: add_photos(cfg, st, OUT, LOG)
         except Exception as e: LOG.append(f"photos stopped: {str(e)[:160]}")
     status = [(f, [0] * n, er) for f, n, er in st["status"]]
+    st["built"][MODE] = NOW.isoformat(timespec="minutes")
+    for s in st["stories"]:
+        s.update({k: places(s[k]) for k in ("title", "summary", "why", "detail", "analysis")})
+    for w in st["watch"]:
+        w.update({k: places(w[k]) for k in ("title", "why")})
+    for f in st["food"]:
+        if f.get("text"): f["text"] = places(f["text"])
+    st["comments"] = {k: places(v) for k, v in st["comments"].items()}
     st["watch"] = [w for w in st["watch"] if w["d"] >= ago(5)]
     st["food"] = [f for f in st["food"] if f["last"] >= ago(14)][:24]
     st["incidents"] = [x for x in st["incidents"] if x["last"] >= ago(45)]

@@ -1,7 +1,7 @@
 """Fill the page template. All outside text is escaped here."""
 import datetime as dt, html, json, re, urllib.parse
 from util import NOW, TZ
-from news import IMP, TABS, order
+from news import IMP, TABS, age, order
 
 e = lambda t: html.escape(str(t or ""), quote=True)
 IL = {"h": "高影響", "m": "中影響", "l": "低影響"}
@@ -77,7 +77,8 @@ def article(s, today, arch):
 
 
 def latest(st, today):
-    o = sorted(st, key=lambda s: (-IMP[s["impact"]], -dt.datetime.fromisoformat(s["updated"] or s["pub"]).timestamp()))[:12]
+    o = sorted(st, key=age)
+    o = sorted(o[:12], key=lambda s: (-IMP[s["impact"]], age(s)))      # the 12 newest, most important first
     def li(s):
         t = "更新 " + clock(s["updated"], today) if s["updated"] else clock(s["pub"], today)
         return (f'<li data-imp="{s["impact"]}"><div class="meta"><time class="lt">{t}</time>・{TABS[s["tab"]]}・<b>{IL[s["impact"]]}</b>・{e(s["check"])}</div>'
@@ -148,7 +149,7 @@ def market(m, st):
 
 
 def lead(st, today, m, state):
-    o = order(st)
+    o = order([s for s in st if age(s) <= 24]) or order(st)      # nothing over a day old leads the paper
     if not o:
         return f'<div class="lead"><div><h2>今期未有新聞</h2></div><aside class="box">{market(m, state)}</aside></div>'
     pic = [s for s in o[:6] if s["photo"] and s["impact"] == o[0]["impact"]]

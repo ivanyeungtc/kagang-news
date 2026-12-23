@@ -5,6 +5,11 @@ Dates are Vancouver time. Entries before 2026-12-22 come from the schedule instr
 ## 2026-12-23
 
 - Added the GitHub edition as a preview. It collects news, writes with Gemini, checks stories, finds photos and publishes without Claude.
+- GitHub did not start the first scheduled run at 07:23, so that edition was started by hand. Added backup start times.
+- Newer stories now rise on the front page, and a build after midnight no longer counts as the next day's edition.
+- Figures written in Chinese numerals are now checked against the sources.
+- Gave the writer and the checker one definition of 高影響, clearer Cantonese examples, and no required 「對你嘅影響」 when there is none.
+- The second check now also covers analysis, calendar, restaurants and incidents.
 
 ## 2026-12-22
 

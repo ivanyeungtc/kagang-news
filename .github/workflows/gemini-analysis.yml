@@ -1,0 +1,48 @@
+name: Gemini analysis
+
+# Runs after each 加港晨報 push, reads index.html and rewrites gemini.html.
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - .github/scripts/gemini_analysis.py
+      - .github/workflows/gemini-analysis.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: gemini-analysis
+  cancel-in-progress: false
+
+jobs:
+  analyse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Write gemini.html
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Optional: set a repository variable GEMINI_MODEL to choose a model.
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python3 .github/scripts/gemini_analysis.py
+
+      - name: Commit and rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add gemini.html
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Gemini analysis"
+          git push || { git pull --rebase origin main && git push; }
+          # A push made with the built-in token does not rebuild a branch-based Pages site.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

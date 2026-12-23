@@ -120,7 +120,8 @@ API = os.environ.get("GEMINI_API_BASE", "https://generativelanguage.googleapis.c
 CALLS = []
 
 
-def gemini(models, prompt, schema, images=(), label=""):
+def gemini(models, prompt, schema, images=(), label="", lite=()):
+    """Try the strong models twice, with a pause, before settling for the lite ones."""
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         raise SystemExit("The repository secret GEMINI_API_KEY is missing or empty.")
@@ -131,11 +132,12 @@ def gemini(models, prompt, schema, images=(), label=""):
                        "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema,
                                             "maxOutputTokens": 60000}}).encode()
     last = ""
-    for rnd in range(2):
-        for m in models:
+    dead = set()
+    for rnd, group in enumerate((models, models, list(lite) or models, list(lite) or models)):
+        for m in [x for x in group if x not in dead]:
             t0 = time.time()
             try:
-                r = json.loads(get(f"{API}/models/{m}:generateContent", 200, body,
+                r = json.loads(get(f"{API}/models/{m}:generateContent", 170, body,
                                    {"Content-Type": "application/json", "x-goog-api-key": key}))
                 c = (r.get("candidates") or [{}])[0]
                 txt = "".join(p.get("text", "") for p in c.get("content", {}).get("parts", []) if not p.get("thought"))
@@ -144,9 +146,12 @@ def gemini(models, prompt, schema, images=(), label=""):
                 print("gemini", CALLS[-1], "tokens", r.get("usageMetadata", {}).get("totalTokenCount"))
                 return out
             except urllib.error.HTTPError as e:
-                last = f"HTTP {e.code} {e.read()[:160]!r}"
+                msg = e.read().decode("utf8", "replace")
+                last = f"HTTP {e.code} " + re.sub(r"\s+", " ", msg)[40:200]
+                if e.code in (400, 403, 404) or (e.code == 429 and "PerDay" in msg):
+                    dead.add(m)
             except (ValueError, OSError) as e:
                 last = str(e)[:160]
             print(f"gemini {label}: {m} failed after {time.time() - t0:.0f}s: {last}")
-        time.sleep(40)
+        time.sleep(45 if rnd == 0 else 20)
     raise RuntimeError(f"Gemini failed for {label}: {last}")

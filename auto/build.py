@@ -6,7 +6,7 @@ data  refresh gas, markets, weather and tides only (no Gemini)
 import datetime as dt, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import data as D
-from news import IMP, TABS, accept, order, write_group
+from news import IMP, TABS, accept, order, verify, write_group
 from photos import add_photos
 from render import page, pins
 from util import CALLS, NOW, keep_supported, read_feeds, values
@@ -17,6 +17,14 @@ OUT = os.environ.get("OUT_DIR", "preview")
 MODE = sys.argv[1] if len(sys.argv) > 1 else "full"
 TODAY = NOW.date().isoformat()
 LOG = []
+HK = dt.timezone(dt.timedelta(hours=8))
+
+
+def same(a, b):
+    """Same business under slightly different names."""
+    f = lambda t: re.sub(r"[^a-z0-9]", "", re.sub(r"（.*|restaurant", "", t.lower()))
+    x, y = f(a), f(b)
+    return a in b or (len(min(x, y, key=len)) >= 3 and (x in y or y in x))
 
 
 def load(p): return json.load(open(p, encoding="utf-8"))
@@ -80,12 +88,14 @@ def news(cfg, st):
             continue
         try:
             r = write_group(cfg, tabs, mine, st, TODAY)
+            wrote = len(r["stories"])
+            verify(cfg, r, by_id, tabs, LOG)
         except RuntimeError as e:
             failed += 1; LOG.append(str(e)); continue
         n = accept(r, by_id, st, TODAY, LOG)
-        print(f"{'+'.join(tabs)}: {len(mine)} items, {len(r.get('stories', []))} written, {n} added")
+        print(f"{'+'.join(tabs)}: {len(mine)} items, {wrote} written, {len(r["stories"])} passed the check, {n} added")
         for c in r.get("comments", []):
-            if c["tab"] in tabs and c["text"]:
+            if c["tab"] in tabs and c["text"] and any(s["tab"] == c["tab"] for s in st["stories"]):
                 src = " ".join(s["title"] + s["summary"] + s["detail"] for s in st["stories"] if s["tab"] == c["tab"])
                 t = keep_supported(c["text"], values(src))[0]
                 if t: st["comments"][c["tab"]] = t
@@ -96,12 +106,12 @@ def news(cfg, st):
                 st["watch"].append({"d": w["date"], "t": w["time"] if re.fullmatch(r"\d\d:\d\d", w["time"] or "") else "", "z": w["hk"], "title": w["title"].rstrip("。"), "why": w["why"], "s": story_of.get(x["url"])})
         for f in r.get("food", []):
             x = by_id.get(f["item"])
-            if x and x["t"] == "food" and not any(f["name"].lower() in o["name"].lower() for o in st["food"]) and not unsupported(f["text"], values(x["title"] + x["text"])):
+            if x and x["t"] == "food" and not any(same(f["name"], o["name"]) for o in st["food"]) and not unsupported(f["text"], values(x["title"] + x["text"])):
                 st["food"].insert(0, {**{k: f[k] for k in ("name", "area", "address", "status", "cuisine", "text")}, "u": x["url"], "n": x["n"], "last": TODAY, "since": (x["pub"] or NOW).strftime("%m/%d")})
         h = r.get("hsi") or {}
         x = by_id.get(h.get("item"))
-        if h.get("found") and x and x["pub"] and 5000 < h["value"] < 90000 and any(abs(v - h["value"]) < 1.01 for v in values(x["title"] + " " + x["text"])) and re.search(r"收", x["title"] + x["text"]):
-            day = x["pub"].astimezone(dt.timezone(dt.timedelta(hours=8))).date().isoformat()
+        if h.get("found") and x and x["pub"] and 5000 < h["value"] < 90000 and any(abs(v - h["value"]) < 1.01 for v in values(x["title"] + " " + x["text"])) and re.search(r"收市|收報|全日", x["title"] + x["text"]) and x["pub"].astimezone(HK).hour >= 16:
+            day = x["pub"].astimezone(HK).date().isoformat()
             st["hsi"] = [o for o in st["hsi"] if o["d"] != day] + [{"d": day, "v": h["value"]}]
             st["hsi"] = sorted(st["hsi"], key=lambda o: o["d"])[-20:]
         gone = {n for n in r.get("resolved", [])}
@@ -109,7 +119,7 @@ def news(cfg, st):
             st["incidents"] = [x for n, x in enumerate(st["incidents"], 1) if n not in gone]
         for c in r.get("incidents", []):
             x = by_id.get(c["item"])
-            if not x or any(c["name"][:8].lower() in (o["name"] + o.get("label", "")).lower() for o in st["incidents"]):
+            if not x or any(c["name"][:8].lower() in (o["name"] + o.get("label", "")).lower() or same(c["name"], o.get("label") or o["name"]) for o in st["incidents"]):
                 continue
             o = {k: c[k] for k in ("name", "region", "what")} | {"u": x["url"], "n": x["n"], "since": TODAY, "last": TODAY, "s": story_of.get(x["url"])}
             try:
@@ -123,7 +133,7 @@ def news(cfg, st):
     if failed == len(cfg["groups"]):
         sys.exit("Gemini wrote nothing. The previous page is unchanged.\n" + "\n".join(LOG))
     if failed:      # let the next run retry the items of a failed group
-        bad = [g for g in cfg["groups"] if not any(c.startswith("+".join(g)) for c in CALLS)]
+        bad = [g for g in cfg["groups"] if not any(c.startswith("check " + "+".join(g)) for c in CALLS)]
         for x in items:
             if any(x["t"] in g for g in bad): seen.pop(x["url"], None)
     return status

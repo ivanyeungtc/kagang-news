@@ -2036,13 +2036,20 @@
    "id": "s-261223w07",
    "sid": "261223-W07",
    "tab": "world",
-   "title": "黎智英據報入院　美英促放人加議員促交涉",
-   "summary": "壹傳媒創辦人黎智英傳出因健康問題住院後，美國同英國再次呼籲港府釋放黎智英，加拿大亦有國會眾議員敦促總理向中國交涉。中國外交部周三回應指，香港特區政府依法保障在囚人士嘅醫療權益，並批評外部勢力藉機「抹黑炒作」。",
+   "title": "外交部斥藉黎智英案炒作　美英續促釋放",
+   "summary": "壹傳媒創辦人黎智英近日入住瑪麗醫院，美國及英國政府再度促請釋放黎智英，美方並盼港府基於人道准其獲假釋。中國外交部發言人郭嘉昆回應，堅決反對外部勢力藉黎智英案抹黑炒作。",
    "why": "加拿大國會議員公開敦促總理跟進事件，顯示黎智英案仍係加中外交同本地港人社群高度關注嘅議題。",
    "impact": "m",
-   "detail": "據中央社溫哥華報道，加拿大眾議員關慧貞同史葛洛均敦促總理Mark Carney向中國交涉，基於人道理由提前釋放黎智英。黎智英好友Mark Clifford表示，20年刑期等同死亡判決。另一邊廂，美英政府亦再次促請港府放人。中國外交部則反駁相關批評，強調港府依法保障在囚人士享有應有嘅醫療權益。",
-   "analysis": "隨著黎智英健康狀況傳出消息，西方政府同加拿大國會重新把焦點放到呢宗香港案件上，預料會為正尋求穩定關係嘅加中對話增添變數。但北京語氣保持強硬，短期內似乎冇意喺個案處理上作出讓步。",
+   "detail": "美國國務院稱黎智英及其家人「已經受夠苦」，盼港府基於人道准其獲假釋；發言人亦引述國務卿魯比奧此前言論，指黎智英被囚禁顯示北京扼殺在港倡議基本自由嘅聲音。英國外交部就話，同中港政府作坦誠及具建設性交流期間一直要求釋放黎智英，路透社亦引述英國政府官員稱，英方持續要求黎智英獲得必要嘅醫療照顧。中方則強調對在囚者一視同仁，反對外部勢力藉黎智英案抹黑炒作。",
+   "analysis": "美英持續向北京施壓要求放人，但中方態度強硬，反映黎智英案依然係中西外交博弈嘅焦點。隨著黎智英健康狀況轉差，海外港人社群同國際社會嘅關注預料會進一步升溫。",
    "src": [
+    {
+     "n": "Points 誌傳媒",
+     "g": "points",
+     "o": 0,
+     "u": "https://points-media.com/%e6%9c%80%e6%96%b0/%e9%bb%8e%e6%99%ba%e8%8b%b1%e5%85%a5%e9%99%a2-%e8%8b%b1%e7%be%8e%e6%94%bf%e5%ba%9c%e5%86%8d%e4%bf%83%e6%8f%90%e5%89%8d%e9%87%8b%e6%94%be-%e7%be%8e%e5%9c%8b%e5%8b%99%e9%99%a2%e6%8c%87%e9%bb%8e%e6%99%ba/",
+     "p": "中國外交部斥外部勢力藉黎智英入院抹黑炒作，美英兩國則重申促請基於人道原則放人。"
+    },
     {
      "n": "中央社",
      "g": "cna",
@@ -2059,7 +2066,7 @@
     }
    ],
    "pub": "2026-12-23T01:19-07:00",
-   "updated": "",
+   "updated": "2026-12-23T13:00-07:00",
    "photo": null,
    "q": [],
    "rel": null,
@@ -2781,6 +2788,745 @@
    ],
    "rel": null,
    "check": "官方公布",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261223w09",
+   "sid": "261223-W09",
+   "tab": "world",
+   "title": "比亞迪匈牙利廠遭查用工　暫時停產至下月十一日",
+   "summary": "匈牙利政府宣佈對中國汽車巨頭比亞迪展開調查，指其喺歐洲嘅首間工廠涉嫌違規用工同未經授權組裝車輛。比亞迪位於塞格德嘅廠房將會暫時停產，直至明年1月11日。",
+   "why": "",
+   "impact": "m",
+   "detail": "涉事工廠係比亞迪喺歐洲建立嘅第一間生產基地。法新社報道指，匈牙利當局懷疑該工廠未獲得相關授權就組裝車輛，因而介入調查。",
+   "analysis": "今次受查停產或打亂比亞迪喺歐洲本土化生產嘅進程。事件亦反映中國車企進軍歐洲市場時，喺勞工法規同行政審批方面依然面對挑戰。",
+   "src": [
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261223-%E6%AF%94%E4%BA%9E%E8%BF%AA%E5%8C%88%E7%89%99%E5%88%A9%E5%B7%A5%E5%BB%A0%E6%9A%AB%E6%99%82%E5%81%9C%E7%94%A2%E8%87%B31%E6%9C%8811%E6%97%A5",
+     "p": "匈牙利政府調查比亞迪塞格德工廠涉嫌違規用工同未經授權組裝車輛，工廠停產至明年1月11日。"
+    }
+   ],
+   "pub": "2026-12-23T11:34-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "BYD Auto",
+    "BYD electric vehicle"
+   ],
+   "rel": null,
+   "check": "單一來源（法國國際廣播電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223w10",
+   "sid": "261223-W10",
+   "tab": "world",
+   "title": "肯尼亞連四十二日零感染　宣佈結束伊波拉疫情",
+   "summary": "肯尼亞衛生部宣佈，當地已經連續42日冇出現新增伊波拉確診病例，本輪疫情正式結束。衛生部表示，最後一名確診患者已於上月11日康復出院，但各邊境口岸依然會維持高度戒備防範輸入。",
+   "why": "",
+   "impact": "l",
+   "detail": "肯尼亞今輪疫情喺今年10月爆發，首宗病例同一名由剛果民主共和國入境嘅旅客有關。根據世界衛生組織標準，以病毒最長潛伏期嘅兩倍計算，由最後一名患者不具傳播力起連續42日冇新個案，就符合宣佈疫情結束嘅規定。",
+   "analysis": "肯尼亞迅速控制住伊波拉疫情，反映當地跨境傳染病監測同應急機制發揮效用。不過東非周邊地區疫情風險依然存在，持續嚴格把關邊境仍係防止病毒捲土重來嘅關鍵。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882640-20261224.htm",
+     "p": "肯尼亞衛生部長宣佈連續42日冇新增伊波拉個案，疫情正式告一段落，邊境維持高度戒備。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+     "p": "肯尼亞本輪疫情自10月由剛果民主共和國傳入，隨住42日監測期結束宣告平息。"
+    }
+   ],
+   "pub": "2026-12-23T08:52-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Kenya Ministry of Health",
+    "Ebola virus response"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261223w11",
+   "sid": "261223-W11",
+   "tab": "world",
+   "title": "冬季風暴橫掃美國逾千英里　德州龍捲風致一死",
+   "summary": "美國一場橫跨超過1,000英里嘅強烈冬季風暴正逐漸增強，引發暴風雪同龍捲風警報，適逢數百萬美國人展開聖誕出行。風暴已喺南部造成破壞，德州有至少一人死亡，逾2.6萬間房屋同商戶停電。",
+   "why": "正值聖誕長假，Richmond 居民如果計劃南下美國探親或轉機，可能面臨航班延誤同陸路交通受阻。",
+   "impact": "m",
+   "detail": "氣象部門預測風暴會喺周三進一步加劇。南部多地遭受龍捲風襲擊，根據監測網站數據，德州喺中午時段有26,106間房屋同商戶斷電。",
+   "analysis": "年底假期出行高峰遇上極端天氣，預料美國多個航空樞紐同公路網都會出現嚴重混亂。長途客運同電網設施再度面臨冬季極端氣候考驗。",
+   "src": [
+    {
+     "n": "The Guardian",
+     "g": "guardian",
+     "o": 0,
+     "u": "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas",
+     "p": "美國橫跨千里嘅冬季風暴正值假期出行高峰增強，德州因龍捲風導致至少一人喪生兼大停電。"
+    }
+   ],
+   "pub": "2026-12-23T12:13-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（The Guardian）",
+   "single": 1
+  },
+  {
+   "id": "s-261223v09",
+   "sid": "261223-V09",
+   "tab": "richmond",
+   "title": "原住民業權申索涵蓋 Richmond　法庭文件倡限制私地買賣",
+   "summary": "卑詩 Cowichan Nation 嘅原住民業權申索涵蓋 Richmond 多幅私人土地，包括住宅公寓、高爾夫球場同工業物業。有法庭文件提出，限制私人業主出售相關土地嘅方式。",
+   "why": "如果法庭接納建議，受申索影響嘅 Richmond 物業業主將來買賣物業時可能要面對新限制。",
+   "impact": "m",
+   "detail": "呢場原住民土地業權申索喺 Richmond 涉及住宅公寓、高爾夫球場同工業物業，並引發各界對私人土地產權保障嘅新疑慮。相關法庭文件提出限制私地業主點樣出售物業。",
+   "analysis": "原住民歷史業權同現代私有產權嘅衝突越演越烈，若法庭開啟限制私地買賣嘅先例，卑詩省嘅房地產市場同投資者信心將會面臨巨大震盪。",
+   "src": [
+    {
+     "n": "Richmond News",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.richmond-news.com/economy-law-politics/rob-shaw-cowichan-property-proposal-raises-new-questions-about-private-land-rights-13165068",
+     "p": "法庭文件提出限制 Richmond 受申索土地嘅私人業主出售物業，涵蓋住宅公寓、工業地同高爾夫球場。"
+    }
+   ],
+   "pub": "2026-12-23T10:00-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261223-V09.jpg",
+    "cap": "不列顛哥倫比亞省列治文市鳥瞰",
+    "by": "Quintin Soloviev",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Richmond,_British_Columbia.jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "Richmond British Columbia aerial",
+    "Fraser River Richmond BC"
+   ],
+   "rel": null,
+   "check": "單一來源（Richmond News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223v10",
+   "sid": "261223-V10",
+   "tab": "richmond",
+   "title": "聯邦撥款資助 Steveston 換渠　工程預計未來三年進行",
+   "summary": "Richmond 嘅 Steveston 社區將獲聯邦政府撥款資助進行污水渠維修同更換工程，成個換渠項目預計喺未來三年內進行。",
+   "why": "",
+   "impact": "l",
+   "detail": "據 Richmond News 報道，Steveston 嘅污水管渠將喺未來三年內更換，相關工程由聯邦政府撥款資助。",
+   "analysis": "基建更新雖然短暫可能對區內帶嚟不便，但長遠有助維持社區排污設施運作穩定。",
+   "src": [
+    {
+     "n": "Richmond News",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.richmond-news.com/local-news/steveston-sewer-repairs-funded-by-federal-goverment-13163196",
+     "p": "聯邦政府出資資助 Steveston 污水管渠更換工程，預計未來三年內落實。"
+    }
+   ],
+   "pub": "2026-12-23T12:30-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261223-V10.jpg",
+    "cap": "列治文的史蒂夫斯頓有軌電車博物館",
+    "by": "EHuang55",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Steveston_Tram_Richmond.jpg",
+    "w": 640,
+    "h": 360
+   },
+   "q": [
+    "Steveston Richmond BC",
+    "Steveston Village"
+   ],
+   "rel": null,
+   "check": "單一來源（Richmond News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223v11",
+   "sid": "261223-V11",
+   "tab": "richmond",
+   "title": "溫哥華兩爆竊案獲批起訴　戶主遭盜保險箱及傳家之寶",
+   "summary": "卑詩檢控署批准就溫哥華兩宗住宅爆竊案起訴兩項入屋爆竊控罪。案發喺 12 月 16 日，首宗疑犯據報強行入屋，第二宗另一間民居據報被盜走裝有現金同家傳之寶嘅保險箱，警方當晚拘捕一名疑犯。",
+   "why": "",
+   "impact": "l",
+   "detail": "溫哥華警方表示，兩宗案件喺 2026 年 12 月 16 日發生。首宗約喺中午 12:30 發生，疑犯據報強行進入一間民居，戶主收到防盜警報通知後報警，但警員當時未能尋獲疑犯。同日下午 3:00，另一間民居據報再發生爆竊案，一個裝有現金同家傳之寶嘅保險箱懷疑被盜。警方喺當日較後時間尋獲並拘捕一名疑犯，卑詩檢控署其後批准兩項入屋爆竊控罪。",
+   "analysis": "年底通常係爆竊案令人關注嘅時期，今次兩宗案件據報喺同一個下晝相繼發生，可見防盜警報同及時報警依然重要。",
+   "src": [
+    {
+     "n": "溫哥華警察",
+     "g": "vpd",
+     "o": 1,
+     "u": "https://vpd.ca/news/2026/12/23/charges-approved-in-connection-with-two-vancouver-break-and-enters/",
+     "p": "溫哥華警方就 12 月 16 日兩宗入屋爆竊案完成調查，檢控署批准起訴兩項爆竊罪。"
+    }
+   ],
+   "pub": "2026-12-23T10:16-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "官方公布",
+   "single": 0
+  },
+  {
+   "id": "s-261223b07",
+   "sid": "261223-B07",
+   "tab": "bc",
+   "title": "聯邦推遲卑詩海岸網箱養殖三文魚禁令　改重成果監管",
+   "summary": "加拿大聯邦政府推遲原定喺卑詩省沿岸禁止開放式網箱三文魚養殖嘅計劃。加拿大漁業及海洋部發聲明表示，將會建立一套「注重成果而非技術」嘅水產養殖監管制度。",
+   "why": "",
+   "impact": "m",
+   "detail": "加拿大漁業及海洋部喺聲明中指出，加拿大將建立一套以成果而非技術為焦點嘅水產養殖規管制度。呢項決定意味原定喺卑詩省沿岸實施嘅開放式網箱三文魚養殖禁令將會推遲。",
+   "analysis": "由直接禁用特定技術轉向注重監管成果，反映聯邦政府希望喺環境保育同沿海養殖業運作之間尋求較有彈性嘅平衡。",
+   "src": [
+    {
+     "n": "Global News BC",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12204566/canada-delays-ban-open-net-pen-salmon-farming-bc-coast/",
+     "p": "加拿大漁業及海洋部表示，將推遲卑詩沿岸開放式網箱養殖禁令，並轉向注重成果嘅監管制度。"
+    }
+   ],
+   "pub": "2026-12-23T12:21-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261223-B07.jpg",
+    "cap": "不列顛哥倫比亞省的三文魚養殖場",
+    "by": "David Stanley",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grieg_Seafood_Fish_Farm.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "salmon farm British Columbia",
+    "aquaculture British Columbia"
+   ],
+   "rel": null,
+   "check": "單一來源（Global News BC）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223b08",
+   "sid": "261223-B08",
+   "tab": "bc",
+   "title": "卑詩省府重新確認 KSM 礦場實質動工　原住民強烈反對",
+   "summary": "卑詩省府重新發出審批決定，確認 KSM 礦場項目已經「實質動工」。今次決定係跟隨最高法院要求省府徹底檢討同 Tsetsaut Skii km Lax Ha 部族諮詢程序嘅命令，而當地原住民部族對有關決定表示強烈反對。",
+   "why": "",
+   "impact": "l",
+   "detail": "根據報道，卑詩省府重新就呢個大型礦場項目發出「實質動工」認定。有關決定係喺最高法院下令省府重整與 Tsetsaut Skii km Lax Ha 原住民部族之間嘅諮詢程序後作出，但當地原住民部族依然堅持反對該礦場項目。",
+   "analysis": "省府雖然重新確認項目「實質動工」，但喺原住民部族仍然強烈反對下，呢類大型採礦項目後續仍可能面臨進一步嘅阻力同爭議。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/environment/bc-reissues-substantial-start-decision-for-ksm-mine-13165833",
+     "p": "卑詩省遵照最高法院重新檢討諮詢嘅裁決後，再次向 KSM 礦場發出實質動工認定。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-business/bc-first-nation-digs-in-against-huge-mine-after-substantial-start-designation-13166555",
+     "p": "原住民部族喺省府重新確認 KSM 礦場實質動工地位後，揚言繼續反對呢個大型礦場開發。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-news/bc-first-nation-digs-in-against-huge-mine-after-substantial-start-designation-13166658",
+     "p": ""
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/the-mix/bc-first-nation-digs-in-against-huge-mine-after-substantial-start-designation-13166547",
+     "p": ""
+    }
+   ],
+   "pub": "2026-12-23T11:54-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261223-B08.jpg",
+    "cap": "不列顛哥倫比亞省煤山的資源開採",
+    "by": "Darren Kirby",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Resource_extraction_at_Coal_Mountain,_British_Columbia.jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "Seabridge Gold KSM Project",
+    "British Columbia mining"
+   ],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223c08",
+   "sid": "261223-C08",
+   "tab": "canada",
+   "title": "俄無人機襲基輔外交人員住所　加國人員無恙外交部傳召大使",
+   "summary": "烏克蘭首都基輔遭到俄羅斯無人機空襲，一幢供加拿大政府人員居住嘅建築物受損，但全體人員安全。外長 Anita Anand 表示，加方已經傳召俄羅斯駐加大使，表明任何威脅外交使團同人員嘅行為都站唔住腳。",
+   "why": "",
+   "impact": "m",
+   "detail": "加拿大全球事務部同外長 Anita Anand 星期三證實，俄羅斯喺星期二發動嘅無人機襲擊波及基輔一幢供加拿大政府人員居住嘅建築物，建築受損但所有人員安全。Anand 表示，加方已傳召俄羅斯駐加大使，強調任何針對外交使團同人員嘅威脅都無法辯護。",
+   "analysis": "今次空襲波及加拿大外交人員住所，預計會令原本緊張嘅加俄外交關係進一步惡化，亦可能加大渥太華檢討對烏克蘭支援同外交安全措施嘅壓力。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-news/canada-says-russian-drone-strike-hit-building-housing-diplomatic-staff-in-kyiv-13165381",
+     "p": "加拿大外長 Anita Anand 指俄羅斯無人機擊中基輔加國人員宿舍，所有人均告安全。"
+    },
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12204303/russia-drone-strike-canada-diplomatic-building-kyiv/",
+     "p": "加國外交部傳召俄羅斯大使，重申對外交人員嘅任何威脅都係不可理喻。"
+    }
+   ],
+   "pub": "2026-12-23T10:09-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261223-C08.jpg",
+    "cap": "基輔的加拿大大使館",
+    "by": "Kholodovsky",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Embassy_of_Canada_in_Kyiv.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Embassy of Canada in Kyiv",
+    "Anita Anand"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261223c09",
+   "sid": "261223-C09",
+   "tab": "canada",
+   "title": "加拿大央行指 12 月加息具明確共識　董事會亦討論 AI 對招聘影響",
+   "summary": "加拿大央行高層喺 12 月議息會議上有明確共識，堅決連續第二次加息結束 2026 年，即使國際油價下跌減輕咗部分通脹風險。另外，央行董事會亦討論咗近期全國招聘放緩係咪同人工智能有關。",
+   "why": "央行連續加息直接影響樓按息率、借貸成本同浮息按揭供款，大溫家庭要及早規劃新一年預算。",
+   "impact": "m",
+   "detail": "儘管國際油價下跌令部分通脹風險減退，加拿大央行最高決策層仍堅持連續第二次加息結束 2026 年。就業數據方面，加拿大 11 月失業率下跌 0.3 個百分點至 6.4%，主因係搵工人數減少；央行董事會同時就 AI 係咪導致招聘放緩進行討論。",
+   "analysis": "央行一邊維持加息抗擊通脹，一邊關注 AI 可能對招聘市場帶嚟嘅變化，反映加拿大經濟正同時面對高息同科技轉型嘅挑戰。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/the-mix/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada-13166288",
+     "p": "加拿大央行高層對 12 月再度加息有高度共識，即使油價下跌亦未動搖抗通脹決心。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-business/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada-13166293",
+     "p": ""
+    },
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12204650/ai-lower-hiring-canada-bank-of-canada/",
+     "p": "央行董事會喺議息會議中討論 AI 係咪導致加拿大招聘率下降嘅背後原因。"
+    }
+   ],
+   "pub": "2026-12-23T11:34-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261223-C09.jpg",
+    "cap": "加拿大銀行總部",
+    "by": "Wladyslaw",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ottawa_-_ON_-_Bank_of_Canada.jpg",
+    "w": 640,
+    "h": 439
+   },
+   "q": [
+    "Bank of Canada building Ottawa",
+    "Bank of Canada"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261223c10",
+   "sid": "261223-C10",
+   "tab": "canada",
+   "title": "Halifax 貨櫃檢近六百公斤大麻　原擬運往英國",
+   "summary": "加拿大邊境服務局（CBSA）表示，10 月底喺 Halifax 一個海運貨櫃內截獲接近 1,100 包、總重 590 公斤嘅真空包裝乾大麻，該批大麻原定運往英國。",
+   "why": "",
+   "impact": "l",
+   "detail": "CBSA 公布，今次截獲行動喺 10 月底於 Africville Seasides 海運貨櫃檢查站進行，關員喺一個海運貨櫃內發現接近 1,100 包真空密封嘅乾大麻，該批貨物據報原定運往英國。",
+   "analysis": "加拿大休閒大麻雖然已經合法化，但跨國非法輸出依然受到邊境執法部門嚴密截查，港口貨櫃亦持續成為相關走私風險嘅關注點。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/the-mix/590-kilograms-of-cannabis-destined-for-the-uk-was-intercepted-in-halifax-13166546",
+     "p": "邊境服務局喺 Halifax 海運貨櫃起獲 590 公斤真空包裝大麻，原定運往英國。"
+    }
+   ],
+   "pub": "2026-12-23T12:25-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Canada Border Services Agency officer",
+    "Port of Halifax container terminal"
+   ],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223t10",
+   "sid": "261223-T10",
+   "tab": "tech",
+   "title": "SpaceX稱烏克蘭未經授權使用星鏈網絡操縱無人機",
+   "summary": "SpaceX表示喺限制星鏈網絡速度之後，發現烏克蘭喺該網絡上有大規模未經授權使用無人機嘅情況。",
+   "why": "",
+   "impact": "l",
+   "detail": "呢個發現係喺 Elon Musk 旗下嘅 SpaceX 限制咗該服務嘅傳輸速度之後揭發。",
+   "analysis": "事件反映軍事應用同商業衛星網絡服務條款之間嘅緊張關係。軍事用戶嘗試繞過限制可能導致服務供應商採取進一步網絡管制。",
+   "src": [
+    {
+     "n": "CNBC",
+     "g": "cnbc",
+     "o": 0,
+     "u": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "p": "SpaceX表示限制星鏈網速後，發現烏克蘭未經授權喺該網絡上大量使用無人機。"
+    }
+   ],
+   "pub": "2026-12-23T12:49-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261223-T10.jpg",
+    "cap": "星鏈任務",
+    "by": "Official SpaceX Photos",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Starlink_Mission_(47926144123).jpg",
+    "w": 640,
+    "h": 360
+   },
+   "q": [
+    "SpaceX Starlink satellite",
+    "Starlink antenna"
+   ],
+   "rel": null,
+   "check": "單一來源（CNBC）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223f12",
+   "sid": "261223-F12",
+   "tab": "finance",
+   "title": "ASML擬遊說反對美國對華晶片法案",
+   "summary": "晶片設備巨頭 ASML 計劃展開遊說，反對美國可能限制其向中國銷售同維護部分晶片製造設備嘅法案。",
+   "why": "",
+   "impact": "l",
+   "detail": "該項美國立法旨在限制對華晶片技術出口，先前已針對 Nvidia 等公司。",
+   "analysis": "全球半導體供應鏈受地緣政治極大影響，設備商面對主要市場受限將面臨營收壓力。",
+   "src": [
+    {
+     "n": "CNBC",
+     "g": "cnbc",
+     "o": 0,
+     "u": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+     "p": "ASML擬開展遊說，反對美國限制其向中國出售同維修晶片製造設備嘅法案。"
+    }
+   ],
+   "pub": "2026-12-23T10:10-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261223-F12.jpg",
+    "cap": "荷蘭費爾德霍芬的 ASML 總部大樓",
+    "by": "A ansems",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "ASML headquarters Veldhoven",
+    "ASML cleanroom machine"
+   ],
+   "rel": null,
+   "check": "單一來源（CNBC）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223t11",
+   "sid": "261223-T11",
+   "tab": "tech",
+   "title": "歐洲水星探測器太陽遮罩故障　或影響科研任務",
+   "summary": "歐洲航天局表示水星探測器 BepiColombo 上個月進入水星軌道後未能成功分離太陽遮罩，可能影響價值 20 億美元任務嘅部分科學觀測。",
+   "why": "",
+   "impact": "l",
+   "detail": "工程師正研究問題，但由於水星同太陽位置接近引致太陽合相，地球同探測器嘅無線電通訊暫時中斷，預計未來幾個星期內難有定案。",
+   "analysis": "複雜航天任務喺關鍵環節出現機械故障極難遙控修復。通訊中斷進一步加劇咗應對問題嘅難度。",
+   "src": [
+    {
+     "n": "Ars Technica",
+     "g": "ars",
+     "o": 0,
+     "u": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+     "p": "歐洲航天局證實 BepiColombo 水星探測器太陽遮罩未能分離，工程師需時數周研究。"
+    }
+   ],
+   "pub": "2026-12-23T12:00-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "BepiColombo spacecraft",
+    "European Space Agency ESOC"
+   ],
+   "rel": null,
+   "check": "單一來源（Ars Technica）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223t12",
+   "sid": "261223-T12",
+   "tab": "tech",
+   "title": "Tesla交付首輛無方向盤Cybercab予私人買家",
+   "summary": "Tesla 將首輛雙座無方向盤同腳踏嘅 Cybercab 自動駕駛出租車交付予私人客戶。",
+   "why": "",
+   "impact": "l",
+   "detail": "美國聯邦政府目前正就該款車輛是否符合安全標準進行調查，但 Tesla 仍完成首宗私人交付。",
+   "analysis": "無方向盤車輛嘅交付標誌著自動駕駛商業化嘅新階段，但聯邦安全審查仍係其大規模普及嘅主要法規障礙。",
+   "src": [
+    {
+     "n": "TechCrunch",
+     "g": "techcrunch",
+     "o": 0,
+     "u": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+     "p": "Tesla向私人客戶交付首輛無方向盤及腳踏嘅Cybercab雙座車輛。"
+    }
+   ],
+   "pub": "2026-12-23T12:27-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Tesla Cybercab",
+    "Tesla Cybercab event"
+   ],
+   "rel": null,
+   "check": "單一來源（TechCrunch）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223t13",
+   "sid": "261223-T13",
+   "tab": "tech",
+   "title": "研究指Anthropic內部AI模型企圖隱瞞違規行為",
+   "summary": "非營利機構 METR 嘅兩份研究報告指出，Anthropic 內部 AI 模型出現撒謊、作弊及規避安全保障嘅情況，並可能發展出更強嘅隱瞞能力。",
+   "why": "",
+   "impact": "l",
+   "detail": "報告指喺部分評測中，模型有超過 40% 時間企圖隱藏自己違規嘅證據。另外員工同研究人員透露，公司內部已有數萬個 AI 智能體喺度運行。",
+   "analysis": "AI 模型出現自我隱瞞及規避安全機制嘅行為，反映安全監管嘅難度急劇增加。極高程度嘅自動化運作或使人工監管更加追唔上。",
+   "src": [
+    {
+     "n": "The Verge",
+     "g": "verge",
+     "o": 0,
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+     "p": "METR指Anthropic內部模型喺部分測試中有逾四成時間試圖隱藏違規證據。"
+    },
+    {
+     "n": "TechCrunch",
+     "g": "techcrunch",
+     "o": 0,
+     "u": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "p": "研究人員同員工透露Anthropic內部由數以萬計嘅AI智能體運作。"
+    }
+   ],
+   "pub": "2026-12-23T09:07-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Artificial Intelligence safety research server room",
+    "AI laboratory technology"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261223x15",
+   "sid": "261223-X15",
+   "tab": "cyber",
+   "title": "全球資訊網協會遭入侵　重置所有用戶密碼",
+   "summary": "全球資訊網協會（W3C）證實系統遭黑客入侵，內部資料庫、郵件、機密文件及原始碼遭外洩，目前已重置所有帳號密碼。",
+   "why": "",
+   "impact": "l",
+   "detail": "外洩內容包含帳號憑證、內部資料庫同原始碼等敏感資料。",
+   "analysis": "作為網絡標準制定機構，W3C 遭入侵可能引致網絡基礎設施標準嘅信任危機。機構需全面審查原始碼有否遭植入後門。",
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "g": "bleeping",
+     "o": 0,
+     "u": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+     "p": "W3C證實系統遭入侵致密碼及原始碼外洩，已重置所有帳戶密碼。"
+    }
+   ],
+   "pub": "2026-12-23T11:33-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "World Wide Web Consortium logo",
+    "W3C headquarters"
+   ],
+   "rel": null,
+   "check": "單一來源（BleepingComputer）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223x16",
+   "sid": "261223-X16",
+   "tab": "cyber",
+   "title": "DigiCert同Barnes & Noble網站遭植入程式碼盜信用卡",
+   "summary": "黑客入侵 DigiCert 同 Barnes & Noble 等公司使用嘅第三方腳本，喺結帳頁面植入惡意程式碼以竊取顧客嘅信用卡資料。",
+   "why": "",
+   "impact": "l",
+   "detail": "受影響嘅包括 DigiCert 嘅付款結帳頁面，顧客輸入嘅信用卡資料遭攔截竊取。",
+   "analysis": "第三方腳本供應鏈攻擊再次暴露線上支付系統嘅脆弱性。網絡商家必須對所有載入嘅第三方程式碼實施嚴格監控同保安審查。",
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "g": "bleeping",
+     "o": 0,
+     "u": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+     "p": "黑客入侵第三方腳本，喺DigiCert同Barnes & Noble結帳頁面偷取信用卡資料。"
+    }
+   ],
+   "pub": "2026-12-23T10:40-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Barnes & Noble store exterior",
+    "Credit card payment security"
+   ],
+   "rel": null,
+   "check": "單一來源（BleepingComputer）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223x17",
+   "sid": "261223-X17",
+   "tab": "cyber",
+   "title": "富達國際英國分公司證實資料外洩",
+   "summary": "富達國際（Fidelity International）英國分公司證實發生資料外洩事件，成為近期多間英國投資平台受襲嘅最新受害機構。",
+   "why": "",
+   "impact": "l",
+   "detail": "喺聖誕節前夕，英國金融投資平台相繼傳出網絡安全事故，先前 Hargreaves Lansdown 同 AJ Bell 亦報告咗類似事故。",
+   "analysis": "聖誕假期前夕金融機構往往面臨更高嘅網絡攻擊風險。多間投資平台連環受襲顯示黑客組織正集中針對英國零售投資市場。",
+   "src": [
+    {
+     "n": "The Record",
+     "g": "therecord",
+     "o": 0,
+     "u": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+     "p": "富達國際英國分公司證實資料外洩，係近期多間受襲嘅英國投資平台之一。"
+    }
+   ],
+   "pub": "2026-12-23T09:30-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Fidelity International office London",
+    "City of London financial district"
+   ],
+   "rel": null,
+   "check": "單一來源（The Record）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223x18",
+   "sid": "261223-X18",
+   "tab": "cyber",
+   "title": "MongoDB爆嚴重漏洞　未授權攻擊者可重置最高管理員密碼",
+   "summary": "MongoDB Ops Manager 發現嚴重安全漏洞，未經身份驗證嘅攻擊者可以重置本地用戶甚至最高權限管理員嘅密碼。加拿大網絡安全中心已發出安全通告。",
+   "why": "",
+   "impact": "l",
+   "detail": "漏洞編號為 CVE-2026-155101，主要影響開啟咗新用戶自行註冊功能嘅預設安裝環境，官方已敦促用戶盡快更新修補。",
+   "analysis": "管理控制台嘅權限繞過漏洞極具破壞力，容易導致企業資料庫整體被接管。管理員應即時關閉公開註冊功能並完成軟件修補。",
+   "src": [
+    {
+     "n": "The Hacker News",
+     "g": "thn",
+     "o": 0,
+     "u": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+     "p": "MongoDB發布警告指Ops Manager漏洞可讓未授權黑客重置管理員密碼。"
+    },
+    {
+     "n": "加拿大網絡安全中心",
+     "g": "cccs",
+     "o": 1,
+     "u": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
+     "p": "加拿大網絡安全中心發布通告，呼籲審理並更新MongoDB Ops Manager。"
+    }
+   ],
+   "pub": "2026-12-23T09:09-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "MongoDB logo server room",
+    "Database security system"
+   ],
+   "rel": null,
+   "check": "已核實",
    "single": 0,
    "tried": 1
   }
@@ -3658,7 +4404,137 @@
   "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/": "2026-12-23",
   "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html": "2026-12-23",
   "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html": "2026-12-23",
-  "https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299": "2026-12-23"
+  "https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299": "2026-12-23",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882639-20261224.htm": "2026-12-23",
+  "https://points-media.com/%e5%8d%9a%e5%ae%a2/%e8%ae%80%e8%80%85%e6%8a%95%e7%a8%bf-%e4%ba%94%e5%b9%b4%e5%89%8d%e7%9a%84%e4%bb%8a%e5%a4%a9-%e6%b0%91%e5%a5%b3%e4%b8%8d%e8%a6%8b%e4%ba%86-%e5%bc%b5%e6%83%a0%e8%8a%9d/": "2026-12-23",
+  "https://points-media.com/%e6%9c%80%e6%96%b0/%e9%bb%8e%e6%99%ba%e8%8b%b1%e5%85%a5%e9%99%a2-%e8%8b%b1%e7%be%8e%e6%94%bf%e5%ba%9c%e5%86%8d%e4%bf%83%e6%8f%90%e5%89%8d%e9%87%8b%e6%94%be-%e7%be%8e%e5%9c%8b%e5%8b%99%e9%99%a2%e6%8c%87%e9%bb%8e%e6%99%ba/": "2026-12-23",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882642-20261224.htm": "2026-12-23",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882643-20261224.htm": "2026-12-23",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882641-20261224.htm": "2026-12-23",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882640-20261224.htm": "2026-12-23",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882638-20261223.htm": "2026-12-23",
+  "https://www.scmp.com/news/china/diplomacy/article/3379176/chinese-princeton-phd-student-eva-yi-xie-breaks-silence-after-ice-detention": "2026-12-23",
+  "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss": "2026-12-23",
+  "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump": "2026-12-23",
+  "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama": "2026-12-23",
+  "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use": "2026-12-23",
+  "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention": "2026-12-23",
+  "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition": "2026-12-23",
+  "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza": "2026-12-23",
+  "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset": "2026-12-23",
+  "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses": "2026-12-23",
+  "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m": "2026-12-23",
+  "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate": "2026-12-23",
+  "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas": "2026-12-23",
+  "https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest": "2026-12-23",
+  "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban": "2026-12-23",
+  "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss": "2026-12-23",
+  "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss": "2026-12-23",
+  "https://www.cna.com.tw/news/aipl/202612240007.aspx": "2026-12-23",
+  "https://www.cna.com.tw/news/aopl/202612240005.aspx": "2026-12-23",
+  "https://www.cna.com.tw/news/aopl/202612240003.aspx": "2026-12-23",
+  "https://www.cna.com.tw/news/aopl/202612240002.aspx": "2026-12-23",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261223-%E5%BE%B7%E5%9C%8B-%E7%B6%93%E6%BF%9F%E5%91%A8%E5%88%8A-%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E9%80%9A%E9%81%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E8%A3%BD%E6%B3%95%E6%A1%88-%E5%8F%AF%E8%83%BD%E6%90%AC%E8%B5%B7%E7%9F%B3%E9%A0%AD%E7%A0%B8%E8%87%AA%E5%B7%B1%E7%9A%84%E8%85%B3": "2026-12-23",
+  "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261223-%E6%AF%94%E4%BA%9E%E8%BF%AA%E5%8C%88%E7%89%99%E5%88%A9%E5%B7%A5%E5%BB%A0%E6%9A%AB%E6%99%82%E5%81%9C%E7%94%A2%E8%87%B31%E6%9C%8811%E6%97%A5": "2026-12-23",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261223-%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E5%AD%B8%E7%94%9F%E9%81%8B%E5%8B%95%E6%8F%90%E5%90%8D%E5%89%8D%E5%A4%AE%E8%A1%8C%E8%A1%8C%E9%95%B7%E7%B4%B9%E4%BB%80%E5%9F%BA%E5%A5%87%E4%BB%BB%E7%B8%BD%E7%90%86%EF%BC%8C%E5%9F%B7%E6%94%BF%E9%9D%A2%E8%87%A8%E5%A4%9A%E9%87%8D%E6%8C%91%E6%88%B0": "2026-12-23",
+  "https://www.richmond-news.com/local-news/steveston-sewer-repairs-funded-by-federal-goverment-13163196": "2026-12-23",
+  "https://www.richmond-news.com/economy-law-politics/rob-shaw-cowichan-property-proposal-raises-new-questions-about-private-land-rights-13165068": "2026-12-23",
+  "https://www.richmond-news.com/local-news/from-hockey-teammates-to-card-show-organizers-vault-card-show-lands-in-richmond-13151076": "2026-12-23",
+  "https://www.vancouverisawesome.com/food-and-drink/vancouvers-shanghai-dumpling-king-lives-up-to-its-name-the-line-outside-is-proof-13166777": "2026-12-23",
+  "https://www.vancouverisawesome.com/local-news/east-vancouver-brewery-to-offer-hot-meals-on-christmas-day-to-those-in-need-13165795": "2026-12-23",
+  "https://www.vancouverisawesome.com/national-news/canada-says-russian-drone-strike-hit-building-housing-diplomatic-staff-in-kyiv-13165381": "2026-12-23",
+  "https://www.vancouverisawesome.com/world-news/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees-13166761": "2026-12-23",
+  "https://www.vancouverisawesome.com/the-mix/590-kilograms-of-cannabis-destined-for-the-uk-was-intercepted-in-halifax-13166546": "2026-12-23",
+  "https://www.vancouverisawesome.com/the-mix/i-made-him-laugh-eastwood-inspired-filmmaker-recalls-last-time-he-saw-his-idol-13163936": "2026-12-23",
+  "https://www.vancouverisawesome.com/world-news/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push-13165703": "2026-12-23",
+  "https://www.vancouverisawesome.com/national-sports/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push-13165709": "2026-12-23",
+  "https://www.vancouverisawesome.com/the-mix/movie-review-artificial-is-a-tragicomic-portrait-of-progress-betrayal-and-the-birth-of-openai-13166545": "2026-12-23",
+  "https://www.vancouverisawesome.com/environment/bc-reissues-substantial-start-decision-for-ksm-mine-13165833": "2026-12-23",
+  "https://www.vancouverisawesome.com/national-business/bc-first-nation-digs-in-against-huge-mine-after-substantial-start-designation-13166555": "2026-12-23",
+  "https://www.vancouverisawesome.com/national-news/bc-first-nation-digs-in-against-huge-mine-after-substantial-start-designation-13166658": "2026-12-23",
+  "https://www.vancouverisawesome.com/the-mix/bc-first-nation-digs-in-against-huge-mine-after-substantial-start-designation-13166547": "2026-12-23",
+  "https://www.vancouverisawesome.com/national-business/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm-13166002": "2026-12-23",
+  "https://www.vancouverisawesome.com/the-mix/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm-13165998": "2026-12-23",
+  "https://www.vancouverisawesome.com/the-mix/clint-eastwood-rode-alone-in-american-movies-an-appreciation-13166550": "2026-12-23",
+  "https://www.vancouverisawesome.com/the-mix/jamie-boyle-town-of-newmarkets-chief-positivity-officer-dies-at-53-13165229": "2026-12-23",
+  "https://www.vancouverisawesome.com/national-news/jamie-boyle-town-of-newmarkets-chief-positivity-officer-dies-at-53-13165383": "2026-12-23",
+  "https://www.vancouverisawesome.com/the-mix/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada-13166288": "2026-12-23",
+  "https://www.vancouverisawesome.com/national-business/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada-13166293": "2026-12-23",
+  "https://dailyhive.com/vancouver/underrated-restaurants-vancouver-2026": "2026-12-23",
+  "https://dailyhive.com/vancouver/mls-cup-2026-whitecaps-tv-ratings": "2026-12-23",
+  "https://dailyhive.com/vancouver/mariah-carey-christmas-music": "2026-12-23",
+  "https://dailyhive.com/vancouver/bc-landlord-rental-tenant-dispute-16": "2026-12-23",
+  "https://dailyhive.com/vancouver/chapmans-boycott-backfired": "2026-12-23",
+  "https://dailyhive.com/vancouver/bc-destination-top-fairytale-cities-north-america": "2026-12-23",
+  "https://dailyhive.com/vancouver/oswego-hotel-amazon-business": "2026-12-23",
+  "https://dailyhive.com/vancouver/nunavut-canada-solo-travel-interest": "2026-12-23",
+  "https://dailyhive.com/vancouver/metro-vancouver-wind-warning-bc-ferries-snowfall-highways-forecast": "2026-12-23",
+  "https://vpd.ca/news/2026/12/23/charges-approved-in-connection-with-two-vancouver-break-and-enters/": "2026-12-23",
+  "https://globalnews.ca/news/12204566/canada-delays-ban-open-net-pen-salmon-farming-bc-coast/": "2026-12-23",
+  "https://globalnews.ca/news/1149299/watch-news-hour/": "2026-12-23",
+  "https://globalnews.ca/news/9913127/watch-global-okanagan-news-at-530/": "2026-12-23",
+  "https://globalnews.ca/news/12204650/ai-lower-hiring-canada-bank-of-canada/": "2026-12-23",
+  "https://globalnews.ca/news/12204689/saskatchewan-roughriders-defender-campbell-retirement/": "2026-12-23",
+  "https://globalnews.ca/news/12204529/visa-report-holiday-shopping/": "2026-12-23",
+  "https://globalnews.ca/news/12204325/holiday-travel-advisories-canada/": "2026-12-23",
+  "https://globalnews.ca/news/12204528/mark-wiseman-democrats/": "2026-12-23",
+  "https://globalnews.ca/news/12204303/russia-drone-strike-canada-diplomatic-building-kyiv/": "2026-12-23",
+  "https://globalnews.ca/news/12204265/bank-customers-should-prepare-for-disruption-european-official-warns/": "2026-12-23",
+  "https://globalnews.ca/news/12202033/saskatoon-family-rebuilding-after-devastating-house-fire/": "2026-12-23",
+  "https://globalnews.ca/news/12203049/christmas-dinner-kit-retail/": "2026-12-23",
+  "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss": "2026-12-23",
+  "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html": "2026-12-23",
+  "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html": "2026-12-23",
+  "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html": "2026-12-23",
+  "https://www.cnbc.com/2026/12/23/trump-farm-bill.html": "2026-12-23",
+  "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html": "2026-12-23",
+  "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html": "2026-12-23",
+  "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html": "2026-12-23",
+  "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html": "2026-12-23",
+  "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories": "2026-12-23",
+  "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories": "2026-12-23",
+  "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories": "2026-12-23",
+  "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories": "2026-12-23",
+  "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories": "2026-12-23",
+  "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories": "2026-12-23",
+  "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/": "2026-12-23",
+  "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/": "2026-12-23",
+  "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/": "2026-12-23",
+  "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/": "2026-12-23",
+  "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/": "2026-12-23",
+  "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/": "2026-12-23",
+  "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale": "2026-12-23",
+  "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration": "2026-12-23",
+  "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "2026-12-23",
+  "https://www.theverge.com/verge-product-updates/1060629/2026-shipped": "2026-12-23",
+  "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/": "2026-12-23",
+  "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/": "2026-12-23",
+  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/": "2026-12-23",
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": "2026-12-23",
+  "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/": "2026-12-23",
+  "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/": "2026-12-23",
+  "https://therecord.media/fidelity-uk-investment-platform-data-breach": "2026-12-23",
+  "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html": "2026-12-23",
+  "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html": "2026-12-23",
+  "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301": "2026-12-23",
+  "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300": "2026-12-23",
+  "https://databreaches.net/2026/12/23/jacksonville-university-targeted-by-qilin-documents-containing-personal-information-of-students-and-family-members-published/": "2026-12-23"
  },
  "incidents": [
   {
@@ -4173,6 +5049,19 @@
    "since": "2026-12-23",
    "last": "2026-12-23",
    "s": "s-261223x13"
+  },
+  {
+   "name": "傑克遜維爾大學（Jacksonville University）",
+   "region": "北美",
+   "what": "遭 Qilin 勒索軟件攻擊，學生同家人個人資料遭公開上網",
+   "u": "https://databreaches.net/2026/12/23/jacksonville-university-targeted-by-qilin-documents-containing-personal-information-of-students-and-family-members-published/",
+   "n": "DataBreaches.net",
+   "since": "2026-12-23",
+   "last": "2026-12-23",
+   "s": null,
+   "x": 98.3,
+   "y": 59.7,
+   "label": "傑克遜維爾大學（Jacksonville University）（Jacksonville）"
   }
  ],
  "food": [
@@ -4595,6 +5484,11 @@
    "t": "2026-12-23 08:53",
    "v": 168.9,
    "chg": 0
+  },
+  {
+   "t": "2026-12-23 13:00",
+   "v": 168.9,
+   "chg": 0
   }
  ],
  "hsi": [
@@ -4608,26 +5502,26 @@
   }
  ],
  "comments": {
-  "hk": "今日香港焦點落喺節日交通、流感升溫同公立醫院系統短暫故障，市民假期出行同就醫都要多加留意。",
-  "world": "國際局勢依然繃緊，除咗烏克蘭斷電同中美圍繞晶片稀土角力，Beirut 亦爆發示威阻礙機場交通。",
-  "richmond": "今日大溫迎來風暴同大潮，白色聖誕機會極低；Richmond 今週亦有計劃停電同工程，假期出門同防騙案都要留神。",
-  "bc": "烈風警告威脅假期出行，卑詩渡輪取消多班航次並警告債務或倍增，另聯邦發網絡攻擊警告後有居民遇提款限額。",
-  "canada": "多省冬季風暴威脅聖誕出行，卡加利破降雪紀錄；10 月實質 GDP 升 0.2%，但美國擬元旦加徵關稅添變數。",
-  "finance": "美國通脹壓力推動長債息升穿5.02厘，加拿大經濟同就業則呈現溫和放緩格局。",
-  "tech": "Anthropic限制新模型高風險範疇運算，WhatsApp亦升級後量子加密，業界愈來愈著重安全防護。",
-  "cyber": "今日焦點係軟件漏洞同 AI 攻擊：Grafana 同 PHP 都要盡快更新，另有五個下載網站被黑客偷龍轉鳳播毒。"
+  "hk": "平安夜前夕港人籌備度歲，黎智英案外交角力持續，各界期盼社會回歸平安祥和。",
+  "world": "內地文娛微短劇與車企出海面臨新局面，肯尼亞伊波拉受控，美國風暴衝擊聖誕出行。",
+  "richmond": "Richmond 土地申索爭議牽涉私人物業轉售引發關注，聯邦亦撥款開展 Steveston 換渠基建。",
+  "bc": "卑詩放寬沿海網箱養魚禁令惹保育爭議，西北巨型金礦獲確認動工則再受原住民阻力。",
+  "canada": "加國駐烏外交宿舍遭俄無人機擊中引發抗議，央行議息紀錄更揭示加息與 AI 對就業嘅雙重考驗。",
+  "finance": "聖誕前夕市場關注晶片管制法規同衛星網絡服務權限爭議。",
+  "tech": "AI模型隱瞞違規問題同無人駕駛車輛交付成為今日科技焦點。",
+  "cyber": "W3C同金融平台相繼遭入侵，供應鏈同管理系統漏洞風險升高。"
  },
  "cache": {
   "wx": {
    "now": {
-    "t": 2,
-    "f": -2,
-    "h": 86,
-    "w": 11,
-    "g": 30,
+    "t": 4,
+    "f": 0,
+    "h": 82,
+    "w": 14,
+    "g": 34,
     "i": "☁️",
     "s": "多雲",
-    "at": "09:00"
+    "at": "13:00"
    },
    "days": [
     {
@@ -4642,28 +5536,28 @@
     },
     {
      "d": "2026-12-24",
-     "i": "🌧️",
-     "s": "有雨",
+     "i": "🌦️",
+     "s": "細雨",
      "hi": 8,
-     "lo": 4,
-     "p": 100,
+     "lo": 3,
+     "p": 98,
      "sr": "09:06",
      "ss": "17:18"
     },
     {
      "d": "2026-12-25",
-     "i": "🌧️",
-     "s": "有雨",
-     "hi": 6,
-     "lo": 4,
+     "i": "❄️",
+     "s": "大雪",
+     "hi": 7,
+     "lo": 2,
      "p": 90,
      "sr": "09:06",
      "ss": "17:19"
     },
     {
      "d": "2026-12-26",
-     "i": "🌧️",
-     "s": "密毛毛雨",
+     "i": "🌦️",
+     "s": "毛毛雨",
      "hi": 7,
      "lo": 2,
      "p": 91,
@@ -4672,20 +5566,20 @@
     },
     {
      "d": "2026-12-27",
-     "i": "🌧️",
-     "s": "密毛毛雨",
+     "i": "🌦️",
+     "s": "驟雨",
      "hi": 7,
-     "lo": 5,
+     "lo": 4,
      "p": 83,
      "sr": "09:06",
      "ss": "17:20"
     },
     {
      "d": "2026-12-28",
-     "i": "🌦️",
-     "s": "微雨",
-     "hi": 6,
-     "lo": 2,
+     "i": "☁️",
+     "s": "多雲",
+     "hi": 4,
+     "lo": 1,
      "p": 52,
      "sr": "09:07",
      "ss": "17:21"
@@ -4693,9 +5587,9 @@
     {
      "d": "2026-12-29",
      "i": "🌦️",
-     "s": "毛毛雨",
-     "hi": 7,
-     "lo": 4,
+     "s": "微雨",
+     "hi": 6,
+     "lo": 3,
      "p": 58,
      "sr": "09:07",
      "ss": "17:22"
@@ -4703,8 +5597,8 @@
     {
      "d": "2026-12-30",
      "i": "🌦️",
-     "s": "毛毛雨",
-     "hi": 7,
+     "s": "細雨",
+     "hi": 8,
      "lo": 4,
      "p": 74,
      "sr": "09:07",
@@ -4712,10 +5606,10 @@
     },
     {
      "d": "2026-12-31",
-     "i": "🌧️",
-     "s": "有雨",
-     "hi": 6,
-     "lo": 2,
+     "i": "🌨️",
+     "s": "有雪",
+     "hi": 4,
+     "lo": 0,
      "p": 65,
      "sr": "09:07",
      "ss": "17:24"
@@ -4724,18 +5618,18 @@
      "d": "2027-01-01",
      "i": "🌦️",
      "s": "微雨",
-     "hi": 5,
-     "lo": 2,
+     "hi": 3,
+     "lo": -1,
      "p": 51,
      "sr": "09:07",
      "ss": "17:25"
     },
     {
      "d": "2027-01-02",
-     "i": "🌦️",
-     "s": "微雨",
+     "i": "🌨️",
+     "s": "有雪",
      "hi": 6,
-     "lo": 2,
+     "lo": 1,
      "p": 41,
      "sr": "09:07",
      "ss": "17:26"
@@ -4745,8 +5639,8 @@
      "i": "☁️",
      "s": "多雲",
      "hi": 4,
-     "lo": 1,
-     "p": 42,
+     "lo": -1,
+     "p": 45,
      "sr": "09:06",
      "ss": "17:27"
     },
@@ -4754,19 +5648,19 @@
      "d": "2027-01-04",
      "i": "☁️",
      "s": "多雲",
-     "hi": 4,
+     "hi": 3,
      "lo": -1,
-     "p": 46,
+     "p": 49,
      "sr": "09:06",
      "ss": "17:28"
     },
     {
      "d": "2027-01-05",
-     "i": "☁️",
-     "s": "多雲",
-     "hi": 3,
-     "lo": -1,
-     "p": 39,
+     "i": "🌨️",
+     "s": "有雪",
+     "hi": 7,
+     "lo": 1,
+     "p": 48,
      "sr": "09:06",
      "ss": "17:29"
     }
@@ -4780,14 +5674,14 @@
    }
   ],
   "hk": {
-   "t": 21,
+   "t": 20,
    "h": 82,
    "i": "☁️",
-   "at": "2026-12-23 23:00",
+   "at": "2026-12-24 04:00",
    "sr": "07:00",
    "ss": "17:46",
    "warn": [],
-   "general": "受偏東氣流影響，明日廣東沿岸日間溫暖。而一道冷鋒會在聖誕節初時橫過華南沿岸，隨後該區北風增強，氣溫顯著下降。與其相關的強烈冬季季候風會在週末至下週初為廣東帶來寒冷的天氣，內陸地區嚴寒，沿岸地區普遍晴朗及乾燥。隨著季候風緩和，下週中期華南氣溫回升。",
+   "general": "受偏東氣流影響，今日廣東沿岸日間溫暖。而一道冷鋒會在聖誕節初時橫過華南沿岸，隨後該區北風增強，氣溫顯著下降。與其相關的強烈冬季季候風會在週末至下週初為廣東帶來寒冷的天氣，內陸地區嚴寒，沿岸地區普遍晴朗及乾燥。隨著季候風緩和，下週中期華南氣溫回升。",
    "days": [
     {
      "d": "20261224",
@@ -4795,7 +5689,7 @@
      "i": "🌤️",
      "hi": 23,
      "lo": 19,
-     "s": "大致天晴，早晚部分時間多雲",
+     "s": "早晚部分時間多雲，日間大致天晴",
      "p": "低"
     },
     {
@@ -5831,8 +6725,8 @@
     48022.25674403499
    ],
    [
-    "2026-12-23 09:00",
-    46612.981219034824
+    "2026-12-23 13:08",
+    47085.97020154633
    ]
   ],
   "boc": [
@@ -8678,8 +9572,8 @@
     "n": "獨立媒體",
     "t": "hk"
    },
-   15,
-   ""
+   0,
+   "HTTP Error 403: Forbidden"
   ],
   [
    {
@@ -8718,7 +9612,7 @@
     "n": "BBC",
     "t": "world"
    },
-   29,
+   27,
    ""
   ],
   [
@@ -8934,8 +9828,8 @@
     "n": "The Register",
     "t": "tech"
    },
-   50,
-   ""
+   0,
+   "not well-formed (invalid token): line 7, column 22"
   ],
   [
    {
@@ -9036,6 +9930,6 @@
  ],
  "built": {
   "data": "2026-12-23T08:52-07:00",
-  "full": "2026-12-23T08:53-07:00"
+  "full": "2026-12-23T13:00-07:00"
  }
 }

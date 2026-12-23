@@ -418,7 +418,8 @@
    ],
    "rel": null,
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261223w05",
@@ -522,7 +523,8 @@
    ],
    "rel": null,
    "check": "單一來源（Richmond News）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223v02",
@@ -553,7 +555,8 @@
    ],
    "rel": null,
    "check": "單一來源（Richmond News）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223v03",
@@ -584,7 +587,8 @@
    ],
    "rel": null,
    "check": "單一來源（Richmond News）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223v04",
@@ -696,7 +700,8 @@
    ],
    "rel": null,
    "check": "單一來源（Daily Hive）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223b01",
@@ -826,7 +831,8 @@
    ],
    "rel": null,
    "check": "單一來源（Global News BC）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223v07",
@@ -1004,7 +1010,8 @@
    ],
    "rel": null,
    "check": "單一來源（Global News）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223x01",
@@ -1075,7 +1082,8 @@
    ],
    "rel": null,
    "check": "單一來源（Global News）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223c03",
@@ -1599,7 +1607,8 @@
    ],
    "rel": null,
    "check": "單一來源（The Verge）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223x03",
@@ -2086,7 +2095,8 @@
    ],
    "rel": null,
    "check": "單一來源（Daily Hive）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223c04",
@@ -2202,7 +2212,8 @@
    ],
    "rel": null,
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261223c07",
@@ -2397,14 +2408,23 @@
    ],
    "pub": "2026-12-23T02:44-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261223-F11.jpg",
+    "cap": "國際貨幣基金組織總部",
+    "by": "APK",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_headquarters.jpg",
+    "w": 640,
+    "h": 603
+   },
    "q": [
     "International Monetary Fund headquarters Washington DC",
     "Kyiv Maidan Nezalezhnosti skyline"
    ],
    "rel": null,
    "check": "單一來源（CNBC）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223t07",
@@ -2434,7 +2454,8 @@
    ],
    "rel": null,
    "check": "單一來源（The Verge）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223t08",
@@ -2457,14 +2478,23 @@
    ],
    "pub": "2026-12-23T01:21-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261223-T08.jpg",
+    "cap": "加州 Menlo Park 的 Meta 總部入口",
+    "by": "LPS.1",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+    "w": 640,
+    "h": 427
+   },
    "q": [
     "Meta headquarters Menlo Park",
     "WhatsApp logo smartphone app"
    ],
    "rel": null,
    "check": "單一來源（The Hacker News）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223h09",
@@ -2495,7 +2525,8 @@
    ],
    "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223t09",
@@ -2525,7 +2556,8 @@
    ],
    "rel": null,
    "check": "單一來源（TechCrunch）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261223x09",
@@ -2628,6 +2660,129 @@
    "rel": null,
    "check": "已核實",
    "single": 0
+  },
+  {
+   "id": "s-261223w08",
+   "sid": "261223-W08",
+   "tab": "world",
+   "title": "Hezbollah支持者堵路　Beirut機場交通受阻",
+   "summary": "Beirut 反對解除 Hezbollah 武裝嘅示威升級，有支持者堵塞市內道路，令前往當地機場嘅交通受阻。據 BBC 報道，今次示威活動正持續加劇。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "機場交通屬於對外聯絡嘅關鍵命脈，示威者選擇封鎖相關道路，反映圍繞解除武裝議題嘅政治對立正在升溫。如果堵路情況持續，可能會進一步影響當地社會運作同旅客往來，後續會唔會演變成更大規模衝突值得留意。",
+   "src": [
+    {
+     "n": "BBC",
+     "g": "bbc",
+     "o": 0,
+     "u": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+     "p": "BBC 指 Beirut 有示威者堵路阻礙機場交通，背景係反對解除 Hezbollah 武裝嘅示威升級。"
+    }
+   ],
+   "pub": "2026-12-23T06:25-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Beirut-Rafic Hariri International Airport",
+    "Beirut Lebanon",
+    "Beirut highway"
+   ],
+   "rel": null,
+   "check": "單一來源（BBC）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223x12",
+   "sid": "261223-X12",
+   "tab": "cyber",
+   "title": "Grafana修補嚴重漏洞　低權限用戶或可執行任意程式碼",
+   "summary": "Grafana Labs 昨日公布修補旗下監察及儀表板軟件 Grafana 嘅一個嚴重 SQL Expressions 漏洞。公司話漏洞可以令伺服器當機，仲有可能俾人以 Grafana 進程嘅權限執行任意程式碼。即使係得瀏覽權限嘅 Viewer 用戶，或者冇帳戶嘅訪客，都可以觸及呢個漏洞。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "呢類連低權限帳戶都觸及到嘅漏洞，一旦曝光就容易成為攻擊目標。機構如果有將 Grafana 儀表板開放俾外部瀏覽，睇嚟要盡快核實同套用修補。",
+   "src": [
+    {
+     "n": "The Hacker News",
+     "g": "thn",
+     "o": 0,
+     "u": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+     "p": "The Hacker News 報道 Grafana Labs 昨日發公告，確認已經修補影響 Viewer 及無帳戶訪客嘅 SQL Expressions 嚴重漏洞。"
+    }
+   ],
+   "pub": "2026-12-23T08:43-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Grafana dashboard software",
+    "server room data center",
+    "computer network monitoring"
+   ],
+   "rel": null,
+   "check": "單一來源（The Hacker News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261223x13",
+   "sid": "261223-X13",
+   "tab": "cyber",
+   "title": "黑客用AI入侵五個下載網　偷龍轉鳳散播Windows惡意軟件",
+   "summary": "網絡保安研究員揭發一宗攻擊行動，指有俄語操作者利用 AI 驅動嘅滲透測試工具，入侵五個遊戲同軟件下載網站。攻擊者將原本嘅正常下載檔案換成 Windows 惡意軟件，一旦電腦中招就會被遠端操控。已知受影響嘅網站包括 Vimm's Lair、MyRealGames 同 Ziperto。",
+   "why": "如果屋企有人平時會喺網上搵遊戲或者免費軟件下載，最近要避開呢幾個受影響網站，免得裝咗惡意軟件。",
+   "impact": "l",
+   "detail": "",
+   "analysis": "攻擊者將 AI 滲透測試工具用於入侵中小型下載網站，反映自動化攻擊嘅門檻正不斷降低。呢類散播途徑專吼一般用家嘅下載習慣，日後類似嘅偷龍轉鳳風險可能會更加常見。",
+   "src": [
+    {
+     "n": "The Hacker News",
+     "g": "thn",
+     "o": 0,
+     "u": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+     "p": "The Hacker News 報道有俄語操作者用 AI 滲透測試工具攻陷五個下載網站，散播可遠端存取電腦嘅 Windows 惡意軟件。"
+    }
+   ],
+   "pub": "2026-12-23T08:29-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（The Hacker News）",
+   "single": 1
+  },
+  {
+   "id": "s-261223x14",
+   "sid": "261223-X14",
+   "tab": "cyber",
+   "title": "加拿大網絡安全中心發通告　促更新多版本PHP修補漏洞",
+   "summary": "加拿大網絡安全中心今日發出保安通告 AV26-1299，指 PHP Group 旗下嘅 PHP 由 12 月 17 日起受一項漏洞影響。受影響版本包括早於 8.2.37、8.3.38、8.4.29、8.5.14 同 8.6.1 嘅版本。中心呼籲用戶同系統管理員檢視官方資料，並喺有更新時盡快安裝。",
+   "why": "",
+   "impact": "l",
+   "detail": "呢份編號 AV26-1299 嘅通告喺 2026 年 12 月 23 日發出，並引用 PHP 官方嘅保安通告同版本發布網頁供管理員參考。",
+   "analysis": "今次通告冇披露漏洞具體細節，但一次過牽涉五個 PHP 主要分支版本，反映影響範圍相當廣泛。對於仍然用緊舊版本 PHP 運作網站嘅機構嚟講，睇嚟要盡快安排測試同升級。",
+   "src": [
+    {
+     "n": "加拿大網絡安全中心",
+     "g": "cccs",
+     "o": 1,
+     "u": "https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299",
+     "p": "加拿大網絡安全中心發通告提醒，PHP 8.2 至 8.6 多個舊版本受漏洞影響，促請管理員盡快更新。"
+    }
+   ],
+   "pub": "2026-12-23T08:40-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "PHP programming code",
+    "Communications Security Establishment Ottawa",
+    "web server rack"
+   ],
+   "rel": null,
+   "check": "官方公布",
+   "single": 0,
+   "tried": 1
   }
  ],
  "history": [],
@@ -3490,7 +3645,20 @@
   "https://databreaches.net/2026/12/23/cloudsek-allegedly-hit-by-cyberattack-whitearmor-hackers-claim-data-theft/": "2026-12-23",
   "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/": "2026-12-23",
   "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/": "2026-12-23",
-  "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/": "2026-12-23"
+  "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/": "2026-12-23",
+  "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss": "2026-12-23",
+  "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss": "2026-12-23",
+  "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss": "2026-12-23",
+  "https://www.vancouverisawesome.com/the-mix/arnold-schwarzenegger-steven-spielberg-viola-davis-lead-tributes-to-clint-eastwood-13163846": "2026-12-23",
+  "https://www.vancouverisawesome.com/the-mix/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-17-in-ukraine-13164165": "2026-12-23",
+  "https://www.vancouverisawesome.com/national-business/an-hourslong-russian-barrage-on-the-eve-of-a-christmas-ceasefire-kills-17-in-ukraine-13164167": "2026-12-23",
+  "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories": "2026-12-23",
+  "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories": "2026-12-23",
+  "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories": "2026-12-23",
+  "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/": "2026-12-23",
+  "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html": "2026-12-23",
+  "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html": "2026-12-23",
+  "https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299": "2026-12-23"
  },
  "incidents": [
   {
@@ -3995,6 +4163,16 @@
    "since": "2026-12-23",
    "last": "2026-12-23",
    "s": null
+  },
+  {
+   "name": "Vimm's Lair、MyRealGames、Ziperto 等五個下載網站",
+   "region": "其他",
+   "what": "被俄語操作者用 AI 滲透測試工具入侵，正常下載檔案被換成 Windows 遠端存取惡意軟件。",
+   "u": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "n": "The Hacker News",
+   "since": "2026-12-23",
+   "last": "2026-12-23",
+   "s": "s-261223x13"
   }
  ],
  "food": [
@@ -4412,6 +4590,11 @@
    "t": "2026-12-23 08:52",
    "v": 168.9,
    "chg": 0
+  },
+  {
+   "t": "2026-12-23 08:53",
+   "v": 168.9,
+   "chg": 0
   }
  ],
  "hsi": [
@@ -4425,14 +4608,14 @@
   }
  ],
  "comments": {
-  "hk": "今日香港焦點落喺出入境便利同航空成本回落，同時周守仁樞機嘅聖誕文告亦引發社會對心理健康嘅反思。",
-  "world": "美中圍繞晶片同稀土嘅科技角力升溫，加上俄軍喺聖誕停火前猛轟Kyiv，令節日前嘅國際局勢依然緊繃。",
-  "richmond": "今日焦點係首批 Geely E5 電動 SUV 抵溫哥華港，大溫電動車市場嚟緊將添新選擇。",
-  "bc": "卑詩省內聚焦渡輪財務負擔、強風致航次取消，以及空服員投票通過罷工授權的交通動態。",
-  "canada": "全國焦點集中喺經濟數據同聖誕出行，10 月 GDP 升 0.2%，但多省冬季風暴威脅假期行程。",
+  "hk": "今日香港焦點落喺節日交通、流感升溫同公立醫院系統短暫故障，市民假期出行同就醫都要多加留意。",
+  "world": "國際局勢依然繃緊，除咗烏克蘭斷電同中美圍繞晶片稀土角力，Beirut 亦爆發示威阻礙機場交通。",
+  "richmond": "今日大溫迎來風暴同大潮，白色聖誕機會極低；Richmond 今週亦有計劃停電同工程，假期出門同防騙案都要留神。",
+  "bc": "烈風警告威脅假期出行，卑詩渡輪取消多班航次並警告債務或倍增，另聯邦發網絡攻擊警告後有居民遇提款限額。",
+  "canada": "多省冬季風暴威脅聖誕出行，卡加利破降雪紀錄；10 月實質 GDP 升 0.2%，但美國擬元旦加徵關稅添變數。",
   "finance": "美國通脹壓力推動長債息升穿5.02厘，加拿大經濟同就業則呈現溫和放緩格局。",
   "tech": "Anthropic限制新模型高風險範疇運算，WhatsApp亦升級後量子加密，業界愈來愈著重安全防護。",
-  "cyber": "香港接連爆出勞力士同忠意保險保安事故，加上海外雲端漏洞警訊，長假期要加倍防範釣魚訊息。"
+  "cyber": "今日焦點係軟件漏洞同 AI 攻擊：Grafana 同 PHP 都要盡快更新，另有五個下載網站被黑客偷龍轉鳳播毒。"
  },
  "cache": {
   "wx": {
@@ -4440,11 +4623,11 @@
     "t": 2,
     "f": -2,
     "h": 86,
-    "w": 10,
-    "g": 29,
+    "w": 11,
+    "g": 30,
     "i": "☁️",
     "s": "多雲",
-    "at": "08:45"
+    "at": "09:00"
    },
    "days": [
     {
@@ -4601,8 +4784,8 @@
    "h": 82,
    "i": "☁️",
    "at": "2026-12-23 23:00",
-   "sr": "06:59",
-   "ss": "17:45",
+   "sr": "07:00",
+   "ss": "17:46",
    "warn": [],
    "general": "受偏東氣流影響，明日廣東沿岸日間溫暖。而一道冷鋒會在聖誕節初時橫過華南沿岸，隨後該區北風增強，氣溫顯著下降。與其相關的強烈冬季季候風會在週末至下週初為廣東帶來寒冷的天氣，內陸地區嚴寒，沿岸地區普遍晴朗及乾燥。隨著季候風緩和，下週中期華南氣溫回升。",
    "days": [
@@ -5648,8 +5831,8 @@
     48022.25674403499
    ],
    [
-    "2026-12-23 08:51",
-    46481.49169984831
+    "2026-12-23 09:00",
+    46612.981219034824
    ]
   ],
   "boc": [
@@ -8535,7 +8718,7 @@
     "n": "BBC",
     "t": "world"
    },
-   28,
+   29,
    ""
   ],
   [
@@ -8852,6 +9035,7 @@
   ]
  ],
  "built": {
-  "data": "2026-12-23T08:52-07:00"
+  "data": "2026-12-23T08:52-07:00",
+  "full": "2026-12-23T08:53-07:00"
  }
 }

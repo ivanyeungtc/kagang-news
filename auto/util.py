@@ -149,7 +149,7 @@ def gemini(models, prompt, schema, images=(), label="", lite=()):
                 return out
             except urllib.error.HTTPError as e:
                 msg = e.read().decode("utf8", "replace")
-                last = f"HTTP {e.code} " + re.sub(r"\s+", " ", msg)[40:200]
+                last = f"HTTP {e.code} " + (" ".join(re.findall(r'"quota(?:Id|Value)": "([^"]+)"', msg)) or re.sub(r"\s+", " ", msg)[40:170])
                 if e.code in (400, 403, 404) or (e.code == 429 and "PerDay" in msg):
                     dead.add(m)
             except (ValueError, OSError) as e:

@@ -15,7 +15,8 @@ INT = {"type": "INTEGER"}
 
 
 STORY = O({
-    "items": A(INT, minItems=1, description="講同一件事嘅全部 item 編號"),
+    "tab": {"type": "STRING", "enum": list(TABS)},
+    "items": A(INT, description="講同一件事嘅全部 item 編號"),
     "update_of": S("如果係今日已有新聞嘅新發展，寫嗰則嘅 id；否則空字串"),
     "related": S("如果延續舊報新聞，寫舊報 key；否則空字串"),
     "title": S("標題，40 字內，兩段之間用全形空格"),
@@ -25,7 +26,7 @@ STORY = O({
     "detail": S("綜合報道，補充背景同細節，兩至五句；資料唔夠就寫短啲"),
     "points": A(O({"item": INT, "text": S("呢個來源講咗咩，一句")})),
     "analysis": S("你嘅分析，兩句，唔係事實"),
-    "photo_queries": A(S("英文 Wikimedia Commons 搜尋字：相關建築物、地點、機構、車輛或產品，由具體到一般"), maxItems=3),
+    "photo_queries": A(S("英文 Wikimedia Commons 搜尋字：相關建築物、地點、機構、車輛或產品，由具體到一般")),
     "no_photo": {"type": "BOOLEAN", "description": "意外、死亡、罪案、病人或者未成年人新聞就 true"},
 })
 
@@ -57,12 +58,11 @@ def write_group(cfg, tabs, items, state, today):
     have = [{"id": s["id"], "title": s["title"]} for s in state["stories"] if s["tab"] in tabs]
     old = [{"key": f"{h['d']}#{h['id']}", "title": h["title"]} for h in state["history"] if h["tab"] in tabs][-90:]
     first = not have
-    want = "每版揀 6 至 10 則。" if first else "只加新發生嘅新聞或者新發展，每版最多 4 則；冇就留空。"
     room = {t: len([x for x in items if x["t"] == t]) for t in tabs}
-    props = {t: A(STORY, description=f"{TABS[t]}版新聞", **({"minItems": min(5, room[t] // 3)} if first and room[t] >= 6 else {})) for t in tabs}
-    props |= {"comments": A(O({"tab": {"type": "STRING", "enum": tabs}, "text": S("編輯短評：呢版今日重點，一句，60 字內")})),
+    want = ("每版揀 6 至 10 則，每一版都要有：" + "、".join(f"{TABS[t]}最少 {min(5, max(1, room[t] // 3))} 則" for t in tabs if room[t]) + "。photo_queries 最多 3 個。") if first else "只加新發生嘅新聞或者新發展，每版最多 4 則；冇就留空。"
+    props = {"stories": A(STORY), "comments": A(O({"tab": {"type": "STRING", "enum": tabs}, "text": S("編輯短評：呢版今日重點，一句，60 字內")})),
              "upcoming": A(O({"date": S("YYYY-MM-DD，溫哥華日期"), "time": S("HH:MM 或者空"), "hk": {"type": "BOOLEAN", "description": "係香港事項"},
-                              "title": S("將會發生咩，25 字內"), "why": S("點解要留意，25 字內"), "item": INT}), maxItems=5,
+                              "title": S("將會發生咩，25 字內"), "why": S("點解要留意，25 字內"), "item": INT}),
                            description="公眾事務：經濟數據、議息、選舉、法庭、罷工限期、交通封閉、惡劣天氣、政府措施生效。items 要寫明日期，而且係未來八日內。餐廳、推廣、電視節目、演唱會、體育一律唔要")}
     extra = ""
     if "world" in tabs:
@@ -72,20 +72,30 @@ def write_group(cfg, tabs, items, state, today):
         extra += "- hsi：如果有 item 寫明恒生指數全日收市點數，抄低；半日收市、開市、即市報價或者冇寫明全日收市就 found=false。\n"
     if "cyber" in tabs:
         props["incidents"] = A(O({"name": S("受影響機構，中文為主"), "city": S("總部或者受影響城市，英文"), "country": S("國家英文名"), "region": {"type": "STRING", "enum": ["北美", "歐洲", "亞太", "其他"]},
-                                  "what": S("發生咩事同現況，60 字內"), "item": INT}), maxItems=6)
+                                  "what": S("發生咩事同現況，60 字內"), "item": INT}))
         props["resolved"] = A(INT, description="items 明確講已經完全解決嘅進行中事件編號")
         extra += "- incidents：有名有姓嘅機構新近受到嘅網絡攻擊或者外洩，未喺「進行中事件」入面嘅先加；一般漏洞公告唔算。\n"
         extra += "進行中事件：" + json.dumps([{"no": n, "name": x["name"]} for n, x in enumerate(state["incidents"], 1)], ensure_ascii=False) + "\n"
     if "richmond" in tabs:
         props["food"] = A(O({"name": S("餐廳名"), "area": S("城市"), "address": S("地址或者空"), "status": {"type": "STRING", "enum": ["新開", "即將開業", "結業", "搬遷"]},
-                             "cuisine": S("菜式"), "text": S("兩句"), "item": INT}), maxItems=5)
+                             "cuisine": S("菜式"), "text": S("兩句"), "item": INT}))
         extra += "- richmond 版係全個 Metro Vancouver，Richmond 優先。省級新聞放 bc，全國新聞放 canada。\n"
         extra += "- food：tab 係 food 嘅 items 入面，Metro Vancouver 餐廳新開、即將開業、搬遷或者結業。已有：" + "、".join(x["name"] for x in state["food"]) + "\n"
     prompt = (RULES.format(today=today) + extra + f"- 今次寫嘅版：{'、'.join(f'{k}＝{TABS[k]}' for k in tabs)}。{want}\n"
               + "\n今日已有：" + json.dumps(have, ensure_ascii=False) + "\n舊報新聞：" + json.dumps(old, ensure_ascii=False)
               + "\nitems：" + json.dumps(pack(items), ensure_ascii=False))
     r = gemini(cfg["models"], prompt, O(props), label="+".join(tabs), lite=cfg["lite_models"])
-    r["stories"] = [{**s, "tab": t} for t in tabs for s in r.get(t, [])]
+    n = {t: sum(s["tab"] == t for s in r["stories"]) for t in tabs}
+    thin = [t for t in tabs if first and room[t] >= 6 and n[t] < 3]
+    if thin:                       # one more try for tabs that came back nearly empty
+        mine = [x for x in items if x["t"] in thin or (x["t"] in tabs and "cyber" in thin and "cyber" not in x["t"])][:140]
+        print(f"topping up {thin}")
+        try:
+            more = gemini(cfg["models"], RULES.format(today=today) + f"- 今次只寫：{'、'.join(f'{k}＝{TABS[k]}' for k in thin)}，每版 5 至 8 則。\n已經寫咗：" + json.dumps([s["title"] for s in r["stories"]], ensure_ascii=False)
+                          + "\nitems：" + json.dumps(pack(mine), ensure_ascii=False), O({"stories": A(STORY)}), label="top-up " + "+".join(thin), lite=cfg["lite_models"])
+            r["stories"] += more["stories"]
+        except RuntimeError as e:
+            print(e)
     return r
 
 

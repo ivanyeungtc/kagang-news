@@ -1,0 +1,108 @@
+# Workflow
+
+All times are Vancouver time, UTC-7.
+
+## A day at a glance
+
+| Time | Job | Runs in | Result |
+| --- | --- | --- | --- |
+| 07:43 | Morning edition | Claude schedule | Archives yesterday's page and builds the new edition |
+| **08:43** | **Sync** | Claude schedule | Pushes the morning edition here |
+| 12:00 | Midday update | Claude schedule | Adds news, updates weather line and markets |
+| **12:43** | **Sync** | Claude schedule | Pushes the midday version |
+| 18:30 | Evening update | Claude schedule | Adds news and refreshes the gas price |
+| 20:15 | Gas price | Claude schedule | Updates the gas row only, if it can read a price |
+| **20:43** | **Sync** | Claude schedule | Pushes the evening version |
+| After each push that changes `index.html` | Gemini analysis | GitHub Actions | Rewrites `gemini.html` |
+| After each push | Site build | GitHub Pages | Updates the website, usually within two minutes |
+
+Schedules can start a few minutes late.
+
+```mermaid
+sequenceDiagram
+  participant W as Claude edition jobs
+  participant A as Claude artifact
+  participant S as Sync job
+  participant R as Repo (main)
+  participant G as GitHub Actions
+  participant M as Gemini API
+  participant P as GitHub Pages
+  W->>A: Publish edition
+  S->>A: List files and checksums
+  alt Nothing changed
+    S-->>S: Stop, no commit
+  else Files changed
+    S->>A: Download changed files
+    S->>S: Verify checksums, scan for keys and personal details
+    S->>R: Commit and push
+    R->>P: Build site
+    R->>G: index.html changed
+    G->>M: Send stories
+    M-->>G: Return analysis
+    G->>R: Commit gemini.html
+    G->>P: Request site build
+  end
+```
+
+## 1. Edition jobs
+
+Four Claude schedules research, check and write the page. They publish to the Claude artifact, not to this repository. The rules they follow are in [Requirements](REQUIREMENTS.md).
+
+## 2. Sync job
+
+1. Compares each artifact file with this repository by SHA-256 checksum.
+2. Stops without a commit if nothing changed. **A missing commit is therefore not always a failure.**
+3. Downloads only new or changed files and verifies every checksum.
+4. Scans changed text for keys, passwords, email addresses and personal details. If it finds any, it does not push.
+5. Commits as `Update 加港晨報: YYYY-MM-DD HH:MM` and pushes to `main`. It never force-pushes.
+
+It does not delete files, so old archives, photos and these documents stay.
+
+## 3. Gemini analysis
+
+Files: [`gemini-analysis.yml`](../.github/workflows/gemini-analysis.yml) and [`gemini_analysis.py`](../.github/scripts/gemini_analysis.py).
+
+1. Starts when `index.html`, the script or the workflow file changes on `main`. It can also be started by hand.
+2. Reads every news story from `index.html`, including Claude's analysis. Weather and restaurant cards are skipped.
+3. Asks Gemini for an overview, key stories, links between stories, differences from Claude's analysis, and open questions.
+4. Drops any item that points to a story not in the edition, and escapes all text before writing the page.
+5. Commits `gemini.html` and asks GitHub Pages to rebuild.
+
+It tries `gemini-flash-latest`, then `gemini-3.5-flash`, then `gemini-3.1-flash-lite`, with two attempts each. If all fail, the previous `gemini.html` stays online.
+
+![Gemini analysis page](images/gemini-page.jpg)
+
+### Settings
+
+Under **Settings → Secrets and variables → Actions**:
+
+| Name | Type | Needed | Purpose |
+| --- | --- | --- | --- |
+| `GEMINI_API_KEY` | Secret | Yes | Key from [Google AI Studio](https://aistudio.google.com/apikey) |
+| `GEMINI_MODEL` | Variable | No | Model to try first |
+
+GitHub Pages must be set to **Deploy from a branch**, `main`, `/ (root)`.
+
+## Common tasks
+
+| Task | How |
+| --- | --- |
+| Run Gemini again | **Actions → Gemini analysis → Run workflow** |
+| Replace the Gemini key | Create a new key, update the `GEMINI_API_KEY` secret, then delete the old key in AI Studio |
+| Change what Gemini writes | Edit `PROMPT` and `SCHEMA` in `gemini_analysis.py`. Pushing the change starts a run |
+| Push without running Gemini | Add `[skip ci]` to the commit message |
+| Change the newspaper itself | Change the Claude artifact, not this repository |
+| Pause updates | Pause the four edition schedules in Claude. The sync then finds nothing to push |
+
+## When something looks wrong
+
+| Symptom | Likely cause | What to do |
+| --- | --- | --- |
+| Site shows an old edition | Browser cache, or the site is still building | Refresh, then check **Actions → pages build and deployment** |
+| No sync commit | The page did not change, or the sync failed | Compare 最後更新 on the artifact and the site. If they differ, open the sync run in Claude |
+| Gemini page is older than the newspaper | The Gemini run is still going or has failed | Check the date line at the top of the page, then the run log |
+| Log says `GEMINI_API_KEY is missing` | Secret missing or misnamed | Add it again with the exact name |
+| Log says `HTTP 429` | Free quota used up | Wait, or use a paid key |
+| Log says `HTTP 503` or timed out | Gemini is busy | Run it again later |
+| Log says `Only N stories found` | The page layout changed | Update the `Stories` class in `gemini_analysis.py` |
+| A pages build shows **cancelled** | A newer build replaced it | Nothing, if the newer build passed |

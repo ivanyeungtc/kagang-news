@@ -1,0 +1,94 @@
+# Requirements and features
+
+Compiled on 2026-12-22 from the Claude schedule instructions, the live page and the setup conversation. Dates are given where those sources record one. Personal details and private settings are left out because this repository is public.
+
+**Status:** ✅ in place · 🟡 in place, not fully proven · ⏳ planned · ❌ removed on request
+
+## 1. Editions and timing
+
+| ID | Requirement | Status |
+| --- | --- | --- |
+| E1 | One newspaper in Traditional Chinese, combining Hong Kong, Richmond, BC and Canada news (2026-12-15) | ✅ |
+| E2 | Full new edition every morning | ✅ |
+| E3 | Lighter updates at midday and in the evening (2026-12-15) | ✅ |
+| E4 | Refresh each kind of content at its own pace: news three times a day, weather panels and restaurants once | ✅ |
+| E5 | Each morning is a new paper. A story from the day before returns only if there is a real development (2026-12-16) | ✅ |
+| E6 | Show the last update time in the masthead, in 24-hour time | ✅ |
+| E7 | Keep past editions, opened from a calendar on the date | ✅ |
+
+## 2. Sections
+
+| ID | Requirement | Status |
+| --- | --- | --- |
+| S1 | Nine tabs: 頭版, 溫哥華, 卑詩省, 加拿大, 香港, 國際, 財經, 科技, 網絡攻擊 | ✅ |
+| S2 | Front page with a lead story, two sub-leads, 最新消息 and other important news | ✅ |
+| S3 | 市況 box: Richmond gas, CAD/HKD, S&P 500, Nasdaq, Bitcoin, Hang Seng, Bank of Canada and Fed rates. Most rows have a trend line | ✅ |
+| S4 | Gas price read in the morning and evening, with a further reading at 20:15 because prices often drop after 20:00 | ✅ |
+| S5 | 今個星期要留意: a week calendar that fills in results after each event | ✅ |
+| S6 | 溫哥華 weather: Richmond now, sunrise and sunset, 14-day forecast, 7-day Steveston tide graph | ✅ |
+| S7 | 香港 weather: Observatory readings, warnings and 9-day forecast | ✅ |
+| S8 | 溫哥華 restaurants: recent openings and closings | ✅ |
+| S9 | 網絡攻擊 world map with numbered pins linked to ongoing incidents | ✅ |
+| S10 | 本版熱門 at the bottom of each news tab: 24 hours, one week, one month (2026-12-17) | ✅ |
+| S11 | Short editor's comment on each news tab | ✅ |
+
+![Cyber tab with the world map](images/cyber-map.jpg)
+
+## 3. Reporting rules
+
+| ID | Requirement | Status |
+| --- | --- | --- |
+| N1 | Check each story against a second independent source or an official release | ✅ |
+| N2 | Label every story 已核實, 單一來源 or 各方報道有出入 | ✅ |
+| N3 | Merge reports of the same event into one story and tag every source | ✅ |
+| N4 | Rank stories by impact on the reader: 高, 中 or 低 | ✅ |
+| N5 | Add 對你嘅影響 to explain why a story matters | ✅ |
+| N6 | Give each story a 詳細分析: combined report, what each source says, check results, and Claude's analysis marked as opinion | ✅ |
+| N7 | List the outlets scanned for the edition | ✅ |
+| N8 | Never invent a story, number or quote | ✅ |
+| N9 | Include Hong Kong independent outlets, and cross-check mainland China stories across state, international and independent outlets | ✅ |
+| N10 | Show a 更正 box only when there is a correction that day (2026-12-17) | ✅ |
+| N11 | Use photos only where the licence allows it, with credit. Never use news outlets' own photos or private people's faces | ✅ |
+| N12 | Keep personal details off the public page | ✅ |
+| N13 | Save each story to a private news database for later searching | ✅ |
+
+## 4. Page behaviour
+
+| ID | Requirement | Status |
+| --- | --- | --- |
+| P1 | Looks like a printed newspaper, on phone and desktop | ✅ |
+| P2 | Light and dark colours follow the device | ✅ |
+| P3 | Swipe left or right to change tab (2026-12-17) | ✅ |
+| P4 | Masthead shrinks while scrolling down and returns when scrolling up | ✅ |
+| P5 | Clocks for Vancouver, Toronto and Hong Kong | ✅ |
+| P6 | Share button and direct link for each story | ✅ |
+| P7 | Links to earlier related stories in the archive | ✅ |
+
+## 5. Publishing and Gemini
+
+| ID | Requirement | Status |
+| --- | --- | --- |
+| G1 | Copy the newspaper to GitHub (2026-12-22) | ✅ |
+| G2 | Sync automatically three times a day (2026-12-22) | 🟡 First run found no change; first automatic push still to come |
+| G3 | Public website on GitHub Pages (2026-12-22) | ✅ |
+| G4 | Gemini analysis page, refreshed after each changed edition (2026-12-22) | 🟡 First run worked; not yet triggered by an automatic sync |
+| G5 | Check for keys and personal details before every push | ✅ |
+| G6 | Document requirements, features and workflow in the repository (2026-12-22) | ✅ |
+| G7 | Check two days of runs, through 2026-12-24 | ⏳ |
+| G8 | If G7 passes, pause the four Claude edition schedules. **The newspaper and Gemini page then stop updating** | ⏳ |
+
+## 6. Removed or excluded on request
+
+| Item | Status |
+| --- | --- |
+| 釣魚 (fishing) tab | ❌ |
+| 超市特價 (supermarket deals) | ❌ |
+| 熱門 as its own tab, and its front-page box. Replaced by S10 | ❌ |
+| 更正 box on days with no correction. Replaced by N10 | ❌ |
+| Sports news, and the TSX and Dow in the 市況 box | ❌ |
+
+## Known gaps
+
+- No link from the newspaper to `gemini.html`. It has to be added to the Claude artifact, because the sync overwrites `index.html`.
+- Gemini reads only the text of the edition. It does not check the news itself.
+- `gemini.html` keeps only the latest analysis on the site. Earlier ones are in the Git history.

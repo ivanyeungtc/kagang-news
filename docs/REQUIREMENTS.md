@@ -48,7 +48,7 @@ Compiled on 2026-12-22 from the Claude schedule instructions, the live page and 
 | N8 | Never invent a story, number or quote | ✅ |
 | N9 | Include Hong Kong independent outlets, and cross-check mainland China stories across state, international and independent outlets | ✅ |
 | N10 | Show a 更正 box only when there is a correction that day (2026-12-17) | ✅ |
-| N11 | Use photos only where the licence allows it, with credit. Never use news outlets' own photos or private people's faces | ✅ |
+| N11 | Use photos only where the licence allows it, with credit. Never use news outlets' own photos or private people's faces |🟡 Rule followed, but few stories have a photo |
 | N12 | Keep personal details off the public page | ✅ |
 | N13 | Save each story to a private news database for later searching | ✅ |
 
@@ -89,6 +89,7 @@ Compiled on 2026-12-22 from the Claude schedule instructions, the live page and 
 
 ## Known gaps
 
+- Few photos in recent editions. Photo count by edition: 35 on 2026-12-16, 19 on 12-17, 9 on 12-18, 6 on 12-20, 7 on 12-21 and 3 on 12-22, with none on the 12-22 front page. The files load correctly; the editions were written with fewer photos.
 - No link from the newspaper to `gemini.html`. It has to be added to the Claude artifact, because the sync overwrites `index.html`.
 - Gemini reads only the text of the edition. It does not check the news itself.
 - `gemini.html` keeps only the latest analysis on the site. Earlier ones are in the Git history.

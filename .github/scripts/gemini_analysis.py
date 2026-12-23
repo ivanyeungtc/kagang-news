@@ -133,7 +133,7 @@ def ask(model, key, stories):
 def analyse(key, stories):
     chosen = os.environ.get("GEMINI_MODEL", "").strip()
     for model in ([chosen] if chosen else []) + MODELS:
-        for attempt in range(3):
+        for attempt in range(2):
             try:
                 return ask(model, key, stories)
             except urllib.error.HTTPError as e:
@@ -146,8 +146,8 @@ def analyse(key, stories):
                     break
             except (ValueError, OSError) as e:
                 print(f"{model}: {e}")
-            if attempt < 2:
-                time.sleep(20 * (attempt + 1))
+            if attempt < 1:
+                time.sleep(30)
     sys.exit("Gemini gave no usable answer; gemini.html was left as it is.")
 
 

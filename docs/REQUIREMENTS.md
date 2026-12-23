@@ -83,15 +83,29 @@ Requested on 2026-12-22. After the switch, no scheduled task may use Claude. Git
 
 | ID | Requirement | Status |
 | --- | --- | --- |
-| H1 | GitHub Actions collects news from sources three times a day | ⏳ |
-| H2 | Gemini selects, merges, ranks and summarises stories in Traditional Chinese | ⏳ |
-| H3 | Check labels are set by counting independent sources, not by the model's opinion | ⏳ |
-| H4 | GitHub Actions finds licensed photos on Wikimedia Commons and adds credit | ⏳ |
-| H5 | Weather, tides and markets come from open data services | ⏳ |
-| H6 | GitHub Actions archives each edition and publishes the site | ⏳ |
-| H7 | Build it as a separate preview page first, so the current newspaper is not affected | ⏳ |
+| H1 | GitHub Actions collects news from sources three times a day | 🟡 Built; 49 feeds tested |
+| H2 | Gemini selects, merges, ranks and summarises stories in Traditional Chinese | 🟡 Built |
+| H3 | Check labels are set by counting independent sources, not by the model's opinion | 🟡 Built |
+| H4 | GitHub Actions finds licensed photos on Wikimedia Commons, adds credit, and has Gemini look at each one before use | 🟡 Built |
+| H5 | Weather, warnings, tides, markets and gas come from open sources | 🟡 Built |
+| H6 | GitHub Actions archives each edition and publishes the site | 🟡 Built; first real day change still to come |
+| H7 | Separate preview page first, so the current newspaper is not affected | ✅ |
+| H8 | Keep every current feature except the Notion database (2026-12-22) | 🟡 See differences below |
+| H9 | A second Gemini pass checks each story against its sources, and code removes figures the sources do not contain | 🟡 Built |
 
-Not yet settled: gas prices, restaurants, the cyber map and the private news database, which have no confirmed free source or method.
+🟡 here means it works in tests and is being compared with the Claude edition.
+
+### Differences from the Claude edition
+
+| Feature | GitHub version |
+| --- | --- |
+| Sources | RSS headlines and summaries only, not full articles |
+| Outlets left out | Ming Pao, Sing Tao, CBC, CTV, HK01, The Standard, The Collective and Noms Magazine. They refuse automated reading or have no working feed |
+| Gas | Metro Vancouver typical price, not the lowest Richmond station |
+| Restaurants | News of openings and closings, without ratings |
+| Hang Seng | Closing figure taken from news reports, so it can be a day late |
+| Corrections | Added by hand in `auto/corrections.json` |
+| Second opinion | The separate Gemini page compares with Claude, so it ends when Claude does. Each story keeps a Gemini analysis |
 
 ## 7. Removed or excluded on request
 

@@ -2,6 +2,10 @@
 
 Dates are Vancouver time. Entries before 2026-12-22 come from the schedule instructions, not from Git history, so they cover the main changes only.
 
+## 2026-12-23
+
+- Added the GitHub edition as a preview. It collects news, writes with Gemini, checks stories, finds photos and publishes without Claude.
+
 ## 2026-12-22
 
 - Copied the newspaper to this repository: current edition, six archived editions, photos and world map.

@@ -5,6 +5,7 @@ A daily newspaper page in Traditional Chinese (Cantonese) for readers in Richmon
 | | Link |
 | --- | --- |
 | Newspaper | https://ivanyeungtc.github.io/kagang-news/ |
+| GitHub edition (preview) | https://ivanyeungtc.github.io/kagang-news/preview/ |
 | Gemini analysis | https://ivanyeungtc.github.io/kagang-news/gemini.html |
 | Original page (updates first) | https://claude.ai/artifact/MyiAZRJHqBfwqpNugmysx6 |
 
@@ -44,6 +45,8 @@ All times in these documents are Vancouver time, UTC-7.
 | `gemini.html` | Gemini analysis of the current edition | GitHub Actions |
 | `.github/workflows/gemini-analysis.yml` | Runs the Gemini step | By hand |
 | `.github/scripts/gemini_analysis.py` | Reads the stories, calls Gemini, writes the page | By hand |
+| `auto/` | Builds the GitHub edition without Claude | By hand |
+| `preview/` | GitHub edition, still being tested | GitHub Actions |
 | `docs/`, `README.md` | Documentation | By hand |
 
 ## Content and credits

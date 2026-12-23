@@ -1,0 +1,51 @@
+name: Build edition
+
+on:
+  schedule:                  # UTC. Vancouver is UTC-7 all year.
+    - cron: "23 14 * * *"    # 07:23 new edition
+    - cron: "8 19 * * *"     # 12:08 update
+    - cron: "38 1 * * *"     # 18:38 update
+    - cron: "22 3 * * *"     # 20:22 gas, markets and weather only
+  push:                      # design or data changes: redraw without Gemini
+    branches: [main]
+    paths: ["auto/**", ".github/workflows/edition.yml"]
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [full, data]
+        default: full
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: edition
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - run: python3 -m pip install --quiet pillow
+      - name: Build
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MODE: ${{ inputs.mode || (github.event_name == 'push' || github.event.schedule == '22 3 * * *') && 'data' || 'full' }}
+        run: python3 -u auto/build.py "$MODE"
+      - name: Commit and rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add preview
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Build preview edition"
+          git push || { git pull --rebase origin "$GITHUB_REF_NAME" && git push; }
+          if [ "$GITHUB_REF_NAME" = main ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"; fi

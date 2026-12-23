@@ -1,0 +1,502 @@
+{
+ "date": "",
+ "stories": [],
+ "history": [],
+ "seen": {},
+ "incidents": [
+  {
+   "html": "<span class=\"note\">〔北美〕</span><a href=\"../archive/2026-12-15.html#s-pbc\">12 月 15 日舊報：Pacific Blue Cross</a>（加拿大 BC）：網絡攻擊，11 月 25 日起；電子報銷及保障核實仍未全面恢復（BankInfoSecurity，12 月 10 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕12 月 15 日舊報：Pacific Blue Cross（加拿大 BC）：網絡攻擊，11 月 25 日起；電",
+   "x": 57.0,
+   "y": 41.0,
+   "label": "Pacific Blue Cross（BC）"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><b>美國多州失業救濟及薪金系統</b>：州政府福利及薪金系統受攻擊，約 12 月 4 日起；最少 7 個州失業救濟網站下線，Utah 州薪金平台仍離線，Maryland 州宣布緊急狀態（Utah News Dispatch，12 月 14 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕美國多州失業救濟及薪金系統：州政府福利及薪金系統受攻擊，約 12 月 4 日起；最少 7 個州失業救濟網站下線，",
+   "x": 68.0,
+   "y": 49.0,
+   "label": "美國多州失業救濟及薪金系統"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><a href=\"../archive/2026-12-15.html#s-iis\">12 月 15 日舊報：美國約 80 個政府機構</a>：AI 輔助入侵、植入後門，12 月 9 日起；各機構修補及重建中（Forbes 引路透社，12 月 14 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕12 月 15 日舊報：美國約 80 個政府機構：AI 輔助入侵、植入後門，12 月 9 日起；各機構修補及重建",
+   "x": 103.0,
+   "y": 52.0,
+   "label": "美國約 80 個政府機構"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><b>Principal Financial</b>（美國 Iowa）：網絡攻擊，12 月 2 日發現、3 日關閉客戶系統；部分恢復，帳戶存取仍受限（The Record，12 月 11 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕Principal Financial（美國 Iowa）：網絡攻擊，12 月 2 日發現、3 日關閉客戶系統；部",
+   "x": 86.0,
+   "y": 48.0,
+   "label": "Principal Financial（Iowa）"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><b>RadNet 放射診斷集團</b>（美國 Chicago）：10 至 12 月三次被入侵，公司指屬 AI 驅動；12 月一宗仍在調查（The Record，12 月 15 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕RadNet 放射診斷集團（美國 Chicago）：10 至 12 月三次被入侵，公司指屬 AI 驅動；12 月",
+   "x": 92.0,
+   "y": 48.0,
+   "label": "RadNet（Chicago）"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><b>MetLife</b>（美國 New York）：11 月網絡攻擊令團體福利網站資料外洩；系統已恢復，仍在查明被盜資料（The Record，12 月 15 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕MetLife（美國 New York）：11 月網絡攻擊令團體福利網站資料外洩；系統已恢復，仍在查明被盜資料（",
+   "x": 109.0,
+   "y": 50.0,
+   "label": "MetLife（New York）"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><a href=\"../archive/2026-12-15.html#s-gac\">12 月 15 日舊報：加拿大環球事務部出口許可系統</a>：資料被盜，11 月 25 日發現；系統已恢復，通訊保安局調查中（SecurityWeek）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕12 月 15 日舊報：加拿大環球事務部出口許可系統：資料被盜，11 月 25 日發現；系統已恢復，通訊保安局調",
+   "x": 105.0,
+   "y": 45.0,
+   "label": "加拿大環球事務部出口許可系統"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><b>McMaster 大學</b>（加拿大 Ontario）：個人資料被放上網，12 月 10 日公布；調查中。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕McMaster 大學（加拿大 Ontario）：個人資料被放上網，12 月 10 日公布；調查中。",
+   "x": 99.0,
+   "y": 47.0,
+   "label": "McMaster 大學（Ontario）"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><b>Cape Breton 區域市政府</b>（加拿大 Nova Scotia）：保安事故，12 月 7 日起；部分服務暫停。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕Cape Breton 區域市政府（加拿大 Nova Scotia）：保安事故，12 月 7 日起；部分服務暫停",
+   "x": 120.0,
+   "y": 44.0,
+   "label": "Cape Breton 區域市政府"
+  },
+  {
+   "html": "<span class=\"note\">〔歐洲〕</span><b>Munich Re 再保險集團</b>（德國）：多間集團公司被攻擊，全球對外系統下線；12 月 7 日起分階段恢復，旗下 ERGO 仍受影響（Cybersecurity Dive，12 月 9 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔歐洲〕Munich Re 再保險集團（德國）：多間集團公司被攻擊，全球對外系統下線；12 月 7 日起分階段恢復，旗下",
+   "x": 191.0,
+   "y": 42.0,
+   "label": "Munich Re（德國）"
+  },
+  {
+   "html": "<span class=\"note\">〔歐洲〕</span><b>捷克內政部</b>：「非常嚴重」攻擊，12 月 11 日切斷整個網絡；護照、身份證及駕駛執照手續暫停，警方調查（BleepingComputer，12 月 11 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔歐洲〕捷克內政部：「非常嚴重」攻擊，12 月 11 日切斷整個網絡；護照、身份證及駕駛執照手續暫停，警方調查（Blee",
+   "x": 196.0,
+   "y": 39.0,
+   "label": "捷克內政部"
+  },
+  {
+   "html": "<span class=\"note\">〔歐洲〕</span><b>希臘政府網上服務</b>：官員指屬 AI 輔助攻擊，上星期發現，12 月 9 日服務下線數小時；已恢復，明年 1 月起強制多重認證（美聯社，12 月 10 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔歐洲〕希臘政府網上服務：官員指屬 AI 輔助攻擊，上星期發現，12 月 9 日服務下線數小時；已恢復，明年 1 月起強",
+   "x": 204.0,
+   "y": 52.0,
+   "label": "希臘政府網上服務"
+  },
+  {
+   "html": "<span class=\"note\">〔歐洲〕</span><b>英國工黨</b>：網絡事故，12 月 9 日公布，數碼競選及會員系統下線；已受控，調查中（The Record，12 月 10 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔歐洲〕英國工黨：網絡事故，12 月 9 日公布，數碼競選及會員系統下線；已受控，調查中（The Record，12 月",
+   "x": 178.0,
+   "y": 39.0,
+   "label": "英國工黨"
+  },
+  {
+   "html": "<span class=\"note\">〔歐洲〕</span><b>荷蘭 Tilburg 市政府</b>：12 月 11 日部分系統下線；面對面預約全部取消，未知何時恢復（DutchNews，12 月 14 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔歐洲〕荷蘭 Tilburg 市政府：12 月 11 日部分系統下線；面對面預約全部取消，未知何時恢復（DutchNew",
+   "x": 185.0,
+   "y": 38.0,
+   "label": "荷蘭 Tilburg 市政府"
+  },
+  {
+   "html": "<span class=\"note\">〔歐洲〕</span><b>Nestlé</b>（瑞士）：員工、消費者及合作夥伴資料被盜，12 月 10 日證實；兩個勒索組織聲稱責任，調查中（BleepingComputer，12 月 10 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔歐洲〕Nestlé（瑞士）：員工、消費者及合作夥伴資料被盜，12 月 10 日證實；兩個勒索組織聲稱責任，調查中（Bl",
+   "x": 187.0,
+   "y": 44.0,
+   "label": "Nestlé（瑞士）"
+  },
+  {
+   "html": "<span class=\"note\">〔歐洲〕</span><a href=\"../archive/2026-12-15.html#s-airlines\">12 月 15 日舊報：LOT Polish Airlines</a>：經外判商資料被盜，周末證實；人數未公布（The Record）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔歐洲〕12 月 15 日舊報：LOT Polish Airlines：經外判商資料被盜，周末證實；人數未公布（The ",
+   "x": 201.0,
+   "y": 38.0,
+   "label": "LOT Polish Airlines（Warsaw）"
+  },
+  {
+   "html": "<span class=\"note\">〔歐洲〕</span><a href=\"../archive/2026-12-15.html#s-airlines\">12 月 15 日舊報：支付公司 Apexx</a>（英國；Ryanair、Jet2 等）：資料外洩；Apexx 指已受控，Ryanair 暫停經其付款（Al Jazeera，12 月 12 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔歐洲〕12 月 15 日舊報：支付公司 Apexx（英國；Ryanair、Jet2 等）：資料外洩；Apexx 指已受",
+   "x": 182.0,
+   "y": 40.0,
+   "label": "支付公司 Apexx（London）"
+  },
+  {
+   "html": "<span class=\"note\">〔亞太〕</span><a href=\"../archive/2026-12-17.html#s-eclass\"><b>香港 eClass</b></a>：惡意攻擊，12 月 14 日起；約 50 間學校資料被存取，12 月 18 日（香港時間 19 日）09:00 起分階段恢復，各校進度唔同（RTHK，12 月 19 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔亞太〕香港 eClass：惡意攻擊，12 月 14 日起；約 50 間學校資料被存取，12 月 18 日（香港時間 1",
+   "x": 293.0,
+   "y": 68.0,
+   "label": "香港 eClass"
+  },
+  {
+   "html": "<span class=\"note\">〔亞太〕</span><a href=\"../archive/2026-12-15.html#s-epd\">12 月 15 日舊報：香港環保署電器捐贈系統</a>：承辦商系統被入侵，約 5,400 人資料涉外洩；承辦商七日內交報告（RTHK，12 月 15 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔亞太〕12 月 15 日舊報：香港環保署電器捐贈系統：承辦商系統被入侵，約 5,400 人資料涉外洩；承辦商七日內交報",
+   "x": 298.0,
+   "y": 69.0,
+   "label": "香港環保署電器捐贈系統"
+  },
+  {
+   "html": "<span class=\"note\">〔亞太〕</span><b>渣打銀行網上銀行</b>（香港、新加坡、印度、巴基斯坦、肯雅、尼日利亞等）：據報有人企圖入侵，12 月 5 至 6 日暫停網上及手機銀行最長約 45 小時；大部分市場已恢復（unwire.hk，12 月 8 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔亞太〕渣打銀行網上銀行（香港、新加坡、印度、巴基斯坦、肯雅、尼日利亞等）：據報有人企圖入侵，12 月 5 至 6 日暫",
+   "x": 282.0,
+   "y": 89.0,
+   "label": "渣打銀行網上銀行（亞洲及非洲）"
+  },
+  {
+   "html": "<span class=\"note\">〔亞太〕</span><b>新加坡 Changi 機場集團</b>：雲端系統被入侵，12 月 6 日發現；約 170 萬名旅客訂位及護照資料外洩，調查中（法新社，12 月 10 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔亞太〕新加坡 Changi 機場集團：雲端系統被入侵，12 月 6 日發現；約 170 萬名旅客訂位及護照資料外洩，調",
+   "x": 287.0,
+   "y": 90.0,
+   "label": "新加坡 Changi 機場集團"
+  },
+  {
+   "html": "<span class=\"note\">〔亞太〕</span><a href=\"../archive/2026-12-15.html#s-woolies\">12 月 15 日舊報：Woolworths 超市</a>（澳洲、紐西蘭）：約 1,400 萬名客戶紀錄被取得，其後再有事故；網上購物仍未恢復，部分系統關閉令多州貨架缺貨（RTHK 引法新社，12 月 15 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔亞太〕12 月 15 日舊報：Woolworths 超市（澳洲、紐西蘭）：約 1,400 萬名客戶紀錄被取得，其後再有",
+   "x": 331.0,
+   "y": 124.0,
+   "label": "Woolworths（澳洲、紐西蘭）"
+  },
+  {
+   "html": "<span class=\"note\">〔亞太〕</span><b>澳洲郵政</b>：約 500 萬名客戶及 33.5 萬名員工資料外洩，無銀行資料；調查中（Fortune，12 月 13 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔亞太〕澳洲郵政：約 500 萬名客戶及 33.5 萬名員工資料外洩，無銀行資料；調查中（Fortune，12 月 13",
+   "x": 325.0,
+   "y": 128.0,
+   "label": "澳洲郵政"
+  },
+  {
+   "html": "<span class=\"note\">〔亞太〕</span><b>LG Energy Solution</b>（南韓）：12 月 6 日網絡攻擊令全球 15 間電池廠停產；12 月 9 日全部復產（Fortune，12 月 13 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔亞太〕LG Energy Solution（南韓）：12 月 6 日網絡攻擊令全球 15 間電池廠停產；12 月 9 ",
+   "x": 307.0,
+   "y": 53.0,
+   "label": "LG Energy Solution（南韓）"
+  },
+  {
+   "html": "<span class=\"note\">〔亞太〕</span><b>三得利 Suntory</b>（日本）：網絡攻擊令系統故障，12 月 11 日停止出貨；12 日改用替代系統恢復出貨（NHK，12 月 12 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔亞太〕三得利 Suntory（日本）：網絡攻擊令系統故障，12 月 11 日停止出貨；12 日改用替代系統恢復出貨（N",
+   "x": 319.0,
+   "y": 54.0,
+   "label": "三得利 Suntory（日本）"
+  },
+  {
+   "html": "<span class=\"note\">〔亞太〕</span><b>全日空 ANA</b>（日本）：里數會員及貨運系統發現未經授權存取；網上值機等會員服務及國內貨運受理暫停，貨運未有恢復時間（NHK，12 月 13 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔亞太〕全日空 ANA（日本）：里數會員及貨運系統發現未經授權存取；網上值機等會員服務及國內貨運受理暫停，貨運未有恢復時",
+   "x": 324.0,
+   "y": 56.0,
+   "label": "全日空 ANA（日本）"
+  },
+  {
+   "html": "<span class=\"note\">〔拉丁美洲〕</span><b>巴西聯邦儲蓄銀行 Caixa</b>：入侵延續逾一個月，12 月 9 日再關閉部分內部系統；11 月已證實約 760 萬名客戶資料外洩，聯邦警察調查（TV SIM Brasil，12 月 10 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔拉丁美洲〕巴西聯邦儲蓄銀行 Caixa：入侵延續逾一個月，12 月 9 日再關閉部分內部系統；11 月已證實約 760",
+   "x": 132.0,
+   "y": 106.0,
+   "label": "巴西聯邦儲蓄銀行 Caixa"
+  },
+  {
+   "html": "<span class=\"note\">〔非洲〕</span><b>南非 Transnet 港口碼頭</b>：12 月 4 日發現惡意軟件，五個貨櫃碼頭受影響，宣布不可抗力；12 月 8 日恢復作業，約七成產能（Hackread，12 月 8 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔非洲〕南非 Transnet 港口碼頭：12 月 4 日發現惡意軟件，五個貨櫃碼頭受影響，宣布不可抗力；12 月 8 ",
+   "x": 211.0,
+   "y": 120.0,
+   "label": "南非 Transnet 港口碼頭"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><a href=\"../archive/2026-12-16.html#s-indigo\"><b>Indigo 書店（經外判商 Yotpo）</b></a>（加拿大 Toronto）：評論服務商被入侵，部分客戶姓名、電郵、電話外洩，12 月 12 日證實（Global News，12 月 15 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕Indigo 書店（經外判商 Yotpo）（加拿大 Toronto）：評論服務商被入侵，部分客戶姓名、電郵、電話",
+   "x": 100.6,
+   "y": 46.3,
+   "label": "Indigo 書店（Toronto）"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><a href=\"../archive/2026-12-16.html#s-allstate\"><b>Allstate 保險</b></a>（美國 Illinois）：11 月中起服務中斷，公司指屬「AI 驅動」攻擊；12 月 15 日向證交會申報（BleepingComputer，12 月 16 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕Allstate 保險（美國 Illinois）：11 月中起服務中斷，公司指屬「AI 驅動」攻擊；12 月 1",
+   "x": 92.2,
+   "y": 47.9,
+   "label": "Allstate 保險（美國 Illinois）"
+  },
+  {
+   "html": "<span class=\"note\">〔歐洲〕</span><a href=\"../archive/2026-12-16.html#s-redsys\"><b>Redsys 支付網關</b></a>（西班牙）：黑色星期五發現入侵，約 50 萬張卡資料外洩（BleepingComputer、Xataka，12 月 15 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔歐洲〕Redsys 支付網關（西班牙）：黑色星期五發現入侵，約 50 萬張卡資料外洩（BleepingComputer",
+   "x": 176.3,
+   "y": 49.6,
+   "label": "Redsys 支付網關（西班牙 Madrid）"
+  },
+  {
+   "html": "<span class=\"note\">〔亞太〕</span><a href=\"../archive/2026-12-16.html#s-trendmicro\"><b>趨勢科技 Trend Micro</b></a>（日本東京）：NemesIIS 攻擊後被入侵，合作夥伴入口憑證被盜（BleepingComputer，12 月 15 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔亞太〕趨勢科技 Trend Micro（日本東京）：NemesIIS 攻擊後被入侵，合作夥伴入口憑證被盜（Bleepi",
+   "x": 319.7,
+   "y": 54.3,
+   "label": "趨勢科技（日本東京）"
+  },
+  {
+   "html": "<span class=\"note\">〔歐洲〕</span><a href=\"../archive/2026-12-20.html#s-orlen\"><b>Orlen 能源集團</b></a>（波蘭、立陶宛、斯洛伐克、捷克）：勒索軟件攻擊，12 月 17 日公布；油站付款同燃料分銷 12 月 18 日起逐步恢復（The Record，12 月 18 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔歐洲〕Orlen 能源集團（波蘭、立陶宛、斯洛伐克、捷克）：勒索軟件攻擊，12 月 17 日公布；油站付款同燃料分銷 "
+  },
+  {
+   "html": "<span class=\"note\">〔歐洲〕</span><b>Tauron 電力</b>（波蘭）：兩間零售子公司客戶資料可能被盜，12 月 17 日公布；調查中（The Record，12 月 18 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔歐洲〕Tauron 電力（波蘭）：兩間零售子公司客戶資料可能被盜，12 月 17 日公布；調查中（The Record"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><a href=\"../archive/2026-12-20.html#s-albertabreach\"><b>Alberta 省政府測試系統</b></a>（加拿大）：12 月 12 日外洩，最多約 35 萬人；點算中（Global News，12 月 19 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕Alberta 省政府測試系統（加拿大）：12 月 12 日外洩，最多約 35 萬人；點算中（Global Ne"
+  },
+  {
+   "html": "<span class=\"note\">〔亞太〕</span><a href=\"../archive/2026-12-20.html#s-majica\"><b>泛太平洋國際控股 majica 電子貨幣</b></a>（日本）：伺服器被入侵，近 75 萬客戶資料懷疑外洩（RTHK 引共同社，12 月 20 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔亞太〕泛太平洋國際控股 majica 電子貨幣（日本）：伺服器被入侵，近 75 萬客戶資料懷疑外洩（RTHK 引共同社"
+  },
+  {
+   "html": "<span class=\"note\">〔亞太〕</span><a href=\"../archive/2026-12-21.html#s-bmsec\"><b>香港多間證券行</b></a>：鴻昇證券系統被入侵，13 間經紀涉未授權交易，港交所話其他參與者亦報告類似問題；鴻昇更換伺服器、網上交易暫停（RTHK，12 月 21 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔亞太〕香港多間證券行：鴻昇證券系統被入侵，13 間經紀涉未授權交易，港交所話其他參與者亦報告類似問題；鴻昇更換伺服器、"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><a href=\"../archive/2026-12-21.html#s-bcferries\"><b>BC Ferries 手機 app</b></a>（加拿大 BC）：保安漏洞，12 月 18 日公布並暫停 app 訂位功能，未有恢復時間（Global News，12 月 20 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕BC Ferries 手機 app（加拿大 BC）：保安漏洞，12 月 18 日公布並暫停 app 訂位功能，未"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><a href=\"../archive/2026-12-21.html#s-quest\"><b>Quest Diagnostics</b></a>（美國）：10 月入侵，約 245 萬人資料外洩，通知中（BleepingComputer，12 月 20 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕Quest Diagnostics（美國）：10 月入侵，約 245 萬人資料外洩，通知中（BleepingCo"
+  },
+  {
+   "html": "<span class=\"note\">〔北美〕</span><a href=\"../archive/2026-12-21.html#s-olympus\"><b>Olympus Insurance</b></a>（美國 Florida）：據報勒索軟件，12 月初起系統停擺；12 月 21 日話系統已恢復，但未授權存取仍在進行（Insurance Journal，12 月 21 日）。",
+   "since": "2026-12-22",
+   "last": "2026-12-22",
+   "name": "〔北美〕Olympus Insurance（美國 Florida）：據報勒索軟件，12 月初起系統停擺；12 月 21 "
+  }
+ ],
+ "food": [
+  {
+   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#c62828;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">結業</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=No.+9+Restaurant+Lansdowne+Centre+5300+No+3+Road+Richmond+BC\" target=\"_blank\" rel=\"noopener\">九記 No. 9 Restaurant（Richmond） 📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 港式茶餐廳・小炒・燒味・24 小時｜評分暫未核實</p><p style=\"margin:0\">Lansdowne Centre（No. 3 Road 5300 號）開業 28 年、全年 24 小時營業嘅港式餐廳，菜單有 400 多款。店方話暫定 12 月 28 日最後營業（可能早或遲一日），原因係加租、人手同師傅年紀大。</p><p class=\"chk\" style=\"margin:4px 0 0\">已核實・<a href=\"https://www.singtao.ca/7718068/\">星島日報</a>、<a href=\"https://nomsmagazine.com/no9-restaurant-lansdowne-richmond-closing/\">Noms Magazine</a></p></article>",
+   "last": "2026-12-22",
+   "name": "結業九記 No. 9 Restaurant（Richmond）"
+  },
+  {
+   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#b26a00;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">即將開業</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Mixue+Union+Square+Richmond+BC\" target=\"_blank\" rel=\"noopener\">蜜雪冰城 Mixue（Richmond・Burnaby） 📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 雪糕・珍珠奶茶・果茶・咖啡｜暫未有評分</p><p style=\"margin:0\">香港上市、全球分店數目多過麥當勞嘅連鎖飲品店，美國加盟網站列出 Richmond Union Square 同 Burnaby Crystal Mall 兩間分店「即將開業」，未公布開業日期。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://www.singtao.ca/7717816/\">星島日報</a></p></article>",
+   "last": "2026-12-22",
+   "name": "即將開業蜜雪冰城 Mixue（Richmond・Burnaby）"
+  },
+  {
+   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#b26a00;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">即將開業</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=8740+Beckwith+Rd+Richmond+BC\" target=\"_blank\" rel=\"noopener\">會館 Merchant House（Richmond） 📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 雞尾酒吧・港式小菜｜暫未有評分</p><p style=\"margin:0\">Bridgeport 站附近 Beckwith Road 8740 號、The Story Café 樓上嘅酒吧餐廳，38 個座位。12 月 18 日（周五）試業，初期只有雞尾酒（以茶、陳皮、花椒、桂花、龍眼、豆腐等入酒），1 月正式開業再加松露雲吞、避風塘軟殼蟹、和牛煲仔飯等菜式。周三至周日 17:00 至午夜。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://www.singtao.ca/7713606/\">星島日報</a></p></article>",
+   "last": "2026-12-22",
+   "name": "即將開業會館 Merchant House（Richmond）"
+  },
+  {
+   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#2e7d32;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">新開</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Shamrock+Storehouse+2610+Main+St+Vancouver+BC\" target=\"_blank\" rel=\"noopener\">Shamrock Storehouse（Vancouver） 📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 愛爾蘭酒吧・小食｜暫未有評分</p><p style=\"margin:0\">Mount Pleasant 區 Main Street 2610 號、前 Tocador 酒吧位，12 月 10 日開張嘅愛爾蘭酒吧，有 Guinness、Harp、Kilkenny 生啤同本地啤酒，廚房唔用炸爐做酒吧小食。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://nomsmagazine.com/new-shamrock-storehouse-main-street-spotted/\">Noms Magazine</a></p></article>",
+   "last": "2026-12-22",
+   "name": "新開Shamrock Storehouse（Vancouver）"
+  },
+  {
+   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#2e7d32;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">新開</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Banya+Korean+Restaurant+4720+McClelland+Rd+Richmond+BC\" target=\"_blank\" rel=\"noopener\">Banya Korean（Richmond） 📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 韓國菜｜暫未有評分</p><p style=\"margin:0\">Central at Garden City 商場（McClelland Road）、前 Bánh Mì Très Bon 舖位，12 月初開張，主打紫菜飯卷、飯碗、炒年糕、韓式炸雞同雪花冰，有燒酒同米酒。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://nomsmagazine.com/banya-korean-richmond-open/\">Noms Magazine</a></p></article>",
+   "last": "2026-12-22",
+   "name": "新開Banya Korean（Richmond）"
+  },
+  {
+   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#2e7d32;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">新開</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Wabi+Izakaya+9020+Capstan+Way+Richmond+BC\" target=\"_blank\" rel=\"noopener\">Wabi Izakaya &amp; Sushi Bar（Richmond） 📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 日本居酒屋・壽司｜暫未有評分</p><p style=\"margin:0\">Capstan Way 9020 號、前 Manzo Itamae 舖位，12 月 5 日正式開張嘅居酒屋，有即叫即整嘅壽司刺身吧、串燒同和牛炒飯。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://nomsmagazine.com/new-wabi-izakaya-richmond-open/\">Noms Magazine</a></p></article>",
+   "last": "2026-12-22",
+   "name": "新開Wabi Izakaya & Sushi Bar（Richmond）"
+  },
+  {
+   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#2e7d32;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">新開</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Cha+Kee+Continental+Sexsmith+Rd+Richmond+BC\" target=\"_blank\" rel=\"noopener\">茶記（Cha Kee）（Richmond）📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 港式茶餐廳｜暫未有評分</p><p style=\"margin:0\">人氣港式美食廣場檔口喺 Sexsmith Road 嘅 Continental 商場開咗第一間堂食茶餐廳，12 月 6 日正式開張，主打鐵板餐、咖喱麵包碗、燒味飯同蛋撻。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://nomsmagazine.com/new-cha-kee-continental-richmond-open/\">Noms Magazine</a></p></article>",
+   "last": "2026-12-22",
+   "name": "新開茶記（Cha Kee）（Richmond）"
+  },
+  {
+   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#c62828;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">結業</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=The+Cascade+Room+2616+Main+St+Vancouver+BC\" target=\"_blank\" rel=\"noopener\">The Cascade Room（Vancouver） 📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 西岸／英式酒吧菜・雞尾酒｜⭐ 4.3（Google，918 則）・OpenTable 4.4（56 則）</p><p style=\"margin:0\">Main Street 2616 號開咗 19 年嘅雞尾酒吧兼餐廳，12 月 14 日宣布 12 月 31 日最後營業，原因未公布。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://nomsmagazine.com/cascade-room-main-street-closing\">Noms Magazine</a></p></article>",
+   "last": "2026-12-22",
+   "name": "結業The Cascade Room（Vancouver）"
+  },
+  {
+   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#c62828;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">結業</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Chuan+Noodle+House+Union+Square+Capstan+Way+Richmond+BC\" target=\"_blank\" rel=\"noopener\">Chuan Noodle House（Richmond） 📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 重慶麵・川菜｜暫未有評分</p><p style=\"margin:0\">Capstan Way Union Square 商場嘅重慶麵店，8 月先開，12 月 14 日被發現已關門，舖位已轉手並喺度裝修。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://nomsmagazine.com/chuan-noodle-house-union-square-closure/\">Noms Magazine</a></p></article>",
+   "last": "2026-12-22",
+   "name": "結業Chuan Noodle House（Richmond）"
+  },
+  {
+   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#c62828;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">結業</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Franklin+Food+Lab+1600+Franklin+St+Vancouver+BC\" target=\"_blank\" rel=\"noopener\">Franklin Food Lab（Vancouver） 📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 日式拉麵（急凍外賣）｜⭐ 5.0（Uber Eats，60 個評分）・單一來源</p><p style=\"margin:0\">Zakkushi 集團喺 Franklin Street 1600 號賣急凍拉麵包嘅小店，12 月 11 日永久結業。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://nomsmagazine.com/franklin-food-lab-closure/\">Noms Magazine</a></p></article>",
+   "last": "2026-12-22",
+   "name": "結業Franklin Food Lab（Vancouver）"
+  },
+  {
+   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#c62828;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">結業</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=CoCo+Bubble+Tea+6231+Kingsway+Burnaby+BC\" target=\"_blank\" rel=\"noopener\">CoCo 都可 Edmonds 店（Burnaby） 📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 珍珠奶茶・飲品｜暫未有評分</p><p style=\"margin:0\">Kingsway 6231 號嘅珍珠奶茶店，2020 年開業，12 月中前無聲無息結業，窗口已貼出售招牌。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://nomsmagazine.com/coco-edmonds-kingsway-closure/\">Noms Magazine</a></p></article>",
+   "last": "2026-12-22",
+   "name": "結業CoCo 都可 Edmonds 店（Burnaby）"
+  },
+  {
+   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#c62828;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">結業</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Chef+Tony+Empire+Centre+No.+3+Road+Richmond+BC\" target=\"_blank\" rel=\"noopener\">Chef Tony（逸東）（Richmond）📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 粵菜・點心・海鮮｜⭐ 3.9（Google，1,886 則）・TripAdvisor 3.7（92 則）</p><p style=\"margin:0\">No. 3 Road Empire Centre 嘅得獎點心酒家開咗 12 年，12 月 7 至 8 日突然停業。微信公告同 Vansky 指係結業，門口告示就寫「暫停營業至另行通知」，原因未公布。</p><p class=\"chk\" style=\"margin:4px 0 0\">各方說法有出入・<a href=\"https://nomsmagazine.com/chef-tony-richmond-temporarily-closed\">Noms Magazine（引 Vansky）</a></p></article>",
+   "last": "2026-12-22",
+   "name": "結業Chef Tony（逸東）（Richmond）"
+  }
+ ],
+ "watch": [
+  {
+   "d": "2026-12-23",
+   "t": "06:30",
+   "z": false,
+   "title": "加拿大統計局公布 10 月 GDP",
+   "why": "加息後經濟有冇放慢嘅重要數據。"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "",
+   "z": false,
+   "title": "美國公布 11 月 PCE 物價指數同第三季 GDP 終值",
+   "why": "影響聯儲局 1 月議息預期同美股。"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "",
+   "z": false,
+   "title": "美股平安夜提早收市",
+   "why": "假期前成交通常偏低。"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "",
+   "z": true,
+   "title": "破邊洲新預約規則生效",
+   "why": "無故缺席六個月內唔准再預約。"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "",
+   "z": false,
+   "title": "美股聖誕休市",
+   "why": "加拿大同香港亦係公眾假期。"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "",
+   "z": true,
+   "title": "陸路口岸回港高峰，下晝至傍晚",
+   "why": "香港親友北上過節，回程可以避開呢段時間。"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "",
+   "z": true,
+   "title": "人大常委會審議港澳區人大代表選舉辦法同人工智能法",
+   "why": "影響港區人大代表選舉同內地 AI 監管。"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "",
+   "z": true,
+   "title": "西九至大角咀海濱行人通道開放",
+   "why": "12 月 30 日紅磡海濱有 5,000 架無人機表演。"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "",
+   "z": false,
+   "title": "Richmond 九記暫定最後營業",
+   "why": "可能提早或延後一日。"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "",
+   "z": false,
+   "title": "美國對加拿大汽車同零件關稅原定加至 50%",
+   "why": "Carney 話協議「接近達成」，談判假期繼續。"
+  },
+  {
+   "d": "2027-01-30",
+   "t": "",
+   "z": false,
+   "title": "前總理 Paul Martin 國葬（Ottawa）",
+   "why": "之前會有遺體瞻仰。"
+  }
+ ],
+ "hot": [],
+ "gas": [
+  {
+   "t": "2026-12-22 18:42",
+   "v": 168.9
+  }
+ ],
+ "hsi": [
+  {
+   "d": "2026-12-21",
+   "v": 22214
+  },
+  {
+   "d": "2026-12-22",
+   "v": 22230
+  }
+ ]
+}

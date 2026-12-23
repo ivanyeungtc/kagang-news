@@ -83,10 +83,53 @@ Under **Settings → Secrets and variables → Actions**:
 
 GitHub Pages must be set to **Deploy from a branch**, `main`, `/ (root)`.
 
+## 4. GitHub edition (preview)
+
+Page: https://ivanyeungtc.github.io/kagang-news/preview/ · Workflow: [`edition.yml`](../.github/workflows/edition.yml) · Code: [`auto/`](../auto)
+
+| Time | Run | Uses Gemini |
+| --- | --- | --- |
+| 07:23 | New edition. Archives the day before | Yes |
+| 12:08 | Update | Yes |
+| 18:38 | Update | Yes |
+| 20:22 | Gas, markets, weather and tides only | No |
+
+GitHub may start scheduled runs late. A full run takes about 10 to 25 minutes.
+
+```mermaid
+flowchart TD
+  F[49 RSS feeds] --> W[Gemini writes stories<br/>three groups of tabs]
+  W --> C[Gemini checks each story<br/>against its own sources]
+  C --> N[Code removes unsupported figures<br/>and counts independent sources]
+  N --> P[Commons photo search<br/>Gemini chooses and looks]
+  O[Open data: weather, warnings,<br/>tides, markets, gas] --> R[Fill the page template]
+  P --> R
+  R --> S[Commit preview/ and rebuild the site]
+```
+
+| File | Purpose |
+| --- | --- |
+| `auto/config.json` | Feeds, Gemini models, next rate meetings |
+| `auto/news.py` | Writing rules and the checks |
+| `auto/photos.py` | Photo search, licences and picture check |
+| `auto/data.py` | Weather, tides, markets, gas, map locations |
+| `auto/render.py`, `auto/template.html` | Page design |
+| `auto/build.py` | Runs everything |
+| `auto/corrections.json` | Corrections, as `[{"shown": "YYYY-MM-DD", "text": "..."}]` |
+| `preview/state.json` | Today's stories, incidents, restaurants, calendar and history |
+
+**Limits:** the free Gemini tier allowed 20 requests a day for each model when tested on 2026-12-23. The builder rotates through seven models and falls back to lighter ones when they are busy. If Gemini writes nothing, the previous page stays online. If one group of tabs fails, the next run retries it.
+
+**Each year:** update `rate_meetings` in `auto/config.json` after every rate decision.
+
+**To switch over:** set `OUT_DIR` to `.` and `base_url` to the site root, commit the whole site instead of `preview/`, then pause the Claude edition schedules and the sync.
+
 ## Common tasks
 
 | Task | How |
 | --- | --- |
+| Build the GitHub edition now | **Actions → Build edition → Run workflow** |
+| Add or remove a news feed | Edit `feeds` in `auto/config.json` |
 | Run Gemini again | **Actions → Gemini analysis → Run workflow** |
 | Replace the Gemini key | Create a new key, update the `GEMINI_API_KEY` secret, then delete the old key in AI Studio |
 | Change what Gemini writes | Edit `PROMPT` and `SCHEMA` in `gemini_analysis.py`. Pushing the change starts a run |

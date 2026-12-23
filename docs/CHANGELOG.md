@@ -11,7 +11,7 @@ Dates are Vancouver time. Entries before 2026-12-22 come from the schedule instr
 - Shortened Gemini retries so that it moves to another model sooner.
 - The first scheduled sync, at 20:45, found no change and made no commit.
 - Added this documentation, and `.nojekyll` so that GitHub Pages serves the files as they are.
-- Decided to check runs through 2026-12-24 and, if they pass, pause the Claude edition schedules.
+- Decided that the newspaper will run on GitHub alone, without Claude. The Claude schedules stay on until the GitHub version is ready. This replaces the earlier plan to pause them after 2026-12-24.
 
 ## 2026-12-17
 

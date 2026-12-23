@@ -75,9 +75,25 @@ Compiled on 2026-12-22 from the Claude schedule instructions, the live page and 
 | G5 | Check for keys and personal details before every push | ✅ |
 | G6 | Document requirements, features and workflow in the repository (2026-12-22) | ✅ |
 | G7 | Check two days of runs, through 2026-12-24 | ⏳ |
-| G8 | If G7 passes, pause the four Claude edition schedules. **The newspaper and Gemini page then stop updating** | ⏳ |
+| G8 | Pause the Claude edition schedules and the sync **only after** the GitHub version in section 6 has run well alongside them | ⏳ |
 
-## 6. Removed or excluded on request
+## 6. Running on GitHub alone
+
+Requested on 2026-12-22. After the switch, no scheduled task may use Claude. GitHub Actions does the work and Gemini does the writing.
+
+| ID | Requirement | Status |
+| --- | --- | --- |
+| H1 | GitHub Actions collects news from sources three times a day | ⏳ |
+| H2 | Gemini selects, merges, ranks and summarises stories in Traditional Chinese | ⏳ |
+| H3 | Check labels are set by counting independent sources, not by the model's opinion | ⏳ |
+| H4 | GitHub Actions finds licensed photos on Wikimedia Commons and adds credit | ⏳ |
+| H5 | Weather, tides and markets come from open data services | ⏳ |
+| H6 | GitHub Actions archives each edition and publishes the site | ⏳ |
+| H7 | Build it as a separate preview page first, so the current newspaper is not affected | ⏳ |
+
+Not yet settled: gas prices, restaurants, the cyber map and the private news database, which have no confirmed free source or method.
+
+## 7. Removed or excluded on request
 
 | Item | Status |
 | --- | --- |

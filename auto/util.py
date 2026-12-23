@@ -121,7 +121,7 @@ CALLS = []
 
 
 def gemini(models, prompt, schema, images=(), label="", lite=()):
-    """Try the strong models twice, with a pause, before settling for the lite ones."""
+    """Try the strong models for up to six minutes, then settle for the lite ones."""
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         raise SystemExit("The repository secret GEMINI_API_KEY is missing or empty.")
@@ -132,12 +132,14 @@ def gemini(models, prompt, schema, images=(), label="", lite=()):
                        "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema,
                                             "maxOutputTokens": 60000}}).encode()
     last = ""
-    dead = set()
+    dead, start = set(), time.time()
     for rnd, group in enumerate((models, models, list(lite) or models, list(lite) or models)):
         for m in [x for x in group if x not in dead]:
             t0 = time.time()
+            if rnd < 2 and lite and t0 - start > 360:
+                break
             try:
-                r = json.loads(get(f"{API}/models/{m}:generateContent", 170, body,
+                r = json.loads(get(f"{API}/models/{m}:generateContent", 150, body,
                                    {"Content-Type": "application/json", "x-goog-api-key": key}))
                 c = (r.get("candidates") or [{}])[0]
                 txt = "".join(p.get("text", "") for p in c.get("content", {}).get("parts", []) if not p.get("thought"))
@@ -153,5 +155,6 @@ def gemini(models, prompt, schema, images=(), label="", lite=()):
             except (ValueError, OSError) as e:
                 last = str(e)[:160]
             print(f"gemini {label}: {m} failed after {time.time() - t0:.0f}s: {last}")
-        time.sleep(45 if rnd == 0 else 20)
+        if not (rnd == 1 and lite):
+            time.sleep(30)
     raise RuntimeError(f"Gemini failed for {label}: {last}")

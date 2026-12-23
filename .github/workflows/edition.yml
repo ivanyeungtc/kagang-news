@@ -30,7 +30,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MODE: ${{ inputs.mode || 'full' }}
-        run: python3 auto/build.py "$MODE"
+        run: python3 -u auto/build.py "$MODE"
       - name: Commit and rebuild the site
         env:
           GH_TOKEN: ${{ github.token }}

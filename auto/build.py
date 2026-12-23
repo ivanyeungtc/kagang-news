@@ -3,7 +3,7 @@
 full  read feeds, write and check stories, add photos, refresh all data
 data  refresh gas, markets, weather and tides only (no Gemini)
 """
-import datetime as dt, json, os, re, shutil, sys
+import concurrent.futures as cf, datetime as dt, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import data as D
 from news import IMP, TABS, accept, order, verify, write_group
@@ -80,18 +80,29 @@ def news(cfg, st):
         x["i"] = n
     by_id = {x["i"]: x for x in items}
     print(f"{len(items)} new items from {sum(1 for s in status if s[1])}/{len(status)} feeds")
-    failed = 0
+    failed, jobs = 0, []
     for tabs in cfg["groups"]:
         mine = [x for x in items if x["t"] in tabs or (x["t"] == "food" and "richmond" in tabs)
                 or (x["t"] in ("tech", "hk", "world", "canada", "bc") and "cyber" in tabs and re.search(r"cyber|hack|breach|ransom|外洩|黑客|網絡攻擊|勒索", x["title"] + x["text"], re.I))]
-        if not mine:
-            continue
+        if mine:
+            jobs.append((tabs, mine))
+
+    def draft(job):
+        tabs, mine = job
         try:
             r = write_group(cfg, tabs, mine, st, TODAY)
-            wrote = len(r["stories"])
+            r["wrote"] = len(r["stories"])
             verify(cfg, r, by_id, tabs, LOG)
+            return r
         except RuntimeError as e:
-            failed += 1; LOG.append(str(e)); continue
+            LOG.append(str(e))
+    with cf.ThreadPoolExecutor(3) as pool:
+        drafts = list(pool.map(draft, jobs))
+    for (tabs, mine), r in zip(jobs, drafts):
+        if not r:
+            failed += 1
+            continue
+        wrote = r["wrote"]
         n = accept(r, by_id, st, TODAY, LOG)
         print(f"{'+'.join(tabs)}: {len(mine)} items, {wrote} written, {len(r["stories"])} passed the check, {n} added")
         for c in r.get("comments", []):
@@ -130,7 +141,7 @@ def news(cfg, st):
             st["incidents"].append(o)
     for x in items:
         if x["t"] != "food": seen[x["url"]] = TODAY
-    if failed == len(cfg["groups"]):
+    if failed == len(jobs) and jobs:
         sys.exit("Gemini wrote nothing. The previous page is unchanged.\n" + "\n".join(LOG))
     if failed:      # let the next run retry the items of a failed group
         bad = [g for g in cfg["groups"] if not any(c.startswith("check " + "+".join(g)) for c in CALLS)]

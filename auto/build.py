@@ -118,7 +118,7 @@ def news(cfg, st):
         story_of = {x["u"]: s["id"] for s in st["stories"] for x in s["src"]}
         for w in r.get("upcoming", []):
             x = by_id.get(w["item"])
-            if x and re.fullmatch(r"\d{4}-\d\d-\d\d", w["date"]) and TODAY <= w["date"] <= ago(-30) and not any(w["title"] == o["title"] or (story_of.get(x["url"]) and o.get("s") == story_of[x["url"]]) for o in st["watch"]):
+            if x and x["t"] != "food" and re.fullmatch(r"\d{4}-\d\d-\d\d", w["date"]) and TODAY <= w["date"] <= ago(-30) and not any(w["title"] == o["title"] or (story_of.get(x["url"]) and o.get("s") == story_of[x["url"]]) for o in st["watch"]):
                 st["watch"].append({"d": w["date"], "t": w["time"] if re.fullmatch(r"\d\d:\d\d", w["time"] or "") else "", "z": w["hk"], "title": w["title"].rstrip("。"), "why": w["why"], "s": story_of.get(x["url"])})
         for f in r.get("food", []):
             x = by_id.get(f["item"])

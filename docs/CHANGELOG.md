@@ -9,6 +9,8 @@ Dates are Vancouver time. Entries before 2026-12-22 come from the schedule instr
 - Newer stories now rise on the front page, and a build after midnight no longer counts as the next day's edition.
 - Figures written in Chinese numerals are now checked against the sources.
 - Gave the writer and the checker one definition of 高影響, clearer Cantonese examples, and no required 「對你嘅影響」 when there is none.
+- Day 1 check: GitHub started the 12:08 build at 13:00 and had not started the evening ones by 21:27. Replaced the backup times with a start attempt every 30 minutes.
+- A cyber incident now stays on the map list when its story passes the check. Restored three that were dropped.
 - The second check now also covers analysis, calendar, restaurants and incidents.
 
 ## 2026-12-22

@@ -5062,6 +5062,42 @@
    "x": 98.3,
    "y": 59.7,
    "label": "傑克遜維爾大學（Jacksonville University）（Jacksonville）"
+  },
+  {
+   "name": "W3C（全球資訊網協會）",
+   "region": "北美",
+   "what": "全球資訊網協會（W3C）證實系統遭黑客入侵，內部資料庫、郵件、機密文件及原始碼遭外洩，目前已重置所有帳號密碼",
+   "u": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "n": "BleepingComputer",
+   "since": "2026-12-23",
+   "last": "2026-12-23",
+   "s": "s-261223x15"
+  },
+  {
+   "name": "DigiCert 及 Barnes & Noble",
+   "region": "北美",
+   "what": "黑客入侵 DigiCert 同 Barnes & Noble 等公司使用嘅第三方腳本，喺結帳頁面植入惡意程式碼以竊取顧客嘅信用卡資料",
+   "u": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "n": "BleepingComputer",
+   "since": "2026-12-23",
+   "last": "2026-12-23",
+   "s": "s-261223x16",
+   "x": 68.2,
+   "y": 49.6,
+   "label": "DigiCert（Lehi）"
+  },
+  {
+   "name": "富達國際英國分公司（Fidelity International UK）",
+   "region": "歐洲",
+   "what": "富達國際（Fidelity International）英國分公司證實發生資料外洩事件，成為近期多間英國投資平台受襲嘅最新受害機構",
+   "u": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "n": "The Record",
+   "since": "2026-12-23",
+   "last": "2026-12-23",
+   "s": "s-261223x17",
+   "x": 179.9,
+   "y": 38.5,
+   "label": "富達國際英國（London）"
   }
  ],
  "food": [

@@ -92,7 +92,7 @@ Requested on 2026-12-22. After the switch, no scheduled task may use Claude. Git
 | H7 | Separate preview page first, so the current newspaper is not affected | ✅ |
 | H8 | Keep every current feature except the Notion database (2026-12-22) | 🟡 See differences below |
 | H9 | A second Gemini pass checks stories, analysis, calendar, restaurants and incidents against their sources, and code removes figures the sources do not contain | 🟡 Built |
-| H10 | Backup start times, because GitHub skipped the first scheduled run (2026-12-23) | 🟡 Built; no scheduled run seen yet |
+| H10 | A start attempt every 30 minutes, because GitHub ran scheduled builds hours late or not at all (2026-12-23) | 🟡 Built |
 | H11 | Fresh stories lead the front page (2026-12-23) | 🟡 Built |
 
 🟡 here means it works in tests and is being compared with the Claude edition.

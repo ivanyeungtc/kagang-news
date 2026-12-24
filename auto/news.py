@@ -120,7 +120,7 @@ def extras(raw, by_id, names):
     """Everything besides the stories that would reach the page: calendar, restaurants, incidents."""
     out = []
     for kind, keys in (("upcoming", ("date", "time", "title", "why")), ("food", ("name", "area", "address", "status", "cuisine", "text")),
-                       ("incidents", ("name", "city", "country", "what")), ("resolved", ("no",))):
+                       ("incidents", ("name", "what")), ("resolved", ("no",))):
         for x in raw.get(kind) or []:
             src = by_id.get(x.get("item"))
             if not src or (kind == "resolved" and not 1 <= x["no"] <= len(names)):
@@ -166,6 +166,11 @@ def verify(cfg, raw, by_id, tabs, log, names=()):
         s["impact"], s["tab"] = c["impact"], c["tab"]
         keep.append(s)
     raw["stories"] = keep
+    story = {i: s for s in keep for i in s["items"]}
+    for n, (k, x, _) in enumerate(more):      # an incident whose story passed stays, in the checked words of that story
+        if k == "incidents" and n not in good and x["item"] in story:
+            raw["incidents"].append({**x, "what": story[x["item"]]["summary"].split("。")[0]})
+            log.append(f"check kept incident through its story: {x['name']}")
 
 
 def check_label(srcs):

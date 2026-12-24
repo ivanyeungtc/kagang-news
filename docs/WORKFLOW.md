@@ -94,7 +94,7 @@ Page: https://ivanyeungtc.github.io/kagang-news/preview/ · Workflow: [`edition.
 | 18:38 | Update | Yes |
 | 20:22 | Gas, markets, weather and tides only | No |
 
-GitHub may start scheduled runs late or skip them, so each time has backups: 07:52 and 08:37, 12:41 and 13:26, 19:11 and 19:56, and 20:53. A run does nothing if its slot is already built. `state.json` records the last build of each kind under `built`. A build between midnight and 05:00 still belongs to the day before. A full run takes about 10 to 25 minutes.
+These are the earliest times. GitHub starts scheduled runs late or skips them, so the workflow asks every 30 minutes. The first run that arrives after a slot builds it, and the others stop within seconds. If several slots were missed, only the latest is built. `state.json` records the last build of each kind under `built`. A build between midnight and 05:00 still belongs to the day before. A full run takes about 10 to 25 minutes.
 
 ```mermaid
 flowchart TD

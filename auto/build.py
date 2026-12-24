@@ -20,8 +20,8 @@ LOG = []
 HK = dt.timezone(dt.timedelta(hours=8))
 
 
-# Vancouver start times. GitHub can start a scheduled run late or never, so edition.yml asks more than once
-# for each slot, and due() lets only the first run that arrives do the work.
+# Vancouver start times. GitHub starts scheduled runs hours late or not at all, so edition.yml asks every
+# 30 minutes, and the first run that arrives after a slot builds it. The others stop at once.
 SLOTS = {"full": ("07:23", "12:08", "18:38"), "data": ("20:22",)}
 
 
@@ -190,9 +190,13 @@ def main():
     sp = f"{OUT}/state.json"
     st = load(sp if os.path.exists(sp) else f"{HERE}/seed.json")
     for k, v in (("comments", {}), ("cache", {}), ("status", []), ("built", {})): st.setdefault(k, v)
-    if os.environ.get("SCHEDULED") and not due(st["built"], MODE):
-        print(f"The {MODE} build for this slot is already done. Nothing to do.")
-        return
+    global MODE
+    if os.environ.get("SCHEDULED"):
+        MODE = next((m for m in ("full", "data") if due(st["built"], m)), "")
+        if not MODE:
+            print("The latest slot is already built. Nothing to do.")
+            return
+        print(f"Building the latest slot: {MODE}")
     if MODE == "full":
         if st["date"] != TODAY and (NOW.hour >= 5 or not st["date"]): new_day(st)      # a build after midnight still belongs to the day before
         status = news(cfg, st)
@@ -200,7 +204,7 @@ def main():
         try: add_photos(cfg, st, OUT, LOG)
         except Exception as e: LOG.append(f"photos stopped: {str(e)[:160]}")
     status = [(f, [0] * n, er) for f, n, er in st["status"]]
-    st["built"][MODE] = NOW.isoformat(timespec="minutes")
+    st["built"] |= {m: NOW.isoformat(timespec="minutes") for m in {MODE, "data"}}      # a full build refreshes the data too
     for s in st["stories"]:
         s.update({k: places(s[k]) for k in ("title", "summary", "why", "detail", "analysis")})
     for w in st["watch"]:

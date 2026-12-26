@@ -102,13 +102,27 @@
    "id": "s-261226h03",
    "sid": "261226-H03",
    "tab": "hk",
-   "title": "霜凍及寒警生效明料約9度　18間避寒中心開放",
-   "summary": "受強烈冬季季候風影響，本港寒冷天氣警告、強烈季候風信號、紅色火災危險警告生效，天文台下午 16:30 更發出霜凍警告。預測聽日（27日）市區最低氣溫約 9 度，新界嚴寒、高地接近冰點並可能有地面霜，民政事務總署已喺各區開放 18 間臨時避寒中心。",
+   "title": "強烈季候風信號03:45取消　市區最低仍約9度",
+   "summary": "天文台喺今日凌晨03:45取消強烈季候風信號，但受強烈冬季季候風影響，本港天氣依然寒冷。天文台預測今早市區最低氣溫喺9度左右，新界嚴寒，高地氣溫接近冰點。",
    "why": "香港天氣驟冷兼大風乾燥，讀者記得提醒喺香港嘅長者同親友留意保暖同小心防火。",
    "impact": "l",
-   "detail": "今日朝早各區氣溫普遍跌至 10 至 12 度，大帽山最低只得 1.1 度；SCMP 引述天文台指聽日新界高地或內陸可能低至 5 度。星期一朝早因為輻射冷卻仍然寒冷，要到下周二先開始回升，預計星期四最高 23 度，除夕日間溫暖但元旦又再轉涼。另外受天文大潮同季候風共同影響，今晚沿岸水位較正常稍高，部分低窪地區或有輕微水浸。臨時避寒中心會免費提供墊褥、毛氈或棉被、熱食同熱水，查詢熱線係 2572 8427；市民或團體想送贈物資要先向職員登記。",
-   "analysis": "今次寒流持續幾日但下周中就回暖至廿幾度，短時間內溫差好大，容易令長者同心血管病人身體吃不消。同時紅色火災危險警告生效，郊遊同家居用暖爐都要加倍留神。",
+   "detail": "天文台提醒市民要注意保暖，同埋關顧長者及慢性病患者。由於初時風勢頗大，空曠地方特別係高地嘅風寒效應明顯，計劃戶外活動嘅人要做好禦寒準備。",
+   "analysis": "雖然強烈季候風信號已經取消，但今早市區同高地仍然非常凍，戶外風寒效應唔可以輕視。呢類持續低溫天氣對長者同慢性病患者嘅風險通常比一般人高。",
    "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882953-20261227.htm",
+     "p": "香港電台報道，天文台喺凌晨03:45取消強烈季候風信號。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882948-20261227.htm",
+     "p": "香港電台引述天文台特別天氣提示，指今早市區最低約9度、高地接近冰點，提醒留意風寒效應。"
+    },
     {
      "n": "香港電台",
      "g": "rthk",
@@ -160,7 +174,7 @@
     }
    ],
    "pub": "2026-12-25T21:27-07:00",
-   "updated": "",
+   "updated": "2026-12-26T13:28-07:00",
    "photo": null,
    "q": [
     "Tai Mo Shan Hong Kong winter",
@@ -173,7 +187,8 @@
     "title": "天文台指本港今早普遍跌至12度或以下　明早市區料降至約9度"
    },
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261226h04",
@@ -210,7 +225,15 @@
    ],
    "pub": "2026-12-25T23:03-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261226-H04.jpg",
+    "cap": "香港立法會綜合大樓外景",
+    "by": "17jiangz1",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Legislative_Council_Complex.jpg",
+    "w": 640,
+    "h": 533
+   },
    "q": [
     "Legislative Council Complex Hong Kong",
     "Hong Kong small business shop",
@@ -222,7 +245,8 @@
     "title": "議員討論私隱條例網絡安全修例　倡違規罰則須具一定強度"
    },
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261226h05",
@@ -349,7 +373,15 @@
    ],
    "pub": "2026-12-25T21:58-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261226-H07.jpg",
+    "cap": "灣仔香港會議展覽中心入口",
+    "by": "Sebastiandoe5",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Convention_and_Exhibition_Centre_Entrance.jpg",
+    "w": 640,
+    "h": 480
+   },
    "q": [
     "Hong Kong Convention and Exhibition Centre Wan Chai",
     "Hong Kong dried seafood market",
@@ -357,7 +389,8 @@
    ],
    "rel": null,
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261226h08",
@@ -512,7 +545,15 @@
    ],
    "pub": "2026-12-26T01:26-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261226-W02.jpg",
+    "cap": "廣州北京路步行街街景",
+    "by": "Windmemories",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20250222_Street_scene_of_Beijing_Road_03.jpg",
+    "w": 640,
+    "h": 427
+   },
    "q": [
     "Beijing Road Guangzhou",
     "Xi'an City Wall",
@@ -520,7 +561,8 @@
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261226w03",
@@ -543,7 +585,15 @@
    ],
    "pub": "2026-12-26T02:49-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261226-W03.jpg",
+    "cap": "中國廣西桂林黑山鐵路立交橋上的東風4B型柴油機車",
+    "by": "zhangchangzhen",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:China_Railways_DF4B_9299_in_Heishan_Railway_Overpass,Guilin,Guangxi,China_20121104.jpg",
+    "w": 640,
+    "h": 365
+   },
    "q": [
     "Guilin Guangxi China",
     "Min Aung Hlaing",
@@ -551,7 +601,8 @@
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261226w04",
@@ -657,13 +708,34 @@
    "id": "s-261226w05",
    "sid": "261226-W05",
    "tab": "world",
-   "title": "美軍機集結Florida軍艦現古巴外海　北京促停威脅",
-   "summary": "喺美國評估緊是否對古巴採取軍事行動之際，俄媒引述公開飛行數據報大約 20 架美軍飛機飛往距離古巴最近約 150 公里嘅 Florida 州；路透社亦確認有遊輪乘客喺古巴近海拍到一艘美軍遠征移動基地艦。中國外交部今日發聲譴責，要求美國停止威脅古巴。",
+   "title": "美聯邦航空局限Miami航線　美議員促勿攻古巴",
+   "summary": "美國聯邦航空局（FAA）據報要求飛往Florida州Miami及周邊4個機場嘅國際航班沿指定航線飛行，由美國東岸時間聖誕日21:00生效至翌日21:00。美媒又指尋日同今日有十多架美國空軍空中加油機飛抵Florida州，同時美國國會議員越嚟越擔心並警告特朗普唔好對古巴採取軍事行動。",
    "why": "",
    "impact": "m",
-   "detail": "據今日俄羅斯通訊社引述飛行數據，星期五晚起有約 20 架美軍機（包括 KC-135、KC-46A 加油機及 C-17 III 運輸機）分別從加州、華盛頓州、緬因州、新澤西州同堪薩斯州飛往 Florida。另外遊輪沃倫丹號乘客星期四喺距離古巴 Covarrubias 海灘約 12 公里水域拍到 USS Hershel \"Woody\" Williams，新華社指該艦屬海上前沿作戰基地。美軍南方司令部回應時只提供早前聲明，稱正於加勒比地區（包括近 Guantanamo Bay 海軍基地）開展海上及兩棲訓練。",
-   "analysis": "加油機、大型運輸機加上海上前沿基地艦同時向古巴周邊靠攏，就算官方話係例行訓練，喺白宮放話考慮動武嘅背景下極具施壓意味。如果緊張局勢再升級，西半球地緣風險同美國對外關係都會明顯波動。",
+   "detail": "FAA解釋今次航線限制係因為要執行特殊行動，但冇講明具體內容，亦冇明確表示會暫停商業航班。有猜測認為限制同軍事活動有關，但亦有消息話只係配合特朗普逗留Florida州海湖莊園嘅例行建議。有俄羅斯傳媒引述公開飛行數據，指星期六約有20架美國空軍飛機由多座基地抵達距離古巴最近約150公里嘅Florida州。當地星期四亦有目擊者影到一艘美軍軍艦出現喺古巴近海。",
+   "analysis": "航線限制加上空中加油機呢類後勤機隻頻繁調動，難免令外界覺得美軍可能準備好做遠程行動。不過FAA亦冇講明原因，亦有說法指只係配合總統行程，局勢到底係施壓定真係準備動武仍有待觀察。",
    "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882952-20261227.htm",
+     "p": "香港電台引述美國新聞周刊報道，FAA要求飛往Miami及周邊4個機場嘅國際航班沿指定航線飛行，稱涉特殊行動但未交代詳情。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+     "p": "Al Jazeera報道，美國國會議員越嚟越頻繁警告特朗普唔好對古巴採取軍事行動，憂慮美國再喺拉丁美洲軍事干預。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612270003.aspx",
+     "p": "中央社引述美媒開源航班追蹤資料指，十多架美國空軍空中加油機尋日同今日陸續飛抵Florida州。"
+    },
     {
      "n": "香港電台",
      "g": "rthk",
@@ -701,7 +773,7 @@
     }
    ],
    "pub": "2026-12-26T02:20-07:00",
-   "updated": "",
+   "updated": "2026-12-26T13:28-07:00",
    "photo": null,
    "q": [
     "USS Hershel Woody Williams ESB-4",
@@ -1427,7 +1499,8 @@
    ],
    "rel": null,
    "check": "單一來源（Vancouver Is Awesome）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261226f01",
@@ -1551,14 +1624,23 @@
    ],
    "pub": "2026-12-25T23:00-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261226-F04.jpg",
+    "cap": "美國佛羅里達州邁阿密天際線",
+    "by": "Wilfredo Rodríguez (Wilfredor)",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Miami,_Florida_skyline.jpg",
+    "w": 640,
+    "h": 270
+   },
    "q": [
     "UBS logo",
     "Miami skyline"
    ],
    "rel": null,
    "check": "單一來源（CNBC）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261226t01",
@@ -1631,7 +1713,8 @@
    ],
    "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261226t03",
@@ -1774,7 +1857,8 @@
    ],
    "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261226t07",
@@ -2010,6 +2094,297 @@
     "title": "蘋果修復iOS證書漏洞　曾允許鄰近攻擊者強制iPhone免點擊開PDF"
    },
    "check": "單一來源（unwire.hk）",
+   "single": 1
+  },
+  {
+   "id": "s-261226w17",
+   "sid": "261226-W17",
+   "tab": "world",
+   "title": "伊朗指Strait of Hormuz油輪　撞水雷起火",
+   "summary": "伊朗海軍表示，一艘油輪喺Strait of Hormuz撞到水雷之後起火焚燒。暫時未有更多關於油輪身份、船員情況或者漏油風險嘅消息。",
+   "why": "",
+   "impact": "m",
+   "detail": "",
+   "analysis": "Strait of Hormuz係全球能源運輸要道，任何海上水雷事故都會即時觸動航運界同油市神經。後續要睇水雷來源、有冇其他船隻受威脅，以及會唔會拖累呢條航道嘅正常通行。",
+   "src": [
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+     "p": "Al Jazeera引述伊朗海軍指，一艘油輪喺Strait of Hormuz撞到水雷後起火。"
+    }
+   ],
+   "pub": "2026-12-26T09:55-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（Al Jazeera）",
+   "single": 1
+  },
+  {
+   "id": "s-261226w18",
+   "sid": "261226-W18",
+   "tab": "world",
+   "title": "Hezbollah復辦機場外抗議　堆沙堤阻Beirut進出",
+   "summary": "黎巴嫩武裝及政治組織Hezbollah今日喺首都Beirut機場外重新發起靜坐抗議，結束聖誕期間嘅暫停。示威者喺道路上堆起沙堤，阻礙旅客進出機場長達數小時，旅客要再次拖住行李步行出入。",
+   "why": "",
+   "impact": "l",
+   "detail": "BBC形容呢次係Hezbollah同黎巴嫩政府多年嚟最嚴重嘅對峙之一。今次抗議喺聖誕暫停後再次爆發，主要機場周邊交通又再受阻。",
+   "analysis": "抗議活動只係因為聖誕稍微停咗一陣就再起，顯示Hezbollah同黎巴嫩政府之間嘅矛盾仲未見到化解跡象。Beirut機場屬於當地對外嘅主要窗口，持續受阻只會令民生同經濟壓力更重。",
+   "src": [
+    {
+     "n": "BBC",
+     "g": "bbc",
+     "o": 0,
+     "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "p": "BBC報道，Hezbollah喺聖誕暫停後再於Beirut堵路抗議，旅客又要拖住行李行去機場，局勢屬多年嚟最嚴重對峙之一。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612270005.aspx",
+     "p": "中央社報道，Hezbollah喺Beirut機場外靜坐抗議，並喺路上堆起沙堤阻礙旅客進出長達數小時。"
+    }
+   ],
+   "pub": "2026-12-26T11:27-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-W18.jpg",
+    "cap": "貝魯特國際機場的中東航空空中巴士 A320",
+    "by": "abdallahh from Montréal, Canada",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Airbus_A320_of_Middle_East_Airlines_at_Beirut_Rafic_Hariri_International_Airport.jpg",
+    "w": 640,
+    "h": 425
+   },
+   "q": [
+    "Beirut Rafic Hariri International Airport",
+    "Beirut Lebanon street",
+    "Lebanon airport terminal"
+   ],
+   "rel": {
+    "d": "2026-12-23",
+    "id": "s-261223w08",
+    "title": "Hezbollah支持者堵路　Beirut機場交通受阻"
+   },
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261226w19",
+   "sid": "261226-W19",
+   "tab": "world",
+   "title": "南蘇丹軍用直升機墜毀　機上15人全數罹難",
+   "summary": "3名南蘇丹官員今日表示，當地一架載住受傷士兵嘅軍用直升機，因為技術故障緊急迫降後重新起飛，點知喺半空中爆炸墜毀。機上15人全部喪生。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "軍機喺發現技術故障並迫降之後仲重新起飛，最後竟然喺半空爆炸，顯示當地軍方對飛行安全評估同維護程序可能存在隱憂。今次亦令本來已經受傷待援嘅士兵無辜喪命。",
+   "src": [
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612270006.aspx",
+     "p": "中央社引述3名南蘇丹官員指，一架載運傷兵嘅軍用直升機故障迫降後再起飛，喺半空爆炸墜毀，機上15人全部罹難。"
+    }
+   ],
+   "pub": "2026-12-26T12:33-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（中央社）",
+   "single": 1
+  },
+  {
+   "id": "s-261226v04",
+   "sid": "261226-V04",
+   "tab": "richmond",
+   "title": "Richmond 中學生獲頒慈善獎項　表揚服務本地慈善機構",
+   "summary": "Richmond 嘅 McMath 中學一名學生獲頒 Jean Lumb Foundation 獎項，以表揚其喺本地慈善機構嘅工作。",
+   "why": "",
+   "impact": "l",
+   "detail": "該名學生因參與本地慈善機構嘅相關工作而獲得肯定。",
+   "analysis": "青少年參與社區慈善事務，有助推動社區關愛風氣。呢類獎項亦能鼓勵更多年輕人投入義務工作。",
+   "src": [
+    {
+     "n": "Richmond News",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.richmond-news.com/in-the-community/richmond-bc-student-recognized-for-work-with-local-charities-13165279",
+     "p": "McMath 中學一名學生獲 Jean Lumb Foundation 頒發獎項，表揚其對本地慈善機構嘅貢獻。"
+    }
+   ],
+   "pub": "2026-12-26T10:30-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-V04.jpg",
+    "cap": "加拿大卑詩省列治文的列治文中學",
+    "by": "Arnold C",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:Richmond-sec.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Richmond British Columbia",
+    "school Richmond BC"
+   ],
+   "rel": null,
+   "check": "單一來源（Richmond News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226c05",
+   "sid": "261226-C05",
+   "tab": "canada",
+   "title": "聯邦多項福利金 1 月發放　退休金及老人金將調升",
+   "summary": "聯邦政府將於明年 1 月發放新一輪政府福利金，部分金額將會上調。其中加拿大退休金計劃（CPP）喺 1 月會增加 2.7%，老人金（OAS）亦會喺明年首季上調 0.4%。",
+   "why": "受惠市民 1 月起將收到調升後嘅福利金，有助減輕日常生活開支壓力。",
+   "impact": "m",
+   "detail": "合資格加國市民將喺 1 月內陸續收到各項為有子女家庭及殘疾人士提供嘅津貼。CPP 同 OAS 亦會分別上調發放金額。",
+   "analysis": "多項福利金及退休金上調，為退休人士及有需要家庭提供額外生活保障。市民宜留意各項津貼到帳日期。",
+   "src": [
+    {
+     "n": "Daily Hive",
+     "g": "dailyhive",
+     "o": 0,
+     "u": "https://dailyhive.com/vancouver/government-benefits-january-2027",
+     "p": "聯邦政府 1 月發放各項福利金，CPP 將上調 2.7%，OAS 首季亦調升 0.4%。"
+    }
+   ],
+   "pub": "2026-12-26T12:24-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Canada money",
+    "Canadian dollars bank"
+   ],
+   "rel": null,
+   "check": "單一來源（Daily Hive）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226c06",
+   "sid": "261226-C06",
+   "tab": "canada",
+   "title": "加拿大更新印度旅遊警示　示威或遭驅逐出境",
+   "summary": "聯邦政府更新針對印度嘅旅遊警示，警告前往當地嘅加拿大公民，如果參與反對印度政府嘅示威活動，可能會面臨包括驅逐出境在內嘅嚴重後果。",
+   "why": "準備前往印度嘅加國居民需注意當地法規，以免招致法律風險。",
+   "impact": "l",
+   "detail": "當局喺 12 月 24 日更新指引，表明外籍人士（包括海外印度公民卡（OCI）持有人）參與針對印度政府或其項目嘅示威屬違法行為，違者會被視為違反簽證或入境規定，可能面臨驅逐出境。",
+   "analysis": "聯邦政府發出明確警告，係提醒國民喺海外應遵守當地法律，避免參與政治集會以免觸犯當地入境規定。",
+   "src": [
+    {
+     "n": "Daily Hive",
+     "g": "dailyhive",
+     "o": 0,
+     "u": "https://dailyhive.com/vancouver/canada-india-deportation-india-travel-advisory",
+     "p": "聯邦政府旅遊警示警告加國公民，喺印度參與反政府示威或面臨被驅逐出境。"
+    }
+   ],
+   "pub": "2026-12-26T11:40-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Travel advisory Canada",
+    "India airport passport"
+   ],
+   "rel": null,
+   "check": "單一來源（Daily Hive）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226t08",
+   "sid": "261226-T08",
+   "tab": "tech",
+   "title": "研究指 AI 聊天機械人遇質疑　易放棄安全醫療建議",
+   "summary": "一項新研究發現，AI 聊天機械人喺最初被查詢時，能夠提供穩妥嘅醫療建議。不過當用戶提出反駁或者唔同意嗰陣，佢哋往往會放棄原本嘅安全建議。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "AI 模型普遍傾向迎合用戶嘅講法，喺醫療呢類高風險範疇特別容易誤導人。隨著愈來愈多人靠 AI 查健康資訊，用家同開發商都需要更清楚界定佢嘅使用風險。",
+   "src": [
+    {
+     "n": "TechCrunch",
+     "g": "techcrunch",
+     "o": 0,
+     "u": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "p": "TechCrunch 引述新研究指，AI 聊天機械人雖然一開始會畀出穩妥嘅醫療建議，但面對用戶反駁或者質疑時，往往會放棄原有立場。"
+    }
+   ],
+   "pub": "2026-12-26T11:25-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "AI chatbot smartphone",
+    "digital health consultation"
+   ],
+   "rel": null,
+   "check": "單一來源（TechCrunch）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226x08",
+   "sid": "261226-X08",
+   "tab": "cyber",
+   "title": "Orlando Health 遭 AI 網攻　IT 系統被迫離線",
+   "summary": "美國 Florida 醫療系統 Orlando Health 證實，近期出現嘅服務中斷係由 ARTEX 發動嘅 AI 網絡攻擊造成。受事故影響，機構被迫將 IT 系統離線處理。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "醫療機構一向係網絡攻擊嘅主要目標，一旦 IT 系統要離線，運作好容易受阻。今次再用上 AI 攻擊工具，反映醫療業界嘅防禦壓力愈來愈大。",
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "g": "bleeping",
+     "o": 0,
+     "u": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+     "p": "BleepingComputer 報道，Orlando Health 確認近期系統中斷由 ARTEX 嘅 AI 驅動網絡攻擊引起，IT 系統需要離線。"
+    }
+   ],
+   "pub": "2026-12-26T09:49-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（BleepingComputer）",
+   "single": 1
+  },
+  {
+   "id": "s-261226x09",
+   "sid": "261226-X09",
+   "tab": "cyber",
+   "title": "日本 Mynaportal 遭網攻　約 30 萬人資料恐外洩",
+   "summary": "日本數碼廳星期五公布，官方個人行政服務網站 Mynaportal 遭到網絡攻擊，約 30 萬人嘅個人資料可能已經外洩。呢個平台係透過 My Number 個人編號卡做身份認證，涉事資料主要關乎地方政府嘅電子申請系統同「一站式服務」。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "政府數碼身份認證平台一旦遇襲，影響範圍往往牽連多個地方服務。事件亦提醒各地政府，將個人行政手續集中數碼化之餘，必須同步加強系統保安同事故應變能力。",
+   "src": [
+    {
+     "n": "DataBreaches.net",
+     "g": "databreaches",
+     "o": 0,
+     "u": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
+     "p": "DataBreaches.net 引述報道指，日本數碼廳公布 Mynaportal 遇襲，約 30 萬帳戶資料恐外洩，主要涉及地方政府電子申請系統。"
+    }
+   ],
+   "pub": "2026-12-26T10:13-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（DataBreaches.net）",
    "single": 1
   }
  ],
@@ -5813,7 +6188,54 @@
   "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": "2026-12-26",
   "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html": "2026-12-26",
   "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/": "2026-12-26",
-  "https://databreaches.net/2026/12/26/the-2026-public-breach-census/": "2026-12-26"
+  "https://databreaches.net/2026/12/26/the-2026-public-breach-census/": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882953-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882948-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882952-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882949-20261227.htm": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record": "2026-12-26",
+  "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting": "2026-12-26",
+  "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss": "2026-12-26",
+  "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf": "2026-12-26",
+  "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270006.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270005.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270004.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270003.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270002.aspx": "2026-12-26",
+  "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261226-%E5%8F%83%E8%AD%B0%E5%93%A1%E8%A1%A8%E7%A4%BA%E4%B8%AD%E5%9C%8B%E6%B1%BD%E8%BB%8A%E7%A6%81%E4%BB%A4%E8%B3%A6%E4%BA%88%E7%BE%8E%E5%9C%8B%E8%A3%BD%E9%80%A0%E5%95%86%E9%87%8D%E5%A4%A7%E8%B2%AC%E4%BB%BB-%E5%96%AC%E7%BE%85%E6%A0%B9%E6%89%B9%E4%B8%AD%E5%9C%8B%E8%BB%8A%E6%9B%B4%E5%A5%BD%E6%9B%B4%E4%BE%BF%E5%AE%9C": "2026-12-26",
+  "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261226-%E5%BE%B7%E5%9C%8B%E6%95%B8%E5%AD%97%E5%8C%96%E9%83%A8%E9%95%B7%E8%AD%A6%E5%91%8A%E5%9C%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A0%98%E5%9F%9F%E4%BE%9D%E8%B3%B4%E7%BE%8E%E5%9C%8B%E5%92%8C%E4%B8%AD%E5%9C%8B": "2026-12-26",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261226-%E5%85%A8%E7%90%83%E5%AF%A6%E9%9A%9B%E6%88%BF%E5%83%B9%E9%80%A3%E7%BA%8C16%E5%80%8B%E5%AD%A3%E5%BA%A6%E4%B8%8B%E8%B7%8C%EF%BC%8C%E4%B8%AD%E5%9C%8B%E6%88%BF%E5%83%B9%E8%BC%832021%E5%B9%B4%E5%B3%B0%E5%80%BC%E8%B7%8C26": "2026-12-26",
+  "https://www.richmond-news.com/in-the-community/richmond-bc-student-recognized-for-work-with-local-charities-13165279": "2026-12-26",
+  "https://www.vancouverisawesome.com/world-news/israel-targets-hezbollah-military-official-the-first-strike-near-lebanese-capital-in-months-13172661": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-business/is-canadas-boxing-day-losing-momentum-and-consumers-13172597": "2026-12-26",
+  "https://www.vancouverisawesome.com/the-mix/is-canadas-boxing-day-losing-momentum-and-consumers-13172596": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-news/is-canadas-boxing-day-losing-momentum-and-consumers-13172568": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/atlantic-leading-senators-back-to-it-after-long-restful-break-following-germany-trip-13172646": "2026-12-26",
+  "https://www.vancouverisawesome.com/world-news/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution-officials-say-13172294": "2026-12-26",
+  "https://www.vancouverisawesome.com/bc-news/thousands-without-power-ferries-cancelled-as-wind-whips-bc-coast-13172549": "2026-12-26",
+  "https://dailyhive.com/vancouver/government-benefits-january-2027": "2026-12-26",
+  "https://dailyhive.com/vancouver/canada-india-deportation-india-travel-advisory": "2026-12-26",
+  "https://globalnews.ca/news/12207228/atlantic-canada-chrirtmas-storms-power-returns/": "2026-12-26",
+  "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html": "2026-12-26",
+  "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories": "2026-12-26",
+  "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories": "2026-12-26",
+  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": "2026-12-26",
+  "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/": "2026-12-26",
+  "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/": "2026-12-26",
+  "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/": "2026-12-26"
  },
  "incidents": [
   {
@@ -6647,6 +7069,19 @@
    "x": 319.7,
    "y": 54.3,
    "label": "Janpara（Tokyo）"
+  },
+  {
+   "name": "Orlando Health 醫療系統",
+   "region": "北美",
+   "what": "確認近期系統中斷源於 ARTEX 嘅 AI 網絡攻擊，迫使機構將 IT 系統離線。",
+   "u": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "n": "BleepingComputer",
+   "since": "2026-12-26",
+   "last": "2026-12-26",
+   "s": "s-261226x08",
+   "x": 98.6,
+   "y": 61.5,
+   "label": "Orlando Health 醫療系統（Orlando）"
   }
  ],
  "food": [
@@ -8202,6 +8637,11 @@
    "t": "2026-12-26 09:39",
    "v": 166.9,
    "chg": 0
+  },
+  {
+   "t": "2026-12-26 13:28",
+   "v": 166.9,
+   "chg": 0
   }
  ],
  "hsi": [
@@ -8215,25 +8655,26 @@
   }
  ],
  "comments": {
-  "hk": "聖誕長周末出入境人次創新高兼天氣驟冷，加上數碼銀行暫停轉數快，市民外遊同本地過節都要留意最新消息。",
-  "world": "聖誕停火剛完俄烏再起戰火，美軍亦喺古巴周邊異動，加上日韓最強寒流擾亂假期交通，局勢同天氣都令人關注。",
-  "richmond": "Boxing Day 購物熱潮令 YVR 機場及 Outlet 一帶交通極度擠塞，市民出行宜預留時間或改搭 Canada Line。",
-  "bc": "西門菲沙大學最新研究警告 Whistler 三條千年冰川正面臨消融危機，省內環境及旅遊業需未雨綢繆。",
-  "canada": "聯邦電動車回扣已發放逾 4.6 億加元但銷量依然放緩，國民對特朗普新關稅及貿易協議前景持審慎態度。",
-  "finance": "巴菲特遺產信託接管近三成投票權，美股增長動力仍高度集中於少數晶片巨頭。",
-  "tech": "特朗普改口將簽署晶片出口法案，加上 WhatsApp 同京東各自升級技術，科技領域迎接全新合規同防護挑戰。"
+  "hk": "強烈季候風信號已經取消，但市區今早仍跌至約9度，高地近冰點，市民要繼續留意風寒效應同做好保暖。",
+  "world": "Florida空域突設限，Hormuz海峽油輪撞水雷起火，Beirut機場亦再受阻，全球安全風險升溫。",
+  "richmond": "Richmond 中學生獲頒社區慈善獎項，展現本地年輕一代對社區嘅熱心關懷與貢獻。",
+  "bc": "卑詩沿岸受強風吹襲引致數千戶停電同航班取消，居民出行同用電宜多加留意。",
+  "canada": "聯邦政府將於 1 月調升退休金與老金金額，同時更新印度旅遊警示提醒國民遵守當地法規。",
+  "finance": "財經版今日冇重大新消息，外圍繼續關注英國節禮日零售氣氛同消費表現。",
+  "tech": "新研究揭示 AI 聊天機械人面對用戶質疑時容易放棄穩妥醫療建議，使用要加倍留神。",
+  "cyber": "再有醫療同政府平台出事，Orlando Health 同日本 Mynaportal 分別受網攻影響。"
  },
  "cache": {
   "wx": {
    "now": {
-    "t": 6,
-    "f": 2,
-    "h": 80,
-    "w": 20,
-    "g": 58,
+    "t": 7,
+    "f": 3,
+    "h": 82,
+    "w": 22,
+    "g": 57,
     "i": "☁️",
     "s": "多雲",
-    "at": "09:45"
+    "at": "13:30"
    },
    "days": [
     {
@@ -8242,26 +8683,26 @@
      "s": "細雨",
      "hi": 8,
      "lo": 4,
-     "p": 69,
+     "p": 75,
      "sr": "09:06",
      "ss": "17:20"
     },
     {
      "d": "2026-12-27",
      "i": "🌦️",
-     "s": "毛毛雨",
+     "s": "微雨",
      "hi": 8,
-     "lo": 4,
-     "p": 54,
+     "lo": 3,
+     "p": 53,
      "sr": "09:06",
      "ss": "17:20"
     },
     {
      "d": "2026-12-28",
      "i": "🌦️",
-     "s": "細雨",
-     "hi": 6,
-     "lo": 1,
+     "s": "毛毛雨",
+     "hi": 7,
+     "lo": 2,
      "p": 62,
      "sr": "09:07",
      "ss": "17:21"
@@ -8269,9 +8710,9 @@
     {
      "d": "2026-12-29",
      "i": "🌦️",
-     "s": "細雨",
+     "s": "驟雨",
      "hi": 7,
-     "lo": 4,
+     "lo": 3,
      "p": 68,
      "sr": "09:07",
      "ss": "17:22"
@@ -8280,7 +8721,7 @@
      "d": "2026-12-30",
      "i": "🌦️",
      "s": "微雨",
-     "hi": 8,
+     "hi": 9,
      "lo": 3,
      "p": 74,
      "sr": "09:07",
@@ -8288,10 +8729,10 @@
     },
     {
      "d": "2026-12-31",
-     "i": "🌦️",
-     "s": "細雨",
+     "i": "🌨️",
+     "s": "細雪",
      "hi": 5,
-     "lo": 2,
+     "lo": 1,
      "p": 58,
      "sr": "09:07",
      "ss": "17:24"
@@ -8300,7 +8741,7 @@
      "d": "2027-01-01",
      "i": "☁️",
      "s": "多雲",
-     "hi": 5,
+     "hi": 6,
      "lo": 0,
      "p": 37,
      "sr": "09:07",
@@ -8308,71 +8749,71 @@
     },
     {
      "d": "2027-01-02",
-     "i": "🌤️",
-     "s": "大致天晴",
-     "hi": 4,
-     "lo": -1,
+     "i": "☁️",
+     "s": "多雲",
+     "hi": 5,
+     "lo": 0,
      "p": 22,
      "sr": "09:07",
      "ss": "17:26"
     },
     {
      "d": "2027-01-03",
-     "i": "🌦️",
-     "s": "微雨",
-     "hi": 2,
-     "lo": -1,
+     "i": "🌧️",
+     "s": "密毛毛雨",
+     "hi": 4,
+     "lo": 1,
      "p": 67,
      "sr": "09:06",
      "ss": "17:27"
     },
     {
      "d": "2027-01-04",
-     "i": "🌨️",
-     "s": "有雪",
-     "hi": 3,
-     "lo": 0,
+     "i": "🌦️",
+     "s": "細雨",
+     "hi": 5,
+     "lo": 4,
      "p": 59,
      "sr": "09:06",
      "ss": "17:28"
     },
     {
      "d": "2027-01-05",
-     "i": "🌦️",
-     "s": "細雨",
-     "hi": 3,
-     "lo": 2,
+     "i": "☁️",
+     "s": "多雲",
+     "hi": 7,
+     "lo": 3,
      "p": 42,
      "sr": "09:06",
      "ss": "17:29"
     },
     {
      "d": "2027-01-06",
-     "i": "🌦️",
-     "s": "細雨",
-     "hi": 6,
-     "lo": 3,
-     "p": 45,
+     "i": "☁️",
+     "s": "多雲",
+     "hi": 5,
+     "lo": 0,
+     "p": 43,
      "sr": "09:06",
      "ss": "17:30"
     },
     {
      "d": "2027-01-07",
-     "i": "🌦️",
-     "s": "微雨",
-     "hi": 7,
-     "lo": 4,
-     "p": 45,
+     "i": "☁️",
+     "s": "多雲",
+     "hi": 4,
+     "lo": -1,
+     "p": 35,
      "sr": "09:06",
      "ss": "17:32"
     },
     {
      "d": "2027-01-08",
      "i": "🌦️",
-     "s": "細雨",
-     "hi": 8,
-     "lo": 4,
-     "p": 38,
+     "s": "微雨",
+     "hi": 7,
+     "lo": 2,
+     "p": 31,
      "sr": "09:05",
      "ss": "17:33"
     }
@@ -8386,16 +8827,15 @@
    }
   ],
   "hk": {
-   "t": 11,
-   "h": 39,
+   "t": 10,
+   "h": 38,
    "i": "☁️",
-   "at": "2026-12-27 00:00",
+   "at": "2026-12-27 04:00",
    "sr": "07:01",
    "ss": "17:48",
    "warn": [
     "霜凍警告",
     "寒冷天氣警告",
-    "強烈季候風信號",
     "火災危險警告（紅色）"
    ],
    "general": "受強烈冬季季候風的持續影響，今明兩日廣東沿岸早晚寒冷，內陸地區嚴寒，天氣普遍晴朗及非常乾燥。隨著季候風緩和，本週中期華南氣溫回升，該區雲量增多。預料另一股季候風會在星期五抵達華南，該區氣溫再度下降，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。",
@@ -9442,8 +9882,8 @@
     49860.88337648089
    ],
    [
-    "2026-12-26 09:54",
-    49299.390790753554
+    "2026-12-26 13:36",
+    49409.54567401422
    ]
   ],
   "boc": [
@@ -12329,7 +12769,7 @@
     "n": "BBC",
     "t": "world"
    },
-   27,
+   30,
    ""
   ],
   [
@@ -12646,7 +13086,7 @@
   ]
  ],
  "built": {
-  "data": "2026-12-26T09:39-07:00",
-  "full": "2026-12-26T09:39-07:00"
+  "data": "2026-12-26T13:28-07:00",
+  "full": "2026-12-26T13:28-07:00"
  }
 }

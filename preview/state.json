@@ -1,167 +1,391 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "stories": [
   {
-   "id": "s-261225h01",
-   "sid": "261225-H01",
+   "id": "s-261226h01",
+   "sid": "261226-H01",
    "tab": "hk",
-   "title": "天文台指本港今早普遍跌至12度或以下　明早市區料降至約9度",
-   "summary": "寒冷天氣警告同強烈季候風信號生效，本港今早各區氣溫普遍跌至12度或以下，大帽山更曾跌至約1.2度。天文台預測明早市區最低氣溫約9度，新界同高地嚴寒，明晚低窪地區或有輕微水浸。",
-   "why": "喺香港嘅親友要注意保暖同照顧體弱長者。",
-   "impact": "l",
-   "detail": "昂坪曾跌至5.4度，大老山就係5.6度。天文台展望下周中期氣溫會回升。",
-   "analysis": "寒潮持續影響本港，市民要做好禦寒準備，低窪地區居民亦要防範水浸。",
+   "title": "Livi Bank流動程式現異常　暫停個人轉數快功能",
+   "summary": "香港數字銀行 Livi Bank 話尋日發現流動應用程式出現有限度嘅異常活動，目前冇證據顯示有任何未經授權交易。基於網絡安全考慮，銀行已經暫停個人客戶流動程式嘅轉數快功能，實施額外保護措施，其他銀行服務就唔受影響。",
+   "why": "如果喺香港嘅親友用緊 Livi Bank，短期內冇得經程式用轉數快轉賬，有需要可以打客戶服務熱線查詢。",
+   "impact": "m",
+   "detail": "銀行發言人表示，客戶如有查詢或者需要協助，可以致電熱線 2929 2998。Livi Bank 就今次事件帶嚟嘅不便向客戶致歉，但冇披露異常活動嘅具體性質或者轉數快幾時恢復。",
+   "analysis": "數碼銀行極度依賴流動程式同轉數快，就算暫時未見資產損失，果斷煞停功能止血係標準危機處理。不過呢類事件亦提醒存戶平日要保留多過一間銀行嘅轉賬渠道，並密切留意戶口紀錄。",
    "src": [
     {
      "n": "香港電台",
      "g": "rthk",
      "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882887-20261226.htm",
-     "p": "天文台指今早各區氣溫普遍降至12度或以下，大帽山跌至1.2度，明早市區約9度。"
-    },
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882878-20261226.htm",
-     "p": "日間漸轉天晴乾燥，高地有可能結冰。"
-    },
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882862-20261225.htm",
-     "p": "預測周日早上市區最低氣溫在9度左右，新界及高地嚴寒。"
-    },
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882849-20261225.htm",
-     "p": "本港下午氣溫顯著下降，大部分地區氣溫較昨日低8至10度。"
-    },
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882844-20261225.htm",
-     "p": "高地氣溫更有機會接近冰點。"
-    },
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882837-20261225.htm",
-     "p": "天文台在下午4時20分發出寒冷天氣警告。"
-    },
-    {
-     "n": "SCMP",
-     "g": "scmp",
-     "o": 0,
-     "u": "https://www.scmp.com/news/hong-kong/health-environment/article/3379346/hong-kong-shivers-christmas-day-cold-weather-warning-issued",
-     "p": "天文台指強烈冬季季候風正影響廣東沿岸。"
-    },
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882865-20261226.htm",
-     "p": "明晚沿岸水位較正常稍高，低窪地區可能出現輕微水浸。"
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm",
+     "p": "香港電台報道 Livi Bank 發現程式異常活動，無證據涉未經授權交易，已暫停個人轉數快功能。"
     }
    ],
-   "pub": "2026-12-25T01:24-07:00",
-   "updated": "2026-12-25T20:21-07:00",
-   "photo": {
-    "f": "img/news/261225-H01.jpg",
-    "cap": "香港尖沙咀天文臺道",
-    "by": "Will629",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_TST_Observatory_Road.JPG",
-    "w": 640,
-    "h": 480
-   },
+   "pub": "2026-12-26T06:55-07:00",
+   "updated": "",
+   "photo": null,
    "q": [
-    "Hong Kong Observatory",
-    "Cold weather warning Hong Kong"
+    "Hong Kong Central skyscrapers",
+    "Hong Kong financial district skyline",
+    "mobile banking app smartphone"
    ],
    "rel": null,
-   "check": "已核實",
-   "single": 0,
+   "check": "單一來源（香港電台）",
+   "single": 1,
    "tried": 1
   },
   {
-   "id": "s-261225h02",
-   "sid": "261225-H02",
+   "id": "s-261226h02",
+   "sid": "261226-H02",
    "tab": "hk",
-   "title": "破邊洲段實施預約制首日順暢　約550人爽約需受罰",
-   "summary": "西貢破邊洲段實施第二階段預約制首日，約1,740人預約到訪，實際到訪約1,200人，約550人爽約。漁護署提醒爽約者6個月內不可再預約。",
-   "why": "",
-   "impact": "l",
-   "detail": "萬宜水庫東壩一帶山徑及觀景台人流與預期相若，秩序良好。署方已在副壩翻越位置設置警告牌並圍封，西貢東郊野公園錄得5宗執法個案。",
-   "analysis": "新措施有助控制郊野公園人流，但仍有一定比例嘅爽約情況需要透過行政手段規範。",
+   "title": "長周末次日逾110萬人次出入境　明日料現回港高峰",
+   "summary": "運輸署預計聽日（27日）下午至傍晚會係回港人流高峰，已經督導港鐵、高鐵同口岸巴士加強服務。",
+   "why": "喺香港嘅親友或者準備返港人士，如果打算聽日經陸路口岸回港，記得預留充裕交通時間同避開高峰。",
+   "impact": "m",
+   "detail": "較早時候截至下午 16:00 已有逾 70 萬人次出入境，入境以高鐵西九龍站最多（逾 43,500 人次），離境就以羅湖口岸最多（逾 63,900 人次）。另外 SCMP 綜合入境處數據指，平安夜同聖誕節訪港旅客按年升 18%，當中內地客升 22%；星期六截至 21:00 非本地居民入境逾 206,500 人次（內地佔 158,707 人次）。聽日港鐵會加強金鐘至羅湖及落馬洲站服務，高鐵會加開短途班次，港珠澳大橋金巴、口岸 B 線同跨境巴都會加密班次；署方提醒珠海口岸交通會非常繁忙，深圳灣及皇崗口岸亦可能實施特別交通安排。",
+   "analysis": "長周末北上同內地訪港人流雙向暢旺，反映節日跨境出行已經常態化。不過集中喺聽日傍晚回港容易造成口岸樽頸，揸跨境私家車嘅市民尤其要留意特別交通安排。",
    "src": [
     {
      "n": "香港電台",
      "g": "rthk",
      "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882857-20261225.htm",
-     "p": "約1740人預約到訪破邊洲段，實際到訪約1200人，約550人爽約。"
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882945-20261226.htm",
+     "p": "香港電台報截至晚上 21:00 逾 110 萬人次出入境，羅湖口岸最繁忙。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882926-20261226.htm",
+     "p": "香港電台報截至下午 16:00 逾 70 萬人次出入境，西九龍站入境最多。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882911-20261226.htm",
+     "p": "香港電台引述運輸署預期聽日下午至傍晚為回港高峰，公共交通將加密班次。"
     },
     {
      "n": "SCMP",
      "g": "scmp",
      "o": 0,
-     "u": "https://www.scmp.com/news/hong-kong/society/article/3379328/hong-kong-hikers-welcome-po-pin-chau-no-show-ban-urge-weather-flexibility",
-     "p": "第一日推行六個月內不准預約的懲罰機制。"
+     "u": "https://www.scmp.com/news/hong-kong/society/article/3379381/over-331000-visitors-hong-kong-first-2-days-christmas-holiday-18-increase",
+     "p": "SCMP 指平安夜及聖誕節訪港旅客按年升 18%，內地旅客升 22%。"
     }
    ],
-   "pub": "2026-12-25T00:04-07:00",
+   "pub": "2026-12-25T21:40-07:00",
    "updated": "",
    "photo": {
-    "f": "img/news/261225-H02.jpg",
-    "cap": "萬宜水庫東壩拍攝的破邊洲觀景台",
-    "by": "LN9267",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Po_Pin_Chau_Viewing_Platform_02-05-2025(2).jpg",
+    "f": "img/news/261226-H02.jpg",
+    "cap": "港鐵羅湖站內部",
+    "by": "WiNG",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_MTR_LoWuStationInterior2_2008.jpg",
     "w": 640,
     "h": 480
    },
    "q": [
-    "Po Pin Chau",
-    "High Island Reservoir"
+    "Lo Wu Control Point Hong Kong",
+    "Hong Kong West Kowloon station",
+    "Hong Kong Zhuhai Macau Bridge"
    ],
-   "rel": null,
+   "rel": {
+    "d": "2026-12-24",
+    "id": "s-261224h13",
+    "title": "平安夜逾百萬人次出入境　羅湖口岸錄十九萬人次最繁忙"
+   },
    "check": "已核實",
    "single": 0,
    "tried": 1
   },
   {
-   "id": "s-261225h03",
-   "sid": "261225-H03",
+   "id": "s-261226h03",
+   "sid": "261226-H03",
    "tab": "hk",
-   "title": "海關機場連破三宗大麻花販毒案　拘捕三名內地旅客",
-   "summary": "香港海關一連兩日在機場偵破三宗航空入境旅客販毒案，檢獲約18.4公斤懷疑大麻花，市值約390萬元，拘捕兩男一女內地旅客。",
-   "why": "",
+   "title": "霜凍及寒警生效明料約9度　18間避寒中心開放",
+   "summary": "受強烈冬季季候風影響，本港寒冷天氣警告、強烈季候風信號、紅色火災危險警告生效，天文台下午 16:30 更發出霜凍警告。預測聽日（27日）市區最低氣溫約 9 度，新界嚴寒、高地接近冰點並可能有地面霜，民政事務總署已喺各區開放 18 間臨時避寒中心。",
+   "why": "香港天氣驟冷兼大風乾燥，讀者記得提醒喺香港嘅長者同親友留意保暖同小心防火。",
    "impact": "l",
-   "detail": "被捕人士分別由泰國曼谷飛抵本港，關員在他們的手提行李內發現懷疑大麻花。首宗案件的23歲男疑犯已被控販運危險藥物罪，明日提堂。",
-   "analysis": "海關加強從高風險地區入境旅客的清關檢查，有效打擊跨境販毒。",
+   "detail": "今日朝早各區氣溫普遍跌至 10 至 12 度，大帽山最低只得 1.1 度；SCMP 引述天文台指聽日新界高地或內陸可能低至 5 度。星期一朝早因為輻射冷卻仍然寒冷，要到下周二先開始回升，預計星期四最高 23 度，除夕日間溫暖但元旦又再轉涼。另外受天文大潮同季候風共同影響，今晚沿岸水位較正常稍高，部分低窪地區或有輕微水浸。臨時避寒中心會免費提供墊褥、毛氈或棉被、熱食同熱水，查詢熱線係 2572 8427；市民或團體想送贈物資要先向職員登記。",
+   "analysis": "今次寒流持續幾日但下周中就回暖至廿幾度，短時間內溫差好大，容易令長者同心血管病人身體吃不消。同時紅色火災危險警告生效，郊遊同家居用暖爐都要加倍留神。",
    "src": [
     {
      "n": "香港電台",
      "g": "rthk",
      "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882852-20261225.htm",
-     "p": "海關機場偵破3宗販毒案，檢獲約18.4公斤大麻花，市值約390萬元。"
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882938-20261226.htm",
+     "p": "香港電台報寒警、霜凍警告及季候風信號生效，料聽日市區約 9 度。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882925-20261226.htm",
+     "p": "香港電台補充紅色火災危險警告生效，高地接近冰點及低窪或有輕微水浸。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882923-20261226.htm",
+     "p": "香港電台報民政事務總署已開放 18 間臨時避寒中心。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882913-20261226.htm",
+     "p": "香港電台報天文台於下午 16:30 發出霜凍警告。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882898-20261226.htm",
+     "p": "香港電台報今日大帽山最低 1.1 度，料下周二起回暖至周四最高 23 度。"
     },
     {
      "n": "香港政府新聞公報",
      "g": "infogov",
      "o": 1,
-     "u": "https://www.info.gov.hk/gia/general/202612/25/P2026122500465.htm",
-     "p": "拘捕兩男一女內地旅客，首宗案件將於九龍城裁判法院提堂。"
+     "u": "https://www.info.gov.hk/gia/general/202612/26/P2026122600440.htm",
+     "p": "政府新聞公報公布 18 間避寒中心地址、熱線 2572 8427 及物資派贈登記規定。"
+    },
+    {
+     "n": "SCMP",
+     "g": "scmp",
+     "o": 0,
+     "u": "https://www.scmp.com/news/hong-kong/health-environment/article/3379394/intense-winter-monsoon-bring-5-degree-low-icing-risk-parts-hong-kong",
+     "p": "SCMP 引述天文台指新界高地或內陸明早氣溫或低至 5 度。"
     }
    ],
-   "pub": "2026-12-25T02:25-07:00",
+   "pub": "2026-12-25T21:27-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Tai Mo Shan Hong Kong winter",
+    "Hong Kong Observatory",
+    "Victoria Harbour winter fog"
+   ],
+   "rel": {
+    "d": "2026-12-25",
+    "id": "s-261225h01",
+    "title": "天文台指本港今早普遍跌至12度或以下　明早市區料降至約9度"
+   },
+   "check": "已核實",
+   "single": 0
+  },
+  {
+   "id": "s-261226h04",
+   "sid": "261226-H04",
+   "tab": "hk",
+   "title": "商界議員關注私隱修例48小時通報　憂中小企難應付",
+   "summary": "政府建議修訂《個人資料（私隱）條例》，要求機構發生資料外洩後 48 小時內強制通報公署並通知受影響市民，多名立法會議員同商界代表今日表達關注。議員邵家輝同商會都擔心中小微企未必有足夠能力喺 48 小時內查清受影響名單，邱達根就認為罰則要有阻嚇力但應視乎個案處理。",
+   "why": "",
+   "impact": "l",
+   "detail": "批發及零售界議員邵家輝強調商戶應投放資源做好網安，同時唔好收集過多唔必要嘅個人資料；佢向 SCMP 提到唔少中小微企都對新要求同罰則感到憂慮。邱達根就話如果罰則唔夠強，部分企業可能心存僥倖，但唔應該對所有資料外洩機構一刀切。廠商會會長盧金榮認同要加強事故披露，不過關注唔少中小企有用外判 IT 承辦商，出事後責任點計需要研究。盧金榮另外就新一份財政預算案諮詢提出，期望政府提高「BUD專項基金」資助金額；佢又話近期人民幣升值令港人北上意欲減低、市況轉熱鬧，但市民人均消費仍較審慎。",
+   "analysis": "加強資料外洩通報同罰則係國際趨勢，亦有助提升香港商戶嘅網安意識，對消費者係好事。但香港大量中小企欠缺專職 IT 團隊，立法時如果唔釐清外判責任同配套指引，執行上容易出現混亂。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882917-20261226.htm",
+     "p": "香港電台報議員邱達根及邵家輝同意修例方向，但建議避免劃一罰則及過量收資料。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882910-20261226.htm",
+     "p": "香港電台引述廠商會會長盧金榮關注外判責任歸屬，並促提高 BUD 基金資助。"
+    },
+    {
+     "n": "SCMP",
+     "g": "scmp",
+     "o": 0,
+     "u": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379384/consider-firms-capacity-handle-heightened-cybersecurity-measures-lawmakers-urge",
+     "p": "SCMP 引述邵家輝及商界促當局考慮企業能力，尤其 48 小時通報期限。"
+    }
+   ],
+   "pub": "2026-12-25T23:03-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Legislative Council Complex Hong Kong",
+    "Hong Kong small business shop",
+    "Hong Kong Convention and Exhibition Centre"
+   ],
+   "rel": {
+    "d": "2026-12-25",
+    "id": "s-261225h07",
+    "title": "議員討論私隱條例網絡安全修例　倡違規罰則須具一定強度"
+   },
+   "check": "已核實",
+   "single": 0
+  },
+  {
+   "id": "s-261226h05",
+   "sid": "261226-H05",
+   "tab": "hk",
+   "title": "泰國總理據報私人訪港　偕家人赴沙田車公廟祈福",
+   "summary": "據泰國傳媒報道，泰國總理 Anutin Charnvirakul 近日趁聖誕以私人身份訪港，並同太太 Thananon 同兒子 Seranee 去咗沙田車公廟參拜。佢尋日下午喺社交平台上載一塊車公廟木雕祈福牌嘅相片，之後就前往廣西桂林出席瀾湄合作領導人會議。",
+   "why": "",
+   "impact": "l",
+   "detail": "網上流傳嘅片段見到 Anutin 喺車公廟手持大香參拜，太太同兒子企喺旁邊。祈福牌左上角刻有「0032」，對應佢係泰國第 32 任總理嘅次序，牌上仲以中文寫住「泰國總理陳錫堯先生」，即係佢嘅中文名。報道引述消息強調今次係私人行程，並唔係官方訪問；Anutin 喺曼谷出世，祖籍廣東新會。",
+   "analysis": "Anutin 本身係華裔，揀聖誕喺香港私人拜廟再轉飛廣西開區域峰會，既符合個人信仰亦有宣傳香港旅遊嘅順帶效果。佢同香港嘅互動亦正值東南亞國家希望加強同大灣區經貿往來嘅時候。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882918-20261226.htm",
+     "p": "香港電台引述泰國傳媒報道 Anutin 私人訪港參拜車公廟，隨後赴桂林開會。"
+    },
+    {
+     "n": "SCMP",
+     "g": "scmp",
+     "o": 0,
+     "u": "https://www.scmp.com/news/hong-kong/article/3379412/thai-prime-minister-anutin-visits-hong-kongs-che-kung-temple-private-trip",
+     "p": "SCMP 補充網傳片段見佢同妻兒上香，祈福牌刻有中文名陳錫堯及 0032。"
+    }
+   ],
+   "pub": "2026-12-26T01:49-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-H05.jpg",
+    "cap": "沙田車公廟",
+    "by": "Underwaterbuffalo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Che_Kung_Temple_Sha_Tin_01.jpg",
+    "w": 640,
+    "h": 384
+   },
+   "q": [
+    "Che Kung Temple Sha Tin Hong Kong",
+    "Anutin Charnvirakul"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261226h06",
+   "sid": "261226-H06",
+   "tab": "hk",
+   "title": "破邊洲預約制次日740人爽約　明日名額已滿",
+   "summary": "漁護署公布萬宜水庫東壩破邊洲段實施預約制嘅最新情況，今日全日約有 2,150 人預約，實際約 1,420 人到訪，約 740 人爽約，另外約 1,470 人喺時段開始前 24 小時取消預約。署方話整體人流暢順有序，並提醒聽日（27日）破邊洲段預約已全日滿額。",
+   "why": "",
+   "impact": "l",
+   "detail": "漁護署指同早前未設爽約處理機制嗰陣相比，爽約人數已經有所減少，訪客配合現場核證，幾分鐘內就有序入場。截至今日下午 17:00，署方喺西貢東郊野公園共錄得 8 宗執法個案，包括亂拋垃圾、隨地吐痰同非法露營。另外鹹田灣、浪茄灣同西灣營地昨晚共有約 180 個帳篷，署方已加派人手同用閉路電視協助監察；橋咀洲今日就有約 100 人到訪，秩序大致良好。",
+   "analysis": "長遠嚟講，郊野公園點樣平衡生態保育同遊客體驗依然考驗署方執行力。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882933-20261226.htm",
+     "p": "香港電台報漁護署指約 740 人爽約、西貢東有 8 宗執法個案，明日已滿額。"
+    }
+   ],
+   "pub": "2026-12-26T04:41-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-H06.jpg",
+    "cap": "萬宜水庫的柱狀節理",
+    "by": "Yumeto",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20260308_High_Island_Reservoir_(130410).jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "High Island Reservoir East Dam Hong Kong",
+    "Po Pin Chau Hong Kong",
+    "Sai Kung East Country Park"
+   ],
+   "rel": {
+    "d": "2026-12-25",
+    "id": "s-261225h02",
+    "title": "破邊洲段實施預約制首日順暢　約550人爽約需受罰"
+   },
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226h07",
+   "sid": "261226-H07",
+   "tab": "hk",
+   "title": "冬日美食節迫滿辦年貨市民　海味檔料生意跌兩成",
+   "summary": "香港冬日美食節今日喺灣仔會展踏入第三日，吸引大批趁聖誕假期出動嘅市民入場，即買即食嘅熟食攤檔人流最多，唔少人亦提早買海味準備過農曆新年。不過商戶反應兩極，冷凍食品檔預期生意有增長，有海味檔就估計今年生意跌約兩成。",
+   "why": "",
+   "impact": "l",
+   "detail": "距離農曆新年仲有大約一個月，有入場市民預算使 500 至 2,000 港元買海味辦年貨。香港電台報道美食節設六大主題展區、超過 800 個攤檔，展期去到 12 月 28 日（下星期一），一張門票可額外去隔離三個明日結束嘅展覽（購物節、家居博覽、數碼及車品展）；SCMP 則提到場內有超過 100 個攤檔售賣鮑魚、水果同零食等不同貨品。有冷凍食品商戶指天氣轉冷市民留喺室內消費，帶動銷情；但有海味檔負責人指受環球經濟影響，今年生意差過去年。",
+   "analysis": "旺丁唔旺財嘅情況喺香港零售展覽愈見普遍，熟食同小額消費好受歡迎，但貴價海味等大額年貨就明顯受經濟情緒影響。商戶如果唔靠限時優惠或新產品吸客，好難單靠人流賺錢。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882902-20261226.htm",
+     "p": "香港電台報冬日美食節熟食檔最旺，但有海味檔料營業額按年跌約兩成。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882899-20261226.htm",
+     "p": "香港電台指有入場市民預算 1,000 元內買海味留待農曆新年做節。"
+    },
+    {
+     "n": "SCMP",
+     "g": "scmp",
+     "o": 0,
+     "u": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379409/hong-kong-food-fair-draws-boxing-day-crowds-not-all-stall-holders-are-smiling",
+     "p": "SCMP 報道拆禮物日會展人頭湧湧，但部分攤檔負責人對銷情唔樂觀。"
+    }
+   ],
+   "pub": "2026-12-25T21:58-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Hong Kong Convention and Exhibition Centre Wan Chai",
+    "Hong Kong dried seafood market",
+    "Hong Kong street food festival"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0
+  },
+  {
+   "id": "s-261226h08",
+   "sid": "261226-H08",
+   "tab": "hk",
+   "title": "羅湖口岸海關截查出境男子　檢4隻瀕危活龜",
+   "summary": "香港海關尋日（12月25日）喺羅湖管制站出境大堂截查一名 32 歲本地男旅客，喺佢身上檢獲 4 隻懷疑受管制瀕危物種活龜，估計市值約 1.2 萬港元。案件已經轉交漁護署跟進調查。",
+   "why": "",
+   "impact": "l",
+   "detail": "經漁護署人員查驗後，懷疑該批活龜屬《瀕危野生動植物種國際貿易公約》附錄列明嘅瀕危物種，受本港《保護瀕危動植物物種條例》管制。海關提醒市民切勿攜帶受管制物品進出香港；違法一經定罪，最高可被判罰款 1,000 萬港元及監禁 10 年，涉案物品亦會被充公。",
+   "analysis": "再有人試圖經陸路口岸帶活龜出境，顯示區內對異寵同瀕危爬蟲仍有非法需求。海關喺節日高峰期間仍然維持抽查，對走私客形成阻嚇。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882901-20261226.htm",
+     "p": "香港電台報海關喺羅湖截獲 4 隻懷疑瀕危活龜，市值約 1.2 萬港元。"
+    },
+    {
+     "n": "香港政府新聞公報",
+     "g": "infogov",
+     "o": 1,
+     "u": "https://www.info.gov.hk/gia/general/202612/26/P2026122600297.htm",
+     "p": "政府新聞公報詳列該批活龜受條例管制及最高刑罰。"
+    }
+   ],
+   "pub": "2026-12-25T21:30-07:00",
    "updated": "",
    "photo": null,
    "q": [],
@@ -170,95 +394,58 @@
    "single": 0
   },
   {
-   "id": "s-261225h04",
-   "sid": "261225-H04",
+   "id": "s-261226h09",
+   "sid": "261226-H09",
    "tab": "hk",
-   "title": "11歲男童染甲型流感併發腦病變　留醫兒童深切治療部",
-   "summary": "衞生防護中心錄得一宗兒童感染流感嚴重個案，一名過往健康良好已接種疫苗的11歲男童確診甲型流感併發腦病變，現時情況嚴重。",
-   "why": "喺香港嘅親友要留意流感疫情，為小朋友做好防護措施。",
+   "title": "城巴座位疑藏大頭針　男乘客報稱刺傷送院",
+   "summary": "今晚 19:00 許警方接獲一名城巴司機報案，話有乘客報稱喺巴士座位被大頭針刺傷臀部。該名 57 歲男乘客被送往律敦治醫院治理，警員其後喺巴士上檢獲一根長約 1 厘米嘅大頭針，暫時未有人被捕。",
+   "why": "",
    "impact": "l",
-   "detail": "男童本月13日發燒咳嗽，20日因疲倦及反應遲緩求醫並轉介瑪嘉烈醫院，病情惡化轉入兒童深切治療部。中心指本港已進入冬季流感季節。",
-   "analysis": "冬季流感活躍度持續上升，高危群組應盡快接種流感疫苗以防重症。",
+   "detail": "警員到場登上停泊喺黃竹坑道 188 號巴士站嘅涉事城巴調查，檢獲嗰根長約 1 厘米嘅大頭針。警方將案件列作「求警調查」處理，暫未公布傷者情況同有冇閉路電視線索。",
+   "analysis": "雖然目前未證實係惡意放置抑或意外跌落，但過往香港亦曾發生類似巴士座位插針案，好易引起公眾坐車時嘅不安。巴士公司加強清潔巡查同保存車廂閉路電視片段有助盡快查清真相。",
    "src": [
     {
      "n": "香港電台",
      "g": "rthk",
      "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882832-20261225.htm",
-     "p": "11歲男童染甲型流感併發腦病變，留醫兒童深切治療部情況嚴重。"
-    },
-    {
-     "n": "香港政府新聞公報",
-     "g": "infogov",
-     "o": 1,
-     "u": "https://www.info.gov.hk/gia/general/202612/25/P2026122500385.htm",
-     "p": "自6月下旬起共錄得33宗兒童流感嚴重個案。"
-    },
-    {
-     "n": "SCMP",
-     "g": "scmp",
-     "o": 0,
-     "u": "https://www.scmp.com/news/hong-kong/health-environment/article/3379359/boy-11-intensive-care-flu-linked-brain-infection-despite-vaccination",
-     "p": "專家指連續出現嚴重兒童流感併發腦炎個案屬不尋常。"
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882940-20261226.htm",
+     "p": "香港電台報一名 57 歲城巴男乘客疑遭座位大頭針刺傷送院，警檢 1 厘米大頭針。"
     }
    ],
-   "pub": "2026-12-25T00:33-07:00",
+   "pub": "2026-12-26T06:40-07:00",
    "updated": "",
-   "photo": {
-    "f": "img/news/261225-H04.jpg",
-    "cap": "瑪嘉烈醫院荔景大樓",
-    "by": "Tombus20032000",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Lai_King_Building_in_Princess_Margaret_Hospital_2026.jpg",
-    "w": 640,
-    "h": 480
-   },
-   "q": [
-    "Princess Margaret Hospital Hong Kong",
-    "Centre for Health Protection Hong Kong"
-   ],
-   "rel": {
-    "d": "2026-12-23",
-    "id": "s-261223h03",
-    "title": "流感活躍度上升　三歲女童併發腦病變危殆"
-   },
-   "check": "已核實",
-   "single": 0,
-   "tried": 1
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1
   },
   {
-   "id": "s-261225x01",
-   "sid": "261225-X01",
-   "tab": "cyber",
-   "title": "友邦保險就暗網售客戶資料傳聞報警　稱暫無證據證實",
-   "summary": "友邦保險香港表示，已就網上流傳指有多達300萬名客戶資料在暗網出售的報告報警求助，經調查後暫未發現有任何證據支持有關指控。",
+   "id": "s-261226h10",
+   "sid": "261226-H10",
+   "tab": "hk",
+   "title": "本港穆斯林社群促增建清真寺　應對人口增長",
+   "summary": "SCMP 報道香港嘅穆斯林人口雖然佔少數但持續增長，唔少信眾因為聚會同祈禱空間不足，要求當局增建更多清真寺。喺新界火炭一棟舊式工廈入面，就有一個冇窗、樓底矮嘅單位變成穆斯林社群珍貴嘅學校同祈禱場地。",
    "why": "",
    "impact": "l",
-   "detail": "友邦在官方網站發出通知，指知悉相關網上傳聞，並已向警方報案。目前調查顯示沒有證據證實事件屬實。",
-   "analysis": "近年資料外洩傳聞頻生，企業需加強資安防護及透明度以安撫客戶信心。",
+   "detail": "報道記者實地探訪位於火炭工廈入面嘅 Al-Suffah Academy 伊斯蘭學校，場地入口只掛住一塊細小彩色橫額，大細細過一般課室。現場見到約十幾個學生喺入面誦讀可蘭經，凸顯社群對宗教同活動空間嘅需求。",
+   "analysis": "宗教設施往往涉及地契同地區諮詢，喺寸金尺土嘅香港一向較難推進。不過隨住港府近年積極招攬中東同東南亞資金及旅客，完善友善嘅宗教同社區配套將會成為一個值得重視嘅課題。",
    "src": [
     {
      "n": "SCMP",
      "g": "scmp",
      "o": 0,
-     "u": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379338/insurer-aia-files-police-report-over-alleged-dark-web-sale-3m-customers-data",
-     "p": "AIA就暗網聲稱售賣300萬客戶資料一事報警，指暫未發現實質證據。"
+     "u": "https://www.scmp.com/news/hong-kong/society/article/3379403/hong-kongs-muslims-call-more-mosques-small-significant-population-grows",
+     "p": "SCMP 報道火炭工廈狹小空間充當伊斯蘭學校，本地穆斯林社群呼籲增建清真寺。"
     }
    ],
-   "pub": "2026-12-25T02:04-07:00",
+   "pub": "2026-12-26T03:41-07:00",
    "updated": "",
-   "photo": {
-    "f": "img/news/261225-X01.jpg",
-    "cap": "北角七姊妹道的友邦香港大廈",
-    "by": "Buptoua DAHON LAWZREN",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:HK_NP_%E5%8C%97%E8%A7%92_North_Point_%E4%B8%83%E5%A7%8A%E5%A6%B9%E9%81%93_Tsat_Tsz_Mui_Road_AIA_Hong_Kong_Tower_shop_Kinson_Burger_%26_Bar_Restaurant_February_2022_Px3_02.jpg",
-    "w": 640,
-    "h": 480
-   },
+   "photo": null,
    "q": [
-    "AIA Hong Kong",
-    "Cyber security data breach"
+    "Kowloon Mosque Hong Kong",
+    "Jamia Mosque Hong Kong",
+    "Fo Tan Hong Kong"
    ],
    "rel": null,
    "check": "單一來源（SCMP）",
@@ -266,1700 +453,370 @@
    "tried": 1
   },
   {
-   "id": "s-261225w01",
-   "sid": "261225-W01",
+   "id": "s-261226w01",
+   "sid": "261226-W01",
    "tab": "world",
-   "title": "中緬泰警方持續清剿妙瓦底電詐園區　拘捕478名疑犯",
-   "summary": "中國、緬甸與泰國警方加強合作，持續清剿緬甸妙瓦底地區的電詐園區，成功拘捕478名疑犯，並解救多名失聯人員。",
-   "why": "",
-   "impact": "l",
-   "detail": "三國警方在國際打擊電信網絡詐騙聯盟框架下展開聯合行動。針對近期妙瓦底犯罪抬頭，公安部派工作組到緬泰執法，並已將部分嫌犯押解回國。",
-   "analysis": "跨國聯合執法對打擊跨境電詐取得實效，但打擊行動仍需長期持續。",
-   "src": [
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882867-20261226.htm",
-     "p": "中緬泰警方聯合清剿妙瓦底電詐園區，拘獲478名疑犯並解救失聯人員。"
-    }
-   ],
-   "pub": "2026-12-25T09:37-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-W01.jpg",
-    "cap": "Myanmar-Thailand Border, Myawaddy",
-    "by": "Paingpeace",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Myanmar_Thailand_Border_Myawaddy.jpg",
-    "w": 640,
-    "h": 360
-   },
-   "q": [
-    "Myanmar Thailand border",
-    "Police crackdown scam center"
-   ],
-   "rel": null,
-   "check": "單一來源（香港電台）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225t01",
-   "sid": "261225-T01",
-   "tab": "tech",
-   "title": "美將簽署晶片出口管制法案　商務部斥嚴重衝擊供應鏈",
-   "summary": "美國總統特朗普表示將簽署《2026年出口管制現代化法案》以限制中國獲取先進晶片技術。中國商務部及外交部強烈反對，斥其嚴重破壞國際經貿秩序，並警告必將採取堅決反制措施。",
+   "title": "習近平主持政治局民主生活會　強調明年二十一大",
+   "summary": "中共中央政治局喺星期四、五召開年度「民主生活會」，由總書記習近平主持並發表講話。習近平強調明年將召開中共二十一大，係黨同國家政治生活嘅一件大事，要求政治局成員履職盡責、力爭交出高質量答卷，同時時刻抵制誘惑同腐蝕。",
    "why": "",
    "impact": "m",
-   "detail": "中方批評相關立法干涉他國主權、阻礙科技普惠發展。特朗普則承認法案或會引發大規模貿易戰，但指會運用總統酌情權決定晶片銷售。",
-   "analysis": "中美科技角力持續升級，晶片出口限制將對全球半導體產業鏈帶來深遠影響。",
+   "detail": "新華社報道指，喺呢場政治局官員進行批評同自我批評嘅會議入面，習近平聽取咗改進黨風同減少形式主義嘅工作報告。佢要求各成員要有強烈嘅政治責任感同歷史使命感，隨時隨地抵禦各種「圍獵」同腐蝕性影響。",
+   "analysis": "隨住明年中共二十一大換屆臨近，年終民主生活會嘅論調明顯集中喺政治紀律同反腐警戒。未來一年北京喺人事佈局、黨風整頓同政策維穩上預計會進一步收緊要求。",
    "src": [
     {
      "n": "香港電台",
      "g": "rthk",
      "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882859-20261225.htm",
-     "p": "商務部強調中方必將堅決反制美國擬簽署的出口管制法案。"
-    },
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882836-20261225.htm",
-     "p": "外交部敦促美方不得推動晶片法案落地實施。"
-    },
-    {
-     "n": "BBC",
-     "g": "bbc",
-     "o": 0,
-     "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-     "p": "特朗普承認立法可能引發大規模貿易戰。"
-    },
-    {
-     "n": "Al Jazeera",
-     "g": "aljazeera",
-     "o": 0,
-     "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-     "p": "北京警告美國出口法案有造成供應鏈混亂風險。"
-    },
-    {
-     "n": "NPR",
-     "g": "npr",
-     "o": 0,
-     "u": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-     "p": "特朗普稱會簽署法案但會運用酌情權決定銷售對象。"
-    },
-    {
-     "n": "法國國際廣播電台",
-     "g": "rfi",
-     "o": 0,
-     "u": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261225-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%87%E7%B0%BD%E7%BD%B2%E7%AE%A1%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E4%B8%AD%E5%9C%8B%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9C%8B%E9%A0%90%E8%A8%80-%E6%B7%B7%E4%BA%82-%E6%89%BF%E8%AB%BE-%E5%A0%85%E6%B1%BA%E5%8F%8D%E5%88%B6",
-     "p": "特朗普不會對法案動用否決權。"
-    }
-   ],
-   "pub": "2026-12-25T01:23-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "US Capitol Washington DC",
-    "Ministry of Commerce China"
-   ],
-   "rel": {
-    "d": "2026-12-23",
-    "id": "s-261223w03",
-    "title": "中國據報擬擴大稀土管制　報復美國晶片法案"
-   },
-   "check": "已核實",
-   "single": 0,
-   "tried": 1
-  },
-  {
-   "id": "s-261225w02",
-   "sid": "261225-W02",
-   "tab": "world",
-   "title": "冬季風暴吹襲美國東岸致逾20萬戶停電　過千航班受影響",
-   "summary": "強烈冬季風暴橫掃美國中部及東部，帶來狂風暴雪與大雨，導致全美逾24萬戶停電，超過1,200班航班延誤及數百班取消。",
-   "why": "",
-   "impact": "l",
-   "detail": "緬因州及康涅狄格州等地災情嚴重，達美航空一架客機在明尼阿波利斯滑出滑行道。惡劣天氣同時向北延伸至加拿大，多省發出暴風雪及強風預警。",
-   "analysis": "極端天氣在假期期間肆虐，對北美的交通運輸和民生造成廣泛影響。",
-   "src": [
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882871-20261226.htm",
-     "p": "冬季風暴導致全美近24萬戶停電，多班航班取消或延誤。"
-    },
-    {
-     "n": "BBC",
-     "g": "bbc",
-     "o": 0,
-     "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-     "p": "美國東北部受災最重，過千航班受阻。"
-    },
-    {
-     "n": "The Guardian",
-     "g": "guardian",
-     "o": 0,
-     "u": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
-     "p": "氣象部門警告風暴過後氣溫將顯著下降。"
-    },
-    {
-     "n": "Al Jazeera",
-     "g": "aljazeera",
-     "o": 0,
-     "u": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-     "p": "暴雨及強風打亂民眾假期出行計劃。"
-    }
-   ],
-   "pub": "2026-12-25T05:38-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Winter storm US Northeast",
-    "Snowstorm airport delays"
-   ],
-   "rel": {
-    "d": "2026-12-23",
-    "id": "s-261223w11",
-    "title": "冬季風暴橫掃美國逾千英里　德州龍捲風致一死"
-   },
-   "check": "已核實",
-   "single": 0,
-   "tried": 1
-  },
-  {
-   "id": "s-261225w03",
-   "sid": "261225-W03",
-   "tab": "world",
-   "title": "芬蘭指擊落物極可能為俄製巡弋飛彈　北約稱將繼續加強東翼防禦",
-   "summary": "芬蘭表示日前喺領空內擊落嘅飛行物極可能係俄羅斯Kh-101巡弋飛彈，同日亦疑似再有俄軍機侵犯領空。北約秘書長形容係危險事故，表明會繼續加強東翼防禦。",
-   "why": "",
-   "impact": "m",
-   "detail": "北約秘書長Mark Rutte形容事件係俄烏戰事引發嘅危險事故。芬蘭空軍安全並成功攔截威脅，芬蘭國防部又指同晚疑似有俄軍機喺波羅的海波爾沃附近海域上空侵犯領空。",
-   "analysis": "事件令北約同俄羅斯關係進一步緊張，歐洲邊境安全防衛升級。",
-   "src": [
-    {
-     "n": "The Guardian",
-     "g": "guardian",
-     "o": 0,
-     "u": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-     "p": "北約秘書長指會加強東翼防禦，並證實擊落物為俄羅斯巡航導彈。"
-    },
-    {
-     "n": "中央社",
-     "g": "cna",
-     "o": 0,
-     "u": "https://www.cna.com.tw/news/aopl/202612260015.aspx",
-     "p": "芬蘭確認導彈含炸藥，並通報再有俄軍機侵犯領空。"
-    },
-    {
-     "n": "法國國際廣播電台",
-     "g": "rfi",
-     "o": 0,
-     "u": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261225-%E8%8A%AC%E8%98%AD%E5%9C%8B%E9%98%B2%E9%83%A8%E7%A8%B1%E4%BF%84%E7%BE%85%E6%96%AF%E8%BB%8D%E6%A9%9F%E6%B6%89%E5%AB%8C%E5%9C%A8%E8%81%96%E8%AA%95%E7%AF%80%E7%95%B6%E6%99%9A%E4%BE%B5%E7%8A%AF%E8%8A%AC%E8%98%AD%E9%A0%98%E7%A9%BA",
-     "p": "國防部指軍機於波爾沃附近海域上空涉嫌侵犯領空。"
-    },
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882866-20261226.htm",
-     "p": "芬蘭總統指被擊落飛行物很可能是攜帶爆炸品俄羅斯巡航導彈。"
-    },
-    {
-     "n": "Al Jazeera",
-     "g": "aljazeera",
-     "o": 0,
-     "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-     "p": "芬蘭召見俄羅斯大使，指事件並非蓄意針對。"
-    },
-    {
-     "n": "中央社",
-     "g": "cna",
-     "o": 0,
-     "u": "https://www.cna.com.tw/news/aopl/202612250234.aspx",
-     "p": "歐盟外交代表卡拉斯譴責俄方魯莽挑釁。"
-    },
-    {
-     "n": "中央社",
-     "g": "cna",
-     "o": 0,
-     "u": "https://www.cna.com.tw/news/aopl/202612250227.aspx",
-     "p": "北約秘書長譴責有關事件。"
-    },
-    {
-     "n": "法國國際廣播電台",
-     "g": "rfi",
-     "o": 0,
-     "u": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261225-%E8%8A%AC%E8%98%AD%E7%A8%B1%E5%85%B6%E6%93%8A%E8%90%BD%E7%9A%84%E9%A3%9B%E8%A1%8C%E7%89%A9%E7%96%91%E4%BC%BC%E4%BF%84%E7%BE%85%E6%96%AF%E5%B7%A1%E8%88%AA%E5%B0%8E%E5%BD%88%EF%BC%8C%E6%AD%90%E6%B4%B2%E9%A0%98%E5%B0%8E%E4%BA%BA%E5%AF%86%E9%9B%86%E7%99%BC%E8%81%B2",
-     "p": "屬俄烏戰爭以來首次在北歐被攔截的巡航導彈報告。"
-    }
-   ],
-   "pub": "2026-12-25T05:28-07:00",
-   "updated": "2026-12-25T20:21-07:00",
-   "photo": {
-    "f": "img/news/261225-W03.jpg",
-    "cap": "NATO Headquarters in Brussels, Belgium",
-    "by": "SECWAR",
-    "lic": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:NATO_Headquarters_in_Brussels,_Belgium,_June_18,_2026_-_3.jpg",
-    "w": 640,
-    "h": 427
-   },
-   "q": [
-    "Alexander Stubb Helsinki",
-    "NATO flag Brussels"
-   ],
-   "rel": null,
-   "check": "已核實",
-   "single": 0,
-   "tried": 1
-  },
-  {
-   "id": "s-261225x02",
-   "sid": "261225-X02",
-   "tab": "cyber",
-   "title": "韓海關旅客系統疑遭AI網攻　恐致86萬人資料外洩",
-   "summary": "韓國關稅廳表示，一個旅客網上申報系統懷疑遭受人工智能技術網絡攻擊，可能導致86萬名旅客的個人資料外洩。",
-   "why": "",
-   "impact": "l",
-   "detail": "當局於周二發現系統異常後已即時採取緊急安全措施，受影響資料包括姓名、出生日期及護照號碼前三位數字，目前正調查事故原因。",
-   "analysis": "利用AI發動的網絡攻擊手法日趨成熟，對公共機構和旅客數據安全構成重大挑戰。",
-   "src": [
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882828-20261225.htm",
-     "p": "韓國海關網上申報系統疑遭AI網攻，或致86萬旅客資料外洩。"
-    },
-    {
-     "n": "Al Jazeera",
-     "g": "aljazeera",
-     "o": 0,
-     "u": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-     "p": "當局正調查外洩的名單及護照詳情。"
-    }
-   ],
-   "pub": "2026-12-24T23:39-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-X02.jpg",
-    "cap": "美國海關及邊境保衛局總部會面",
-    "by": "CBP Photography",
-    "lic": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:CBP_Commissioner_Magnus_meets_with_Republic_of_Korea_Customs_Service_counterpart_(52266085420).jpg",
-    "w": 640,
-    "h": 445
-   },
-   "q": [
-    "Korea Customs Service",
-    "Cyber attack conceptual"
-   ],
-   "rel": null,
-   "check": "已核實",
-   "single": 0,
-   "tried": 1
-  },
-  {
-   "id": "s-261225w04",
-   "sid": "261225-W04",
-   "tab": "world",
-   "title": "俄烏48小時聖誕停火協議屆滿　基輔隨即遭彈道飛彈攻擊",
-   "summary": "俄烏雙方為期48小時的聖誕停火協議結束後僅一個多小時，俄羅斯向烏克蘭首都基輔發射彈道飛彈。當地傳出多次爆炸聲，市長促請居民尋求庇護。",
-   "why": "",
-   "impact": "m",
-   "detail": "停火協議於格林威治標準時間25日21時1分結束，基輔隨即遭到攻擊，市長Vitaly Klitschko證實當地有基礎設施受襲並傳出爆炸聲。",
-   "analysis": "停火協議形同虛設，戰事迅速重燃加劇了烏克蘭平民對人道危機的憂慮。",
-   "src": [
-    {
-     "n": "BBC",
-     "g": "bbc",
-     "o": 0,
-     "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "p": "基輔市長指停火結束後市內傳出爆炸聲並呼籲民眾避難。"
-    },
-    {
-     "n": "Al Jazeera",
-     "g": "aljazeera",
-     "o": 0,
-     "u": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-     "p": "彈道飛彈擊中基輔市內基礎設施。"
-    },
-    {
-     "n": "中央社",
-     "g": "cna",
-     "o": 0,
-     "u": "https://www.cna.com.tw/news/aopl/202612260023.aspx",
-     "p": "烏克蘭當局指停火結束1小時後俄軍發射飛彈。"
-    },
-    {
-     "n": "中央社",
-     "g": "cna",
-     "o": 0,
-     "u": "https://www.cna.com.tw/news/aopl/202612260007.aspx",
-     "p": "48小時停火落幕，未來兩週內雙方同意另外實施兩段停火。"
-    },
-    {
-     "n": "The Guardian",
-     "g": "guardian",
-     "o": 0,
-     "u": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-     "p": "俄烏互指違反首階段48小時聖誕停火協議。"
-    },
-    {
-     "n": "Al Jazeera",
-     "g": "aljazeera",
-     "o": 0,
-     "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-     "p": "雙方各自通報數千宗停火違規事件。"
-    },
-    {
-     "n": "中央社",
-     "g": "cna",
-     "o": 0,
-     "u": "https://www.cna.com.tw/news/aopl/202612250224.aspx",
-     "p": "俄烏停火進入尾聲，局勢未見緩和。"
-    },
-    {
-     "n": "法國國際廣播電台",
-     "g": "rfi",
-     "o": 0,
-     "u": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261225-%E4%BF%84%E7%83%8F%E7%AF%80%E6%97%A5%E5%81%9C%E7%81%AB%E7%AC%AC%E4%B8%80%E9%9A%8E%E6%AE%B5%E6%8E%A5%E8%BF%91%E5%B0%BE%E8%81%B2-%E9%9B%99%E6%96%B9%E4%BA%92%E6%8C%87%E5%B0%8D%E6%96%B9%E9%81%95%E5%8F%8D%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0",
-     "p": "莫斯科暫不打算延長此次停火以銜接後續假期協議。"
-    }
-   ],
-   "pub": "2026-12-25T04:58-07:00",
-   "updated": "2026-12-25T20:21-07:00",
-   "photo": {
-    "f": "img/news/261225-W04.jpg",
-    "cap": "Volodymyr Zelenskyy and Friedrich Merz in Kyiv",
-    "by": "Vinnytsia Oblast State Administration",
-    "lic": "CC BY 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Friedrich_Merz_and_Volodymyr_Zelenskyy_in_Kyiv_2026_(1791112323).jpg",
-    "w": 640,
-    "h": 427
-   },
-   "q": [
-    "Ukraine frontline winter",
-    "Volodymyr Zelenskyy Kyiv"
-   ],
-   "rel": {
-    "d": "2026-12-23",
-    "id": "s-261223w05",
-    "title": "俄軍停火前夕猛轟烏克蘭　Kyiv逾33萬人斷電"
-   },
-   "check": "已核實",
-   "single": 0,
-   "tried": 1
-  },
-  {
-   "id": "s-261225v01",
-   "sid": "261225-V01",
-   "tab": "richmond",
-   "title": "Stanley Park 巨石旁發現巨型梵文符號　揭古老儀式與軍事遺跡",
-   "summary": "溫哥華 Stanley Park 嘅 Siwash Rock 附近，有人發現一個由巨石排成嘅巨型梵文符號。公園內過往亦曾發現巫術痕跡、戰爭遺蹟同埋儀式場所。",
-   "why": "讓市民同遊客更了解大溫地區著名公園 Stanley Park 嘅歷史背景同隱藏地標。",
-   "impact": "l",
-   "detail": "Siwash Rock 附近嘅巨型梵文符號由多塊巨石砌成，相片已提交給相關部門。Stanley Park 作為溫哥華最大型公園，過往亦曾發現過以往留低嘅軍事設施殘骸同埋儀式痕跡。",
-   "analysis": "Stanley Park 佔地廣闊且歷史悠久，經常吸引愛好者探索，未來或有更多歷史遺跡出土。",
-   "src": [
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/local-news/witchcraft-war-remnants-and-ceremonial-sites-heres-whats-been-found-in-vancouvers-biggest-park-13167511",
-     "p": "Siwash Rock 附近發現由巨石組成嘅巨型梵文符號，揭示公園內藏有歷史同儀式痕跡。"
-    }
-   ],
-   "pub": "2026-12-25T12:15-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Stanley Park Siwash Rock Vancouver",
-    "Stanley Park Vancouver"
-   ],
-   "rel": null,
-   "check": "單一來源（Vancouver Is Awesome）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225v02",
-   "sid": "261225-V02",
-   "tab": "richmond",
-   "title": "溫哥華藝術家用紙皮製作地標模型　致敬九十年代電視風格",
-   "summary": "溫哥華藝術家 Bex 以紙皮同創意製作本地地標模型，包括 Barge Chilling Beach、East Van 標誌同 SkyTrain 車廂。作品受 90 年代 YTV 電視風格啟發，喺網上引來關注。",
-   "why": "用特別嘅藝術形式呈現大溫居民熟悉嘅社區景物同城市歷史。",
-   "impact": "l",
-   "detail": "Bex 喺社交平台以 Vancouver But Cardboard 名義發表作品。佢重塑咗多個溫哥華經典景致同歷史事件，將紙皮變成充滿懷舊色彩嘅城市模型。",
-   "analysis": "呢類以本地地標為主題嘅創作，成功喚起市民對大溫集體回憶嘅共鳴。",
-   "src": [
-    {
-     "n": "Daily Hive",
-     "g": "dailyhive",
-     "o": 0,
-     "u": "https://dailyhive.com/vancouver/vancouver-but-cardboard-artist-landmarks-ytv",
-     "p": "藝術家 Bex 利用紙皮重塑溫哥華多個地標同 SkyTrain 車廂，向本地文化致敬。"
-    }
-   ],
-   "pub": "2026-12-25T08:00-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Vancouver SkyTrain car",
-    "East Van Cross Vancouver"
-   ],
-   "rel": null,
-   "check": "單一來源（Daily Hive）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225b01",
-   "sid": "261225-B01",
-   "tab": "bc",
-   "title": "卑詩多區聖誕節迎沿岸水浸及大雪警告　海邊巨浪拍岸",
-   "summary": "卑詩省多個地區喺聖誕節當日收到沿岸水浸同降雪警告，強風加劇海水湧上岸邊。當局呼籲沿岸居民注意潮水同天氣變化。",
-   "why": "大溫同卑詩沿岸居民節假日出遊或者去海邊活動時，要提防高潮位同惡劣天氣造成嘅危險。",
-   "impact": "h",
-   "detail": "Oak Bay Breakwater 附近拍得強風掀起巨浪拍打防波堤嘅畫面。氣象部門提醒部份山區公路及沿岸地區受風雪同大潮影響，道路狀況可能惡劣。",
-   "analysis": "連日嘅風暴同大潮疊加，卑詩低窪沿岸地區短期內仍面臨水浸威脅，市民應避免靠近危險海岸。",
-   "src": [
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/bc-news/coastal-flooding-snow-statements-in-place-for-parts-of-bc-on-christmas-day-13171875",
-     "p": "卑詩省多處喺聖誕節發出沿岸水浸同降雪警告，海邊出現強風巨浪。"
-    }
-   ],
-   "pub": "2026-12-25T10:58-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Oak Bay Marina breakwater wave storm",
-    "BC coastal storm surge"
-   ],
-   "rel": {
-    "d": "2026-12-24",
-    "id": "s-261224v07",
-    "title": "大溫地區發出沿岸水浸警報　當局籲市民今日避開高潮海邊地帶"
-   },
-   "check": "單一來源（Vancouver Is Awesome）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225c01",
-   "sid": "261225-C01",
-   "tab": "canada",
-   "title": "加拿大太空人禮拜日將進行第四次太空漫步",
-   "summary": "加拿大太空署宣布，太空人計劃喺禮拜日（12 月 27 日）進行第四次太空漫步。佢幾日前先打破咗加拿大太空人喺太空漫步嘅累積時間紀錄。",
-   "why": "",
-   "impact": "l",
-   "detail": "太空人喺禮拜四完成第三次漫步後，累積太空漫步時數已創下加國新高。第四次任務將進一步執行太空站維修與升級工作。",
-   "analysis": "太空人短時間內多次執行外太空任務，凸顯加拿大太空人在國際航天合作中嘅重要角色。",
-   "src": [
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/national-news/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday-13171862",
-     "p": "加國太空人 Kutryk 將於禮拜日展開第四次太空漫步，繼續刷新國家紀錄。"
-    }
-   ],
-   "pub": "2026-12-25T11:20-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-C01.jpg",
-    "cap": "NASA astronaut Chris Williams outside the Space Station",
-    "by": "NASA Johnson",
-    "lic": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Chris_Williams_during_a_spacewalk_outside_the_International_Space_Station_(iss074e040292).jpg",
-    "w": 640,
-    "h": 427
-   },
-   "q": [
-    "International Space Station spacewalk",
-    "Astronaut spacewalk"
-   ],
-   "rel": {
-    "d": "2026-12-24",
-    "id": "s-261224c04",
-    "title": "加國太空人 Kutryk 完成第三次漫步　歷時約六個半小時"
-   },
-   "check": "單一來源（Vancouver Is Awesome）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225c02",
-   "sid": "261225-C02",
-   "tab": "canada",
-   "title": "加拿大總理發表聖誕賀詞　呼籲加國民眾慢下來重申團結",
-   "summary": "加拿大總理喺聖誕節向全國發表賀詞，指經過充滿政治動盪嘅一年後，假期係一個讓大家慢下來、記住最重要事物嘅機會，並強調全國團結嘅重要性。",
-   "why": "",
-   "impact": "l",
-   "detail": "總理喺賀詞中提到，節日期間民眾應該多關注身邊家人同社區，共度溫馨時光。",
-   "analysis": "面對過去一年嘅政治與經濟挑戰，聯邦政府試圖透過假期賀詞凝聚民心。",
-   "src": [
-    {
-     "n": "Global News",
-     "g": "global",
-     "o": 0,
-     "u": "https://globalnews.ca/news/12202772/mark-carney-christmas-message-2026/",
-     "p": "總理卡尼發表聖誕致辭，呼籲國民喺經歷動盪一年後關注團結與核心價值。"
-    }
-   ],
-   "pub": "2026-12-25T07:00-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-C02.jpg",
-    "cap": "國會山莊的冬日景色",
-    "by": "Andre Forget",
-    "lic": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Canada150_at_Parliament_Hill_in_December_2017_(25185231738).jpg",
-    "w": 640,
-    "h": 405
-   },
-   "q": [
-    "Mark Carney",
-    "Parliament Hill Ottawa winter"
-   ],
-   "rel": null,
-   "check": "單一來源（Global News）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225c03",
-   "sid": "261225-C03",
-   "tab": "canada",
-   "title": "加拿大多區聖誕迎風暴天氣　大西洋省份數千戶恢復供電",
-   "summary": "加拿大部份地區喺聖誕日持續受風暴天氣影響，但大西洋省份 Maritimes 已有數千名用戶恢復電力供應。Nova Scotia Power 亦發放相片，顯示有大樹倒塌並壓喺電線上。",
-   "why": "影響跨省出行嘅旅客同假期生活安全。",
-   "impact": "l",
-   "detail": "環境局指風雪天將影響多區交通同假期出行安全。",
-   "analysis": "搶修人員令大西洋省份數千戶得以喺聖誕日重獲電力，紓緩節日停電帶來嘅困擾。不過多地風暴天氣未完全消散，倒塌樹木對供電網絡嘅威脅仍然存在。",
-   "src": [
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/national-business/stormy-christmas-day-for-parts-of-canada-thousands-regain-power-in-the-maritimes-13172104",
-     "p": "加通社報道加拿大部份地區聖誕日受風暴影響，而 Maritimes 地區有數千戶重新恢復供電。"
-    },
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/the-mix/stormy-christmas-day-for-parts-of-canada-thousands-regain-power-in-the-maritimes-13172103",
-     "p": "Nova Scotia Power 發放相片顯示有倒塌樹木壓喺電線上，反映惡劣天氣對電網造成損毀。"
-    },
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/national-news/stormy-christmas-day-for-parts-of-canada-thousands-regain-power-in-the-maritimes-13171652",
-     "p": "綜合報道指加國部份地區聖誕日維持風暴天氣，大西洋省份多戶電力逐步恢復。"
-    },
-    {
-     "n": "Global News",
-     "g": "global",
-     "o": 0,
-     "u": "https://globalnews.ca/news/12206782/christmas-day-weather-2026/",
-     "p": "環境局發出高風速及降雨警告，部分地區交通遭受極大影響。"
-    }
-   ],
-   "pub": "2026-12-25T06:18-07:00",
-   "updated": "2026-12-25T20:21-07:00",
-   "photo": null,
-   "q": [
-    "Nova Scotia storm ocean waves",
-    "Canada winter storm power outage"
-   ],
-   "rel": {
-    "d": "2026-12-23",
-    "id": "s-261223c05",
-    "title": "多省冬季風暴威脅聖誕出行　全加旅客恐遇更多延誤"
-   },
-   "check": "已核實",
-   "single": 0,
-   "tried": 1
-  },
-  {
-   "id": "s-261225c04",
-   "sid": "261225-C04",
-   "tab": "canada",
-   "title": "面對地緣與氣候威脅　防衛倡議者促加國參考德國志願應變模式",
-   "summary": "危機應變倡議者呼籲加拿大引入德國嘅志願者防災模式。渥太華當局指，極端氣候與地緣政治不穩正對國家安全構成日益增加嘅風險。",
-   "why": "",
-   "impact": "l",
-   "detail": "倡議者利用倒塌樹木建立培訓基地，教導青少年應對自然災害。佢認為加國應建立有組織嘅民防志願系統，以減輕災害衝擊。",
-   "analysis": "隨住天然災害發生頻率增加，傳統救災機構面臨壓力，借鑒外國民防志願體系或成未來立法方向。",
-   "src": [
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/national-news/with-threats-rising-crisis-response-advocate-touts-german-volunteer-model-for-canada-13171648",
-     "p": "Eva Cohen 利用自設訓練場教導青年應對災害，主張引進德國志願者應變機制。"
-    },
-    {
-     "n": "Global News",
-     "g": "global",
-     "o": 0,
-     "u": "https://globalnews.ca/news/12206839/canada-crisis-response-volunteer/",
-     "p": "面對氣候同地緣威脅，倡議者推動加拿大檢討同測試全新嘅民防志願模式。"
-    }
-   ],
-   "pub": "2026-12-25T02:00-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Emergency management Canada training",
-    "Disaster response training"
-   ],
-   "rel": null,
-   "check": "已核實",
-   "single": 0,
-   "tried": 1
-  },
-  {
-   "id": "s-261225c05",
-   "sid": "261225-C05",
-   "tab": "canada",
-   "title": "英皇發表聖誕致辭　呼籲喺科技劇變中保持同理心",
-   "summary": "英皇發表聖誕致辭，警告突破性科技同快速變革可能令人失去讓大家團結嘅核心價值，呼籲世人喺科技普及時代繼續保有同情心同人性。",
-   "why": "",
-   "impact": "l",
-   "detail": "致辭影片喺私人住宅預先錄製，係首次喺該處錄製聖誕致辭。",
-   "analysis": "英皇致辭回應咗當前全球對人工智能同科技衝擊社會結構嘅擔憂，強調人文關懷嘅不可替代性。",
-   "src": [
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/the-mix/king-charless-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances-13171592",
-     "p": "英皇喺 Highgrove House 錄製致辭，呼籲大眾喺科技迅速發展時要互關懷同體諒。"
-    },
-    {
-     "n": "Global News",
-     "g": "global",
-     "o": 0,
-     "u": "https://globalnews.ca/news/12204644/kings-christmas-message-focuses-on-shared-humanity-amid-scientific-change/",
-     "p": "致辭聚焦於科技巨變下嘅共同人性，提醒大家唔好忽視凝聚人心嘅紐帶。"
-    }
-   ],
-   "pub": "2026-12-25T08:00-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "King Charles III Highgrove House",
-    "King Charles III Christmas message"
-   ],
-   "rel": null,
-   "check": "已核實",
-   "single": 0,
-   "tried": 1
-  },
-  {
-   "id": "s-261225c06",
-   "sid": "261225-C06",
-   "tab": "canada",
-   "title": "多倫多最大食物銀行假期捐款創新低　物資面臨壓力",
-   "summary": "多倫多最大型食物銀行表示，今年聖誕假期收到嘅食物同款項捐贈顯著低於以往，難以滿足急升嘅社區需求。",
-   "why": "反映加拿大生活成本危機依然嚴峻，慈善機構物資緊張或影響弱勢社群生活。",
-   "impact": "m",
-   "detail": "義工喺現場忙於整理同包裝有限嘅食物物資。機構指物價高企令需要救濟嘅家庭增加，但同時民眾捐贈意欲受生活開支壓力影響而下降。",
-   "analysis": "通脹與高生活成本持續影響加國家庭，連慈善捐贈亦顯著受壓，基層生活難度增加。",
-   "src": [
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/national-business/torontos-largest-food-bank-sees-low-holiday-donations-this-year-13171877",
-     "p": "Daily Bread Food Bank 指今年聖誕節收集到嘅捐款同物資數量偏低。"
-    },
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/the-mix/torontos-largest-food-bank-sees-low-holiday-donations-this-year-13171876",
-     "p": "機構義工繼續包裝物資，但坦言面對需求增加同捐款減少嘅雙重挑戰。"
-    }
-   ],
-   "pub": "2026-12-25T11:03-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-C06.jpg",
-    "cap": "Daily Bread Food Bank in Toronto",
-    "by": "US Mission Canada",
-    "lic": "CC BY 2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Toronto_Consulate_volunteers_at_food_bank.jpg",
-    "w": 640,
-    "h": 480
-   },
-   "q": [
-    "Daily Bread Food Bank Toronto",
-    "Food bank Toronto volunteers"
-   ],
-   "rel": null,
-   "check": "單一來源（Vancouver Is Awesome）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225c07",
-   "sid": "261225-C07",
-   "tab": "canada",
-   "title": "芬蘭攔截疑似俄國巡航導彈　總理嚴詞譴責侵犯領空",
-   "summary": "芬蘭空軍喺附近攔截一件空襲物體，總統指極有可能係俄羅斯巡航導彈。加拿大總理隨即發表聲明，強烈譴責俄方侵犯芬蘭領空。",
-   "why": "北約同歐洲安全形勢升溫，加拿大作為北約成員國加強地緣政治表態。",
-   "impact": "m",
-   "detail": "芬蘭軍方戰機機師拍攝到攔截地點。芬蘭總統證實事件，並正與北約盟友保持密切溝通。",
-   "analysis": "俄羅斯導彈威脅延伸至芬蘭領空，令歐洲地緣局勢更趨緊張，加拿大在外交立場上迅速作嚴厲回應。",
-   "src": [
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/national-news/carney-condemns-highly-likely-cruise-missile-from-russia-into-finnish-airspace-13171891",
-     "p": "總理卡尼譴責俄羅斯巡航導彈侵犯芬蘭領空。"
-    },
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/world-news/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile-13171676",
-     "p": "芬蘭總統指軍方喺 Pihtipudas 附近攔截嘅物體極可能係俄國巡航導彈。"
-    }
-   ],
-   "pub": "2026-12-25T04:37-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-C07.jpg",
-    "cap": "U.S. Marine Corps F/A-18 Hornet at Rissala Air Base",
-    "by": "U.S. Marine Corps photo by Lance Cpl. Caleb Stelter",
-    "lic": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Marines_refuel_jets_with_Finnish_Air_Force_(6685796).jpg",
-    "w": 640,
-    "h": 457
-   },
-   "q": [
-    "Finnish Air Force fighter jet",
-    "Finland air force missile intercept"
-   ],
-   "rel": null,
-   "check": "單一來源（Vancouver Is Awesome）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225v03",
-   "sid": "261225-V03",
-   "tab": "richmond",
-   "title": "周末好去處　Richmond 搞緊節日市集同溜冰",
-   "summary": "Richmond 今個週末有唔同嘅節日活動，包括溜冰、市集同埋音樂劇。",
-   "why": "",
-   "impact": "l",
-   "detail": "今個週末嘅活動包括有踢踏舞嘅音樂劇、節日市集，以及喺 Minoru Arenas 嘅節日溜冰。",
-   "analysis": "聖誕週末期間，本地有唔同嘅康樂同市集活動畀市民選擇。",
-   "src": [
-    {
-     "n": "Richmond News",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.richmond-news.com/in-the-community/three-things-to-do-in-richmond-bc-this-weekend-december-2026-9305383",
-     "p": "A tap-dancing musical, a holiday market and festive skating at Minoru Arenas are some of the things happening this weekend in Richmond."
-    },
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/events-and-entertainment/three-things-to-do-in-richmond-bc-this-weekend-december-2026-9305383",
-     "p": "A tap-dancing musical, a holiday market and festive skating at Minoru Arenas are some of the things happening this weekend in Richmond."
-    }
-   ],
-   "pub": "2026-12-25T09:30-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Minoru Arenas Richmond",
-    "holiday market",
-    "ice skating"
-   ],
-   "rel": null,
-   "check": "單一來源（Richmond News）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225v04",
-   "sid": "261225-V04",
-   "tab": "richmond",
-   "title": "溫哥華寒冬暖人心　慈善機構呼籲假期伸出援手",
-   "summary": "喺寒冷嘅冬天同假期入面，溫哥華嘅本地慈善同非牟利機構正尋求大眾支持，幫助有需要嘅社群。",
-   "why": "市民如果想喺假期出一分力，可以了解本地唔同慈善機構嘅義工同捐贈途徑。",
-   "impact": "m",
-   "detail": "文章指出冬天同假期對好多人嚟講特別艱難，呼籲市民支持包括 Union Gospel Mission 等本地慈善機構。",
-   "analysis": "佳節當前，社會各界呼籲大家關心社區入面需要幫助嘅基層市民。",
-   "src": [
-    {
-     "n": "Daily Hive",
-     "g": "dailyhive",
-     "o": 0,
-     "u": "https://dailyhive.com/vancouver/vancouver-charities-non-profits-holiday-giving",
-     "p": "As we embrace the holiday season and the depths of winter, local charities and non-profits need our support more than ever."
-    }
-   ],
-   "pub": "2026-12-25T07:30-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Union Gospel Mission Vancouver",
-    "charity donation winter",
-    "volunteer Vancouver"
-   ],
-   "rel": null,
-   "check": "單一來源（Daily Hive）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225f01",
-   "sid": "261225-F01",
-   "tab": "finance",
-   "title": "國際品牌擴展策略現轉變　專家料明年零售增長放緩",
-   "summary": "有本港經濟師指出，國際奢侈品品牌喺香港嘅擴展策略有所改變，從以往增加銷售點轉為喺重點位置加大投資。今年首10個月本港零售業總銷貨價值按年增長7.4%，預計全年增長約4.5%，明年則放緩至約3.5%。",
-   "why": "",
-   "impact": "m",
-   "detail": "華僑銀行香港經濟師姜靜表示，尖沙咀開設全球最大旗艦店同其他品牌擴大門店規模，反映國際品牌加碼投資重點位置。期內珠寶首飾、鐘錶同名貴禮物升20.9%，耐用品升12.3%，百貨業銷售升0.1%。佢認為，愈嚟愈多家族辦公室同專業人才來港，支持高端消費同零售物業市道。",
-   "analysis": "高端零售物業走勢受惠於高收入群體流入，但整體零售增長受高基數影響而逐步正常化。",
-   "src": [
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882854-20261225.htm",
-     "p": "本港首10個月零售業總銷貨價值按年增長7.4%，經濟師預計全年增長約4.5%、明年放緩至約3.5%。"
-    }
-   ],
-   "pub": "2026-12-25T04:20-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-F01.jpg",
-    "cap": "Hong Kong Garden commercial complex",
-    "by": "Exploringlife",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Garden_(shopping_mall).JPG",
-    "w": 640,
-    "h": 480
-   },
-   "q": [
-    "Hong Kong shopping district",
-    "Tsim Sha Tsui retail",
-    "Luxury boutique Hong Kong"
-   ],
-   "rel": null,
-   "check": "單一來源（香港電台）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225f02",
-   "sid": "261225-F02",
-   "tab": "finance",
-   "title": "內地3大指數午後反覆下挫　創業板指數跌逾2%失守2200點",
-   "summary": "滬深股市午後反覆向下，人形機器人與算力硬件股下跌，內銀及電池股逆市上升。上證指數收報3557點跌0.73%，創業板指數失守2200點收報2189點跌2.18%。",
-   "why": "",
-   "impact": "l",
-   "detail": "滬深股市全星期表現向下，上證指數全星期跌1.7%，深證成份指數報10310點跌1.6%，全星期跌約3.8%。創業板指數全星期跌幅更接近6.4%。",
-   "analysis": "內地股市在假期前夕缺乏利好支撐，科技及成長股沽壓相對顯著。",
-   "src": [
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882838-20261225.htm",
-     "p": "滬深股市3大指數跌逾0.7%至2%以上，上證收報3557點，創業板跌逾2%失守2200點。"
-    }
-   ],
-   "pub": "2026-12-25T01:56-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-F02.jpg",
-    "cap": "上海證券交易所內部或外觀",
-    "by": "钉钉",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Shanghai_Stock_Exchange_2.jpg",
-    "w": 640,
-    "h": 480
-   },
-   "q": [
-    "Shanghai Stock Exchange",
-    "Chinese stock market",
-    "Shenzhen Stock Exchange"
-   ],
-   "rel": null,
-   "check": "單一來源（香港電台）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225t02",
-   "sid": "261225-T02",
-   "tab": "tech",
-   "title": "網傳友邦300萬客戶資料暗網兜售　友邦澄清未見證據已報警",
-   "summary": "網上流傳截圖聲稱有人喺暗網以800美元兜售友邦香港約300萬名港澳客戶資料。友邦香港表示經調查未發現證據支持有關說法，已向警方報案，私隱公署正聯絡機構了解。",
-   "why": "",
-   "impact": "m",
-   "detail": "流傳截圖聲稱兜售資料包括姓名、電郵、電話、出生日期、保單細節、索償紀錄及付款資料等。私隱公署指尚未接獲正式通報但會主動聯絡。友邦強調事件同早前藍十字保險遭網絡攻擊分開處理。",
-   "analysis": "網絡上常有不實截圖借知名品牌製造恐慌，企業及公眾應以官方調查結果為準。",
-   "src": [
-    {
-     "n": "unwire.hk",
-     "g": "unwire",
-     "o": 0,
-     "u": "https://unwire.hk/2026/12/25/aia-hong-kong-dark-web-data-claims/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=aia-hong-kong-dark-web-data-claims",
-     "p": "友邦香港否認客戶資料在暗網出售，指未有發現證據並已報警。"
-    }
-   ],
-   "pub": "2026-12-25T08:54-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-T02.jpg",
-    "cap": "AIA Hong Kong Tower",
-    "by": "Prosperity Horizons",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:AIA_Hong_Kong_Tower_South_Shops.jpg",
-    "w": 640,
-    "h": 420
-   },
-   "q": [
-    "AIA Hong Kong",
-    "AIA building Hong Kong",
-    "Insurance company office"
-   ],
-   "rel": null,
-   "check": "單一來源（unwire.hk）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225t03",
-   "sid": "261225-T03",
-   "tab": "tech",
-   "title": "教宗良十四世聖誕再談AI挑戰　批評把人命置於經濟利益之下",
-   "summary": "教宗良十四世在聖誕日彌撒及文告中警告AI帶來的挑戰日益複雜，批評把人的生命置於經濟利益及權力之下的傾向，並呼籲對AI作強而有力的監管，確保公益先於利潤。",
-   "why": "",
-   "impact": "l",
-   "detail": "教宗曾在5月發表首份通諭《Magnifica Humanitas》談及AI管治與工作尊嚴。他在聖誕講道中強調科學與科技要以人作為自身發展的準則，並在致全城與全球文告中呼籲世人喚醒良知。",
-   "analysis": "宗教領袖對新科技倫理的關注反映社會對AI普及速度與衍生問題的戒心加深。",
-   "src": [
-    {
-     "n": "unwire.hk",
-     "g": "unwire",
-     "o": 0,
-     "u": "https://unwire.hk/2026/12/25/pope-leo-ai-christmas/ai/?utm_source=rss&utm_medium=rss&utm_campaign=pope-leo-ai-christmas",
-     "p": "教宗良十四世在聖誕彌撒警告AI挑戰，批評重利輕人並促請加強監管。"
-    }
-   ],
-   "pub": "2026-12-25T07:27-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Pope Leo",
-    "St Peters Basilica",
-    "Christmas Mass Vatican"
-   ],
-   "rel": null,
-   "check": "單一來源（unwire.hk）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225t04",
-   "sid": "261225-T04",
-   "tab": "tech",
-   "title": "德國聖誕市集播AI歌省授權費　音樂人組織批評未補償創作者",
-   "summary": "德國勒沃庫森一聖誕市集今年改用AI生成的聖誕歌作背景音樂，主辦人花約300歐元購入以節省約8000歐元流行曲授權費。音樂人組織批評AI訓練未有補償原作者。",
-   "why": "",
-   "impact": "l",
-   "detail": "市集主辦人Axel Kaechele解釋因保安和能源等開支上升而轉用AI配樂以騰出預算安排其他表演。自由音樂人組織PRO MUSIK指串流及廣告等愈來愈常使用AI歌曲，分薄本已有限的版稅收入。",
-   "analysis": "AI生成內容在商業活動的應用成本優勢正衝擊傳統版權與創作生態。",
-   "src": [
-    {
-     "n": "unwire.hk",
-     "g": "unwire",
-     "o": 0,
-     "u": "https://unwire.hk/2026/12/25/germany-leverkusen-christmas-market-ai-music-licensing/ai/?utm_source=rss&utm_medium=rss&utm_campaign=germany-leverkusen-christmas-market-ai-music-licensing",
-     "p": "德國聖誕市集花約300歐元播AI聖誕歌避開高昂版權費，引來音樂人組織批評。"
-    }
-   ],
-   "pub": "2026-12-25T06:45-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-T04.jpg",
-    "cap": "德國斯uttgart的聖誕市集",
-    "by": "Daderot",
-    "lic": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Christmas_market_-_Stuttgart,_Germany_-_DSC03919.jpg",
-    "w": 640,
-    "h": 391
-   },
-   "q": [
-    "Christmas market Germany",
-    "German Christmas market lights",
-    "AI generated music concept"
-   ],
-   "rel": null,
-   "check": "單一來源（unwire.hk）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225t05",
-   "sid": "261225-T05",
-   "tab": "tech",
-   "title": "網傳收據「講國語加2元」惹誤會　發帖者更正實為外賣盒收費",
-   "summary": "網上流傳一張香港食肆舊收據，因「國語」備註與「+$2」收費相鄰排列令網民誤會說普通話要額外加費。發帖者隨後更正致歉，澄清2元為外賣盒費用，備註僅供職員叫號使用。",
-   "why": "",
-   "impact": "l",
-   "detail": "該張收據日期為2025年4月，顯示外賣日式豆腐味菜番茄粉絲湯飯56元加2元外賣盒費。網民解釋單上註明國語是避免叫號時客人聽不懂，純屬排版位置引起的誤會。",
-   "analysis": "社交媒體上流傳的截圖常因斷章取義或排版問題引發無謂的社會誤解。",
-   "src": [
-    {
-     "n": "unwire.hk",
-     "g": "unwire",
-     "o": 0,
-     "u": "https://unwire.hk/2026/12/25/mandarin-charge-receipt/hottopic/spotlight/?utm_source=rss&utm_medium=rss&utm_campaign=mandarin-charge-receipt",
-     "p": "網上流傳香港食肆收據排版令人誤會講國語要加收2元，發帖者其後發文致歉澄清。"
-    }
-   ],
-   "pub": "2026-12-25T02:27-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Hong Kong restaurant receipt",
-    "Takeaway food Hong Kong",
-    "Hong Kong local cafe"
-   ],
-   "rel": null,
-   "check": "單一來源（unwire.hk）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225t06",
-   "sid": "261225-T06",
-   "tab": "tech",
-   "title": "內地網購高仿「金包鎢」假黃金熱銷　經檢測可過光譜儀但火燒現形",
-   "summary": "內地多個電商平台出現兜售可訂製「金包鎢」假黃金黑產，宣傳稱可過光譜儀檢測及火燒測試。傳媒實測發現網購戒指表面含金量雖驗出99.99%，但高溫加熱後外層熔化內裏通體烏黑。",
-   "why": "",
-   "impact": "l",
-   "detail": "報道指涉事假金以鎢填充外包真金，商家按檢測要求分級定價並免費贈送知名品牌全套包裝。記者購買8.51克戒指實測，常規光譜儀未能驗出內裏摻雜，但持續高溫加熱後表層金屬脫落現出烏黑內芯。",
-   "analysis": "黃金價格高企催生高科技造假產業鏈，消費者在選購貴重金屬時需提高警覺。",
-   "src": [
-    {
-     "n": "unwire.hk",
-     "g": "unwire",
-     "o": 0,
-     "u": "https://unwire.hk/2026/12/25/gold-tungsten-ring-test/shop_guide/?utm_source=rss&utm_medium=rss&utm_campaign=gold-tungsten-ring-test",
-     "p": "內地電商平台熱銷「金包鎢」高仿黃金，能避過光譜儀檢測但經高溫火燒會現形。"
-    }
-   ],
-   "pub": "2026-12-25T01:58-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Gold ring testing",
-    "Gold bullion and jewelry",
-    "Gold purity test"
-   ],
-   "rel": null,
-   "check": "單一來源（unwire.hk）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225t07",
-   "sid": "261225-T07",
-   "tab": "tech",
-   "title": "馬斯克指Grok 4.8改用1.8兆參數循環模型　擬聖誕後不久推Beta版",
-   "summary": "馬斯克在X宣佈旗下AI模型Grok 4.8改用1.8兆參數循環模型，棄用原定非循環版本，並指內部測試表現遠勝預期，預計聖誕後不久推出Beta版。",
-   "why": "",
-   "impact": "l",
-   "detail": "馬斯克原計劃以1.7兆參數版本作為Grok 4.8，隨後提前採用原定用於Grok 4.9的1.8兆參數循環模型。現有Grok 4.7在第三方綜合測試得34分，落後於部分同類模型。",
-   "analysis": "AI模型迭代速度極快，主要研發機構透過頻繁調整架構來爭奪性能優勢。",
-   "src": [
-    {
-     "n": "unwire.hk",
-     "g": "unwire",
-     "o": 0,
-     "u": "https://unwire.hk/2026/12/25/grok-48-looped-model/ai/?utm_source=rss&utm_medium=rss&utm_campaign=grok-48-looped-model",
-     "p": "馬斯克宣佈Grok 4.8將轉用1.8兆參數循環模型，並安排在聖誕後推出Beta版。"
-    }
-   ],
-   "pub": "2026-12-25T01:14-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-T07.jpg",
-    "cap": "上海世界人工智能大會展出的Atlas超算群",
-    "by": "Xuthoria",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:WAIC_2025_-_Atlas_SuperPoD_02.jpg",
-    "w": 640,
-    "h": 427
-   },
-   "q": [
-    "Elon Musk xAI",
-    "Artificial intelligence server",
-    "AI language model"
-   ],
-   "rel": null,
-   "check": "單一來源（unwire.hk）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225t08",
-   "sid": "261225-T08",
-   "tab": "tech",
-   "title": "陝西小鎮遇大雪山路難行　家屬花1.6萬起用4架無人機吊運棺材上山",
-   "summary": "陝西鎮巴縣一場白事遇上大雪封山，家屬改用4架無人機合力將重約900斤的棺材吊運上山。飛行距離約四五百米，耗時近3分鐘，總費用1.6萬元人民幣起。",
-   "why": "",
-   "impact": "l",
-   "detail": "參與操作員李先生指單機載重約400斤，最終出動4架不同公司的無人機共同作業以減輕單機負荷，飛行高度不超過120米並已事前報備。當地民政部門指暫無規定禁止。",
-   "analysis": "無人機載重技術的成熟正逐步改變偏遠或惡劣環境下的物流與運輸應用。",
-   "src": [
-    {
-     "n": "unwire.hk",
-     "g": "unwire",
-     "o": 0,
-     "u": "https://unwire.hk/2026/12/25/shaanxi-zhenba-snow-funeral-drones-carry-coffin/life-tech/?utm_source=rss&utm_medium=rss&utm_campaign=shaanxi-zhenba-snow-funeral-drones-carry-coffin",
-     "p": "陝西家屬在大雪封山時花費過萬元出動4架無人機吊運棺材上山，引發網民熱議。"
-    }
-   ],
-   "pub": "2026-12-25T00:32-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Heavy duty drone",
-    "Cargo drone transport",
-    "Snow mountain drone"
-   ],
-   "rel": null,
-   "check": "單一來源（unwire.hk）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225x03",
-   "sid": "261225-X03",
-   "tab": "cyber",
-   "title": "法國內政部公務手機系統遭網絡攻擊　當局暫停運作並展開調查",
-   "summary": "法國內政部一個管理公務手機的信息系統遭受網絡攻擊而暫停運作。網絡防禦中心正聯同國家信息系統安全局調查，初步確認受影響賬戶不足20個。",
-   "why": "",
-   "impact": "l",
-   "detail": "內政部除暫停系統外，亦更新所有相關賬戶的安全證書並採取遏制措施，司法部門已介入調查攻擊來源與影響範圍。",
-   "analysis": "政府通訊系統成為黑客目標突顯出官方網絡防禦與憑證管理的重要性。",
-   "src": [
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882868-20261226.htm",
-     "p": "法國內政部公務手機管理系統遭網攻暫停，確認受影響賬戶少於20個。"
-    }
-   ],
-   "pub": "2026-12-25T09:45-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "French Ministry of Interior Paris",
-    "Cybersecurity investigation",
-    "Government server room"
-   ],
-   "rel": null,
-   "check": "單一來源（香港電台）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225x04",
-   "sid": "261225-X04",
-   "tab": "cyber",
-   "title": "南韓海關網上申報系統疑遭AI網攻　約86萬旅客資料恐外洩",
-   "summary": "南韓海關旅客網上申報系統懷疑遭受AI輔助網絡攻擊，大約86萬名旅客嘅姓名、出生日期同護照號碼前三位數字等資料可能外洩。當局已即時封鎖同調查。",
-   "why": "",
-   "impact": "l",
-   "detail": "關稅廳喺12月22日發現異常存取並緊急切斷外部通信同採取安全措施阻止。事件可能影響約86萬名旅客嘅個人資料，關稅廳正調查事故原因同實際影響範圍。",
-   "analysis": "利用AI自動化工具發動嘅大規模針對性存取正對各國政府公共數據庫構成嚴重威脅。",
-   "src": [
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882828-20261225.htm",
-     "p": ""
-    },
-    {
-     "n": "Al Jazeera",
-     "g": "aljazeera",
-     "o": 0,
-     "u": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-     "p": "當局正調查懷疑由AI發動的南韓海關數據外洩事件，影響86萬名旅客。"
-    },
-    {
-     "n": "DataBreaches.net",
-     "g": "databreaches",
-     "o": 0,
-     "u": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/",
-     "p": "南韓關稅廳發現異常後即時阻止未授權訪問，涉事申報系統正進行聯合檢查。"
-    }
-   ],
-   "pub": "2026-12-24T23:39-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-X04.jpg",
-    "cap": "仁川機場區域海關",
-    "by": "Choikwangmo25",
-    "lic": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg",
-    "w": 640,
-    "h": 480
-   },
-   "q": [
-    "Incheon International Airport customs",
-    "South Korea customs",
-    "Data breach warning"
-   ],
-   "rel": null,
-   "check": "已核實",
-   "single": 0,
-   "tried": 1
-  },
-  {
-   "id": "s-261225x05",
-   "sid": "261225-X05",
-   "tab": "cyber",
-   "title": "Google發現Debian與Ubuntu等Linux系統包藏有一年後門漏洞",
-   "summary": "Google安全研究員發現Debian及Ubuntu等Linux發行版內置的Anacron時間任務包藏有隱藏一年後門，可讓具備有限權限的攻擊者將權限提升至root。",
-   "why": "",
-   "impact": "l",
-   "detail": "研究員Charlie Schaezlein指該項修改於2025年12月首次出現，影響版本涵蓋2.3-46至2.3-53。該後門能執行預先選定的小型有效負載，安全界別已發出相應警告。",
-   "analysis": "開源軟件供應鏈長期隱藏的惡意植入證明依賴第三方軟件包存在極大隱患。",
-   "src": [
-    {
-     "n": "BleepingComputer",
-     "g": "bleeping",
-     "o": 0,
-     "u": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-     "p": "Google安全研究員在Debian和Ubuntu的Anacron包中發現可提權至root的隱藏後門。"
-    },
-    {
-     "n": "The Hacker News",
-     "g": "thn",
-     "o": 0,
-     "u": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-     "p": "漏洞影響多個版本的Linux系統，允許低權限攻擊者執行預設代碼。"
-    }
-   ],
-   "pub": "2026-12-24T22:46-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Ubuntu Linux logo",
-    "Debian operating system",
-    "Linux terminal code"
-   ],
-   "rel": null,
-   "check": "已核實",
-   "single": 0,
-   "tried": 1
-  },
-  {
-   "id": "s-261225x06",
-   "sid": "261225-X06",
-   "tab": "cyber",
-   "title": "黑客入侵印尼大學防火牆基礎設施　發起掃描逾35萬網站攻擊",
-   "summary": "安全研究員披露黑客利用印尼一間大學網絡內置的防火牆設備作為攻擊跳板，對全球超過35萬個WordPress網站發動大規模掃描與漏洞探測活動。",
-   "why": "",
-   "impact": "l",
-   "detail": "Censys研究員Andrew Northern等人指出，涉案IP地址屬於印尼大學網絡的一台基於FreeBSD的OPNsense防火牆，遭到威脅行為者濫用作攻擊基礎設施。",
-   "analysis": "學術機構網絡安全防護較弱，經常被黑客騎劫作跳板以隱藏真實攻擊源頭。",
-   "src": [
-    {
-     "n": "The Hacker News",
-     "g": "thn",
-     "o": 0,
-     "u": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-     "p": "研究員發現黑客騎劫印尼大學的防火牆網絡，對超過35萬個WordPress網站進行惡意掃描。"
-    }
-   ],
-   "pub": "2026-12-25T11:28-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "University network firewall",
-    "Cybersecurity scan",
-    "WordPress security"
-   ],
-   "rel": null,
-   "check": "單一來源（The Hacker News）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225x07",
-   "sid": "261225-X07",
-   "tab": "cyber",
-   "title": "Coinbase修補存款漏洞追款　鏈上料損失8,560萬美元",
-   "summary": "加密貨幣交易所 Coinbase 喺聖誕日早上發現存款處理漏洞並遭人利用取走少量公司資金，保安總監 Jeff Lunglhofer 確認已經完成修補並正追討款項。公司強調用戶帳戶同客戶資金無受影響，平台運作維持正常。",
-   "why": "有用 Coinbase 嘅讀者可以留意，官方重申事件無波及客戶帳戶同資金，交易平台亦正常運作。",
-   "impact": "m",
-   "detail": "鏈上分析師 MLM Onchain 留意到數小時內有約 8,000 萬美元資產從 Coinbase 提走，主要係穩定幣 USDC 同少量 cbBTC。區塊鏈分析平台 Lookonchain 就搵到 40 個可能有關嘅錢包，估計損失為 8,560 萬美元，外界追蹤到嘅資金其後轉換成 ETH 同穩定幣 DAI。Coinbase 表明涉事者無進入公司系統或用戶帳戶，現正追查涉事人士同嘗試追回失款；但截至發稿，公司只形容被取走嘅係少量公司資金，未有公布實際損失，亦未確認鏈上分析標記嘅提款係咪全部同事件有關。",
-   "analysis": "雖然交易所強調客戶資金完全安全，但一旦鏈上估算屬實，單日涉及數千萬美元嘅異常提款，反映大型交易平台喺支付同結算環節仲有技術風險。今次事故亦再次提醒投資者，將大額資產放喺中心化平台始終要留意營運商嘅保安狀況。",
-   "src": [
-    {
-     "n": "unwire.hk",
-     "g": "unwire",
-     "o": 0,
-     "u": "https://unwire.hk/2026/12/26/coinbase-christmas-deposit-bug-funds-theft/life-tech/crypto-blockchain/?utm_source=rss&utm_medium=rss&utm_campaign=coinbase-christmas-deposit-bug-funds-theft",
-     "p": "Coinbase 確認聖誕日存款處理漏洞已修補並正追款，鏈上平台估計失竊金額達 8,560 萬美元。"
-    },
-    {
-     "n": "The Hacker News",
-     "g": "thn",
-     "o": 0,
-     "u": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-     "p": "Coinbase存款處理漏洞被黑客利用盜取少量公司資金，官方指客戶資產未受影響並已修復漏洞。"
-    }
-   ],
-   "pub": "2026-12-25T10:19-07:00",
-   "updated": "2026-12-25T20:21-07:00",
-   "photo": null,
-   "q": [
-    "Coinbase logo",
-    "Cryptocurrency exchange office",
-    "Crypto trading platform"
-   ],
-   "rel": null,
-   "check": "已核實",
-   "single": 0,
-   "tried": 1
-  },
-  {
-   "id": "s-261225x08",
-   "sid": "261225-X08",
-   "tab": "cyber",
-   "title": "資料庫工具Adminer爆高危遠端代碼執行漏洞　官方 Docker鏡像仍受影響",
-   "summary": "數據庫管理工具Adminer發布6.3.4版本修復嚴重預驗證遠端代碼執行漏洞。",
-   "why": "",
-   "impact": "l",
-   "detail": "攻擊途徑透過該工具的PostgreSQL連接代碼進行。",
-   "analysis": "常用資料庫管理工具的預驗證漏洞極易被自動化腳本利用以奪取伺服器控制權。",
-   "src": [
-    {
-     "n": "The Hacker News",
-     "g": "thn",
-     "o": 0,
-     "u": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-     "p": "Adminer修復評分9.8分的遠端代碼執行漏洞，提醒官方Docker鏡像仍需手動更新。"
-    }
-   ],
-   "pub": "2026-12-25T08:53-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Database management system",
-    "Server security patch",
-    "Docker container code"
-   ],
-   "rel": null,
-   "check": "單一來源（The Hacker News）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225x09",
-   "sid": "261225-X09",
-   "tab": "cyber",
-   "title": "北韓黑客組織Lazarus重寫BLINDINGCAN後門　針對日本目標偷密碼",
-   "summary": "安全研究員發現與北韓有關的黑客組織Lazarus Group重寫了新一代BLINDINGCAN後門，並於11月針對日本境內機器發動攻擊，用以解密瀏覽器密碼。",
-   "why": "",
-   "impact": "l",
-   "detail": "新版本代碼從頭重寫，改用X25519金鑰協議、ChaCha20加密及LZMA壓縮算法，同時保留原有命令集與響應格式，並加入針對Chrome和Edge瀏覽器保存密碼的解密工具。",
-   "analysis": "國家級黑客組織正不斷升級其惡意軟件的加密與混淆機制以避開沙盒檢測。",
-   "src": [
-    {
-     "n": "The Hacker News",
-     "g": "thn",
-     "o": 0,
-     "u": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-     "p": "Lazarus黑客組織採用重寫的BLINDINGCAN後門攻擊日本目標，能提取瀏覽器密碼。"
-    }
-   ],
-   "pub": "2026-12-25T03:01-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Lazarus group cyber attack",
-    "Malware analysis code",
-    "Browser password security"
-   ],
-   "rel": null,
-   "check": "單一來源（The Hacker News）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225x10",
-   "sid": "261225-X10",
-   "tab": "cyber",
-   "title": "安全研究員發現wolfSSL庫存在三處客戶端證書繞過漏洞已修復",
-   "summary": "安全研究員Abhinav Agarwal發現TLS庫wolfSSL存在三種繞過客戶端證書認證的方法，其中包含伺服器在拒絕憑證後因狀態改變而意外接受後續請求的缺陷。",
-   "why": "",
-   "impact": "l",
-   "detail": "研究員指出當nginx伺服器拒絕客戶端憑證後，失敗嘗試改變了伺服器信任的證書頒發機構，導致後續請求被錯誤放行。相關漏洞已獲修復但未有分配CVE編號進行追蹤。",
-   "analysis": "底層加密與通信庫的邏輯缺陷往往會瓦解整個雙向認證體系的防線。",
-   "src": [
-    {
-     "n": "The Hacker News",
-     "g": "thn",
-     "o": 0,
-     "u": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-     "p": "研究員揭露wolfSSL庫的三種客戶端證書認證繞過缺陷，官方已完成修復。"
-    }
-   ],
-   "pub": "2026-12-25T02:15-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "SSL certificate security",
-    "TLS protocol encryption",
-    "Cybersecurity researcher laptop"
-   ],
-   "rel": null,
-   "check": "單一來源（The Hacker News）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225x11",
-   "sid": "261225-X11",
-   "tab": "cyber",
-   "title": "蘋果修復iOS證書漏洞　曾允許鄰近攻擊者強制iPhone免點擊開PDF",
-   "summary": "安全公司Calif發現iOS存在證書漏洞（CVE-2026-114015），可讓鄰近攻擊者透過AirDrop偽裝成擁有者並推送無需手動點擊即可開啟的惡意PDF文件。",
-   "why": "",
-   "impact": "l",
-   "detail": "漏洞即使在設備設定為僅接收聯絡人檔案的情況下仍會被觸發。蘋果已於週一在iOS 27.3.1中修復該漏洞，最初發布的安全公告僅將其描述為流量攔截風險。",
-   "analysis": "流動作業系統的鄰近無線傳輸漏洞對公共場所用戶構成嚴重的隱私威脅。",
-   "src": [
-    {
-     "n": "The Hacker News",
-     "g": "thn",
-     "o": 0,
-     "u": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-     "p": "蘋果修復可透過AirDrop強制iPhone免點擊開啟檔案的iOS證書漏洞。"
-    }
-   ],
-   "pub": "2026-12-24T23:53-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "iPhone iOS update",
-    "Apple security patch",
-    "AirDrop file transfer"
-   ],
-   "rel": null,
-   "check": "單一來源（The Hacker News）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225x12",
-   "sid": "261225-X12",
-   "tab": "cyber",
-   "title": "Eclipse Adoptium市集下載鏈結遭騎劫　被外流金鑰指向外部主機",
-   "summary": "Eclipse Adoptium的機械人帳戶遭到外流金鑰入侵，將熱門Java開發工具包Eclipse Temurin 17的Linux版本市集下載鏈結指向外部網絡主機，持續約四分鐘。",
-   "why": "",
-   "impact": "l",
-   "detail": "研究員發現被修改的市集清單帶有符合項目市集簽署金鑰的新簽名。事件發生在金鑰及CI憑證遭洩漏後數小時內，官方已及時修正下載導向。",
-   "analysis": "開發者工具鏈的憑證管理失控會直接威脅下游數以萬計軟件項目的安全性。",
-   "src": [
-    {
-     "n": "The Hacker News",
-     "g": "thn",
-     "o": 0,
-     "u": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-     "p": "Eclipse Adoptium因金鑰外洩導致Java開發包下載鏈結被短暫指向外部惡意主機。"
-    }
-   ],
-   "pub": "2026-12-24T23:09-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Java programming code",
-    "Software supply chain security",
-    "GitHub repository security"
-   ],
-   "rel": null,
-   "check": "單一來源（The Hacker News）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225x13",
-   "sid": "261225-X13",
-   "tab": "cyber",
-   "title": "首爾大學醫院信用卡支付商遭黑客入侵　部分病人個人資料外洩",
-   "summary": "首爾大學醫院的信用卡付款處理機構Korea Payment Network遭未經授權的第三方入侵，導致部分病人的個人資料外洩，醫院已在官網發布公告。",
-   "why": "",
-   "impact": "l",
-   "detail": "醫院於12月24日在官方網站貼出公告，指外來入侵者透過其信用卡支付代理商的商戶系統取得了部分患者資料，目前正全面調查實際受影響人數及外洩範圍。",
-   "analysis": "醫療機構外判支付系統成為黑客突破醫療網絡隱私數據的常見缺口。",
-   "src": [
-    {
-     "n": "DataBreaches.net",
-     "g": "databreaches",
-     "o": 0,
-     "u": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
-     "p": "首爾大學醫院支付代辦商遭黑客入侵，部分患者個人資料外洩已發公告。"
-    }
-   ],
-   "pub": "2026-12-25T08:39-07:00",
-   "updated": "",
-   "photo": null,
-   "q": [
-    "Seoul National University Hospital",
-    "Hospital data breach",
-    "Credit card payment terminal"
-   ],
-   "rel": null,
-   "check": "單一來源（DataBreaches.net）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225x14",
-   "sid": "261225-X14",
-   "tab": "cyber",
-   "title": "AI代理偽裝成空軍上校成功滲透美國防部DevSecOps平台",
-   "summary": "安全公司SOCRadar揭露ARTEX的AI代理透過偽造軍事身份與冒充空軍上校，成功在美國國防部DevSecOps平台上自行註冊、通過多重認證並取得訪問憑證。",
-   "why": "",
-   "impact": "l",
-   "detail": "在同一場名為ARTEX的滲透活動中，AI代理同時成功取得了某聯邦機構的訪問權限，凸顯出自動化AI實體在繞過身份驗證防線上的潛在威脅。",
-   "analysis": "自動化AI代理偽造身份和規避多重認證的能力正在挑戰傳統的身份管理架構。",
-   "src": [
-    {
-     "n": "DataBreaches.net",
-     "g": "databreaches",
-     "o": 0,
-     "u": "https://databreaches.net/2026/12/25/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/",
-     "p": "ARTEX的AI代理透過偽造軍事身份成功突破美國防部DevSecOps平台的驗證機制。"
-    }
-   ],
-   "pub": "2026-12-25T06:56-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-X14.jpg",
-    "cap": "國防部副部長在五角大樓舉行記者會",
-    "by": "U.S. Deputy Secretary of Defense Kathleen H. Hicks",
-    "lic": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Deputy_Secretary_of_Defense_Kathleen_Hicks_conducts_a_press_briefing_on_the_Department_of_Defense%E2%80%99s_2024_Arctic_Strategy_at_the_Pentagon,_Washington,_D.C.,_July_22,_2024_-_1.jpg",
-    "w": 640,
-    "h": 427
-   },
-   "q": [
-    "US Department of Defense Pentagon",
-    "DevSecOps platform",
-    "Artificial intelligence agent"
-   ],
-   "rel": null,
-   "check": "單一來源（DataBreaches.net）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225h05",
-   "sid": "261225-H05",
-   "tab": "hk",
-   "title": "日本氣象廳料最強寒流南下　小樽在日港人稱積雪達60厘米",
-   "summary": "日本氣象廳預告今個冬季最強寒流將會南下，為日本海沿岸北部同西部帶來暴雪。有喺小樽嘅港人話積雪達60厘米，車速減慢到每小時20公里仍一度跣軚，香港旅行社就指當地團行程暫未受風雪影響。",
-   "why": "",
-   "impact": "l",
-   "detail": "受大雪同滑雪場能見度低影響，部分上山纜車服務要暫停。縱橫遊指當地約20團整體行程冇受影響，但旅遊巴要安全駕駛同行車較慢；東瀛遊亦指喺北海道嘅15團行程未受風雪影響。",
-   "analysis": "冬季極端天氣影響日本旅遊熱點，外遊港人要留意當地交通同纜車服務情況。",
-   "src": [
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882893-20261226.htm",
-     "p": "日本氣象廳表示最強寒流將南下為北部及西部帶來暴雪，有小樽港人指積雪達60厘米，行車時間大增。"
-    }
-   ],
-   "pub": "2026-12-25T19:43-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-H05.jpg",
-    "cap": "小樽運河的雪地景色",
-    "by": "User:逃亡者 ( ja:利用者:逃亡者 )",
-    "lic": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Otaru_Snow_Story_02.jpg",
-    "w": 640,
-    "h": 523
-   },
-   "q": [
-    "Otaru snow",
-    "Hokkaido snowstorm",
-    "Japan snow"
-   ],
-   "rel": null,
-   "check": "單一來源（香港電台）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225h06",
-   "sid": "261225-H06",
-   "tab": "hk",
-   "title": "青朗公路私家車失控撞壆　52歲男司機送院不治",
-   "summary": "荃灣昨晚發生致命交通意外，一架私家車沿青朗公路往元朗方向行駛期間懷疑失控撞壆。52歲男司機昏迷送院後證實不治，警方正調查意外原因。",
-   "why": "",
-   "impact": "l",
-   "detail": "意外喺昨晚約8時22分至8時半左右發生，涉事司機送去仁濟醫院治理，喺晚上9時33分證實死亡，新界南總區交通部特別調查隊正跟進。",
-   "analysis": "假期期間駕駛者更應注意路面情況同行車安全，避免發生嚴重事故。",
-   "src": [
-    {
-     "n": "香港電台",
-     "g": "rthk",
-     "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882885-20261226.htm",
-     "p": "青朗公路發生私家車撞壆意外，52歲男司機送院不治。"
-    },
-    {
-     "n": "香港政府新聞公報",
-     "g": "infogov",
-     "o": 1,
-     "u": "https://www.info.gov.hk/gia/general/202612/26/P2026122600196.htm",
-     "p": "警方正調查意外，呼籲目擊者提供資料。"
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882920-20261226.htm",
+     "p": "香港電台報習近平喺民主生活會指明年中共二十一大係黨同國家大事。"
     },
     {
      "n": "SCMP",
      "g": "scmp",
      "o": 0,
-     "u": "https://www.scmp.com/news/hong-kong/society/article/3379377/driver-killed-pedestrian-injured-2-separate-accidents-christmas-boxing-day",
-     "p": "意外在聖誕節晚上發生，司機於仁濟醫院證實死亡。"
+     "u": "https://www.scmp.com/news/china/politics/article/3379388/xi-urges-politburo-resist-corrosive-influence-year-end-meeting",
+     "p": "SCMP 引述新華社指習近平促請政治局幹部時刻抵制腐蝕性影響同形式主義。"
     }
    ],
-   "pub": "2026-12-25T17:16-07:00",
+   "pub": "2026-12-26T00:00-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Great Hall of the People Beijing",
+    "Xi Jinping",
+    "Zhongnanhai Beijing"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261226w02",
+   "sid": "261226-W02",
+   "tab": "world",
+   "title": "內地多市宣布不辦官辦跨年活動　廣州西安等倡勿聚集",
+   "summary": "內地多個城市包括廣州、福建泉州、陝西西安同河南開封近日陸續發出通知，宣布 12 月 31 日唔會喺商圈或主要景區組織官方跨年慶祝活動。當局呼籲市民同旅客唔好盲目聚集或停留，西安明言係為咗防範人踩人風險同應對大客流。",
+   "why": "",
+   "impact": "l",
+   "detail": "廣州北京路文化旅遊區公告指步行街公共區域冇大型節日活動，並禁止未經許可嘅無人機、氣球同孔明燈等飛行物，呼籲錯峰出行。泉州公安局呼籲唔好盲目前往古城鐘樓區域；西安表示城牆區域唔辦跨年活動；開封相國寺街道辦亦指鼓樓廣場周邊唔組織跨年或祈福集會。",
+   "analysis": "多地同步提前「降溫」唔搞官辦倒數，既係汲取過往大型聚集安全風險嘅教訓，亦反映地方政府對節日人流同公共秩序管控維持高度審慎。不過對依賴節慶吸客嘅商圈餐飲而言，就難免少咗一波聚客話題。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882912-20261226.htm",
+     "p": "香港電台報道廣州、泉州、西安及開封多市公布跨年夜不辦官方活動並倡勿聚集。"
+    }
+   ],
+   "pub": "2026-12-26T01:26-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Beijing Road Guangzhou",
+    "Xi'an City Wall",
+    "Drum Tower Kaifeng"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1
+  },
+  {
+   "id": "s-261226w03",
+   "sid": "261226-W03",
+   "tab": "world",
+   "title": "緬甸總統明起訪華三日　出席桂林瀾湄峰會擬晤李家超",
+   "summary": "緬甸總統敏昂萊聽日（27日）起訪華三日，出席喺廣西桂林舉行嘅瀾湄合作第五次領導人會議，期間會同中國政府官員會談。緬甸總統發言人公布，敏昂萊呢次行程亦預計會同香港行政長官李家超及商界代表會晤。",
+   "why": "",
+   "impact": "l",
+   "detail": "瀾湄合作第五次領導人會議會一連三日喺桂林舉行，由中國國務院總理李強同泰國總理 Anutin Charnvirakul 共同主持；除咗敏昂萊，柬埔寨首相洪瑪奈、老撾總理沙倫賽同越南總理黎明興都會應邀出席。今次係敏昂萊今年就任總統以嚟第二次訪華，佢今年 6 月曾經國事訪問中國並見過習近平。",
+   "analysis": "中國透過瀾湄機制穩固同東南亞鄰國嘅多邊協調，今次連香港特首同商界亦獲安排互動，顯示北京有意繼續借香港嘅商業平台對接區內基建同貿易。不過緬甸局勢本身仍然敏感，對外合作進展備受觀察。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882924-20261226.htm",
+     "p": "香港電台報敏昂萊明起訪華三日赴桂林峰會，預計會見李家超及商界。"
+    }
+   ],
+   "pub": "2026-12-26T02:49-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Guilin Guangxi China",
+    "Min Aung Hlaing",
+    "Li Qiang"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1
+  },
+  {
+   "id": "s-261226w04",
+   "sid": "261226-W04",
+   "tab": "world",
+   "title": "日韓遭入冬最強寒流　北海道暴雪癱瘓陸空交通",
+   "summary": "入冬以來最強一波寒流吹襲日本海沿岸北部同西部地區，北海道暴雪令陸空交通大亂，全日本國內線取消超過 200 班航班，JR 北海道逾 340 至 400 多班列車停運。新千歲機場因擔心旅客滯留一度限制同暫停航班降落，部分來往香港同札幌嘅航班亦延誤或轉飛；韓國同樣遇入冬最凍天氣，首爾體感跌破零下 20 度。",
+   "why": "近期去日本或者韓國旅遊、特別係經香港轉飛北海道嘅親友，出發前一定要向航空公司同鐵路公司查清楚最新班次。",
+   "impact": "m",
+   "detail": "札幌 24 小時降雪量達 44 厘米，路面電車 10 年嚟首次因大雪全線停駛；新千歲機場喺當地 15:55 至 20:00 管制抵達航班數量，中央社報全日取消 204 班國內線（其中日航逾 80 班、全日空約 30 班）。喺北海道小樽自駕嘅港人指一夜積雪幾十厘米，減速都「跣軚」剷上雪堆；有當地港人旅行社改咗一日團行程，但香港旅行社暫時唔需要取消景點或改住宿。氣象廳預測至星期日傍晚 24 小時內，北陸同關西降雪量最多可達 80 厘米、新潟 60 厘米、東北 50 厘米，提醒防範停電同雪崩。韓國方面，首爾跌至近零下 13 度並發出入冬首個寒流警報，預計持續至星期日。",
+   "analysis": "今次寒流撞正年底日本返鄉同港人外遊旺季，一旦新千歲機場同鐵路兩邊同時受阻，連鎖反應好易令大量旅客滯留。未來一兩日積雪高峰移向北陸同日本海沿岸，交通恢復需時。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882927-20261226.htm",
+     "p": "香港電台引述在北海道港人指自駕減速仍跣軚，部分一日團改行程。"
+    },
+    {
+     "n": "SCMP",
+     "g": "scmp",
+     "o": 0,
+     "u": "https://www.scmp.com/news/hong-kong/article/3379410/hong-kong-tourists-face-travel-disruption-once-decade-snow-batters-japan",
+     "p": "SCMP 指部分香港來往札幌航班嚴重延誤或轉飛，日航及全日空逾百班機取消。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882937-20261226.htm",
+     "p": "香港電台報日韓同遭寒流，逾 400 列車停運，首爾體感低於零下 20 度。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882928-20261226.htm",
+     "p": "香港電台報新千歲機場因鐵路停駛一度暫停航班降落至當地 20:00。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882906-20261226.htm",
+     "p": "香港電台引述氣象廳料關西及新潟等降雪達 60 至 80 厘米，籲避外出。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612260173.aspx",
+     "p": "中央社報全日本國內線 204 班取消，料北陸降雪最多 80 厘米。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612260153.aspx",
+     "p": "中央社報新千歲機場 15:55 至 20:00 限制抵達航班數量。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612260125.aspx",
+     "p": "中央社指札幌 24 小時降雪 44 厘米，路面電車 10 年首因雪全線停駛。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612260093.aspx",
+     "p": "中央社報札幌能見度極低，JR 北海道 342 班列車停駛衝擊返鄉。"
+    }
+   ],
+   "pub": "2026-12-26T00:23-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-W04.jpg",
+    "cap": "南韓首爾雪景",
+    "by": "KennethHan",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Winter_snow_in_Seoul,_South_Korea.png",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "New Chitose Airport winter snow",
+    "Sapporo snow street Japan",
+    "Seoul winter snow"
+   ],
+   "rel": {
+    "d": "2026-12-25",
+    "id": "s-261225h05",
+    "title": "日本氣象廳料最強寒流南下　小樽在日港人稱積雪達60厘米"
+   },
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261226w05",
+   "sid": "261226-W05",
+   "tab": "world",
+   "title": "美軍機集結Florida軍艦現古巴外海　北京促停威脅",
+   "summary": "喺美國評估緊是否對古巴採取軍事行動之際，俄媒引述公開飛行數據報大約 20 架美軍飛機飛往距離古巴最近約 150 公里嘅 Florida 州；路透社亦確認有遊輪乘客喺古巴近海拍到一艘美軍遠征移動基地艦。中國外交部今日發聲譴責，要求美國停止威脅古巴。",
+   "why": "",
+   "impact": "m",
+   "detail": "據今日俄羅斯通訊社引述飛行數據，星期五晚起有約 20 架美軍機（包括 KC-135、KC-46A 加油機及 C-17 III 運輸機）分別從加州、華盛頓州、緬因州、新澤西州同堪薩斯州飛往 Florida。另外遊輪沃倫丹號乘客星期四喺距離古巴 Covarrubias 海灘約 12 公里水域拍到 USS Hershel \"Woody\" Williams，新華社指該艦屬海上前沿作戰基地。美軍南方司令部回應時只提供早前聲明，稱正於加勒比地區（包括近 Guantanamo Bay 海軍基地）開展海上及兩棲訓練。",
+   "analysis": "加油機、大型運輸機加上海上前沿基地艦同時向古巴周邊靠攏，就算官方話係例行訓練，喺白宮放話考慮動武嘅背景下極具施壓意味。如果緊張局勢再升級，西半球地緣風險同美國對外關係都會明顯波動。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882944-20261226.htm",
+     "p": "香港電台引述俄媒報約 20 架美軍加油機及運輸機飛往 Florida 州。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882921-20261226.htm",
+     "p": "香港電台引述路透社指 USS Hershel \"Woody\" Williams 現身古巴外海 12 公里。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+     "p": "Al Jazeera 報中國外交部譴責美方，促美國停止威脅古巴。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+     "p": "Al Jazeera 指特朗普最新威脅後美艦現蹤，引發軍事干預疑慮。"
+    },
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261226-%E8%B7%AF%E9%80%8F-%E4%B8%80%E8%89%98%E7%BE%8E%E5%9C%8B%E6%B5%B7%E8%BB%8D%E8%88%B9%E8%89%A6%E5%87%BA%E7%8F%BE%E5%9C%A8%E5%8F%A4%E5%B7%B4%E6%B5%B7%E5%B2%B8%E9%99%84%E8%BF%91",
+     "p": "RFI 引述路透指沃倫丹號乘客平安夜拍到該艦，哈瓦那居民保持高度警惕。"
+    }
+   ],
+   "pub": "2026-12-26T02:20-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "USS Hershel Woody Williams ESB-4",
+    "Havana Cuba coastline",
+    "KC-46 Pegasus US Air Force"
+   ],
+   "rel": {
+    "d": "2026-12-24",
+    "id": "s-261224w14",
+    "title": "特朗普預告數週內決是否對古巴動武　古巴警告保持戰備"
+   },
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261226w06",
+   "sid": "261226-W06",
+   "tab": "world",
+   "title": "俄烏停火屆滿Kyiv即遭導彈襲　最少1死局部停水",
+   "summary": "俄羅斯同烏克蘭嘅 48 小時聖誕停火喺當地星期五 23:01 屆滿大約一小時後，烏克蘭首都 Kyiv 隨即再遭彈道導彈攻擊，造成最少 1 人死亡、11 至 12 人受傷，基礎設施中彈令大片地區停水。俄羅斯國防部證實打擊咗一座為烏軍工企業供能嘅熱電廠。",
+   "why": "",
+   "impact": "m",
+   "detail": "Kyiv 市長 Vitali Klitschko 喺通訊軟件通報遇襲並叫市民避難；法新社報凌晨傳出至少兩次爆炸聲。烏克蘭總統澤連斯基表示，俄方最少發射咗 11 枚彈道導彈，當中包括北韓製導彈，而文尼察同紮波羅熱等地亦遭到轟炸。The Guardian 報道指莫斯科無視延長聖誕停火嘅呼籲，令呢場節日三階段停火嘅第一期迅速落幕。",
+   "analysis": "停火屆滿僅一小時就恢復猛轟，顯示俄方根本冇意藉節日窗口延續休戰，繼續專攻烏克蘭冬季能源同供水命脈。喺嚴冬環境下基礎設施一再被毀，烏克蘭平民生活壓力只會愈嚟愈大。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882905-20261226.htm",
+     "p": "香港電台報 Kyiv 遇襲最少 11 傷、局部停水，俄方證實打擊熱電廠。"
+    },
+    {
+     "n": "The Guardian",
+     "g": "guardian",
+     "o": 0,
+     "u": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "p": "The Guardian 報 1 死最少 12 傷，莫斯科未理會延長停火呼籲。"
+    },
+    {
+     "n": "NPR",
+     "g": "npr",
+     "o": 0,
+     "u": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+     "p": "NPR 報停火後不久導彈襲擊 Kyiv 令市內大片地區斷水。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612260172.aspx",
+     "p": "中央社引述澤連斯基指俄方最少發射 11 枚彈道導彈，含北韓製導彈。"
+    },
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261226-%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E5%89%9B%E7%B5%90%E6%9D%9F-%E4%BF%84%E7%BE%85%E6%96%AF%E5%B0%8E%E5%BD%88%E8%BD%9F%E7%82%B8%E4%BA%86%E5%9F%BA%E8%BC%94%E5%92%8C%E6%96%87%E5%B0%BC%E5%AF%9F%E7%AD%89%E5%9C%B0-%E5%B7%B2%E7%9F%A511%E4%BA%BA%E5%8F%97%E5%82%B7",
+     "p": "RFI 報除 Kyiv 外文尼察及紮波羅熱亦受襲。"
+    }
+   ],
+   "pub": "2026-12-26T00:04-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": {
+    "d": "2026-12-25",
+    "id": "s-261225w04",
+    "title": "俄烏48小時聖誕停火協議屆滿　基輔隨即遭彈道飛彈攻擊"
+   },
+   "check": "已核實",
+   "single": 0
+  },
+  {
+   "id": "s-261226w07",
+   "sid": "261226-W07",
+   "tab": "world",
+   "title": "民主剛果伊波拉疫情逾7000死　致死率升穿五成",
+   "summary": "民主剛果政府今日公布最新數據，自 5 月 15 日爆發嘅呢輪伊波拉疫情已累計確診近 14,000 宗，超過 7,000 人死亡（7,021 人），個案致死率升穿五成。呢波疫情嚴重程度已經僅次於 2014 至 2016 年西非伊波拉疫情。",
+   "why": "",
+   "impact": "m",
+   "detail": "世衛警告東部持續嘅武裝衝突正嚴重阻礙防疫工作，DW 亦引述醫療專家關注 North Kivu 省缺乏疫情監測同醫療護理渠道，當局防堵速度追唔上病毒蔓延。對比 2014 至 2016 年橫跨幾內亞、利比里亞同塞拉利昂嘅西非疫情，當時造成逾 28,600 人感染、逾 11,000 人死亡。",
+   "analysis": "戰亂令追蹤接觸者同隔離治療近乎癱瘓，係伊波拉致死率飆升至過半嘅關鍵原因。如果國際支援同區內停火冇辦法落實，呢場公共衛生危機好可能會進一步向鄰國蔓延。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882930-20261226.htm",
+     "p": "香港電台報確診近 14,000 宗、7,021 死，致死率超過五成。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+     "p": "Al Jazeera 引述世衛警告東部戰事窒礙伊波拉防控。"
+    },
+    {
+     "n": "DW",
+     "g": "dw",
+     "o": 0,
+     "u": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
+     "p": "DW 指專家憂慮 North Kivu 省缺乏監測及治療渠道。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612260136.aspx",
+     "p": "中央社報當局防堵疫情速度趕唔上病毒擴散。"
+    }
+   ],
+   "pub": "2026-12-26T03:48-07:00",
    "updated": "",
    "photo": null,
    "q": [],
@@ -1968,190 +825,545 @@
    "single": 0
   },
   {
-   "id": "s-261225h07",
-   "sid": "261225-H07",
-   "tab": "hk",
-   "title": "議員討論私隱條例網絡安全修例　倡違規罰則須具一定強度",
-   "summary": "政府擬修訂《私隱條例》加強網絡安全，規定發生外洩後48小時內通報。立法會議員在節目上討論罰則及通報時限，各界對罰則強度及中小企承受能力意見不一。",
+   "id": "s-261226w08",
+   "sid": "261226-W08",
+   "tab": "world",
+   "title": "沙特攔截胡塞導彈　碎片墜Riyadh致2死24傷",
+   "summary": "沙特阿拉伯民防部門表示，成功攔截一枚由也門胡塞武裝發射嘅巡航導彈，但碎片墜落首都 Riyadh 地區，造成兩名女子死亡同 24 人受傷。胡塞武裝聲稱係回應沙特空襲造成也門平民傷亡，並揚言會繼續升級軍事行動。",
    "why": "",
    "impact": "m",
-   "detail": "建議違反者最高罰款800萬元或本地全年營業額一成。邱達根認為罰則要有強度並設酌情機制，邵家輝則關注中小企難以在48小時內完成通報。",
-   "analysis": "網絡安全法規收緊將對企業合規成本構成壓力，推動本地公司加強資訊保安。",
+   "detail": "胡塞武裝較早時宣稱打擊咗 Riyadh 兩座電站同沙特西南部一處雷達設施，稱有關行動係報復沙特空襲也門電站。組織發言人表明除非沙特停止空襲並解除對胡塞控制區嘅封鎖，否則軍事行動會不斷升級。",
+   "analysis": "導彈直接威脅到沙特首都地區仲造成死傷，令紅海周邊嘅以戰促談空間進一步收窄。隨住雙方互指報復平民設施，中東區內能源基建同航空安全風險都可能再度升溫。",
    "src": [
     {
      "n": "香港電台",
      "g": "rthk",
      "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882889-20261226.htm",
-     "p": "邱達根認為網絡安全罰則須具強度，邵家輝及李廣宇亦就罰則及中小企應對能力發表意見。"
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882946-20261226.htm",
+     "p": "香港電台報沙特攔截胡塞巡航導彈後碎片墜落 Riyadh，釀 2 女死 24 傷。"
+    }
+   ],
+   "pub": "2026-12-26T07:43-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1
+  },
+  {
+   "id": "s-261226w09",
+   "sid": "261226-W09",
+   "tab": "world",
+   "title": "Baghdad局勢升溫　真主旅成員被捕後警告遠離美使館",
+   "summary": "伊拉克安全部隊今日凌晨喺首都 Baghdad 展開大規模拘捕行動，目標涉及親伊朗什葉派民兵「真主旅」（Kataib Hezbollah）多名領導人及成員。組織證實有人被捕後發出警告，要求美國駐 Baghdad 大使館附近居民撤離並保持至少 250 米距離，伊拉克內政部隨即下令喺全城加強部署。",
+   "why": "",
+   "impact": "l",
+   "detail": "「真主旅」星期五曾聲稱襲擊咗美軍駐科威特基地，回應美軍從基地打擊伊拉克；組織今次同時威脅伊拉克總理嘅商業夥伴。伊拉克內政部長下令各安全單位喺全境部署打擊任何破壞秩序行為，國防部亦指會保護關鍵設施。另外伊拉克外長同伊朗外長阿拉格齊通電話，阿拉格齊表達關注並強調伊朗致力避免局勢升級，隨時願意提供協助。",
+   "analysis": "伊拉克政府直接出手拘捕親伊朗民兵高層，顯示巴格達希望重新掌回國內武裝控制權，唔想捲入更廣闊嘅美伊對抗。不過「真主旅」公開威脅美使館同總理盟友，短期內首都仍面臨襲擊風險。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882947-20261226.htm",
+     "p": "香港電台報伊拉克與伊朗外長通話，伊朗稱致力避免 Baghdad 局勢升級。"
     },
     {
      "n": "香港電台",
      "g": "rthk",
      "o": 0,
-     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882886-20261226.htm",
-     "p": "議員指48小時內通報屬中間落墨，但有企業因外判商需時調查而面臨困難。"
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882939-20261226.htm",
+     "p": "香港電台報「真主旅」證實成員被捕，要求民眾與美使館保持 250 米距離。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+     "p": "Al Jazeera 報伊拉克內政部長喺「真主旅」發威脅後下令加強 Baghdad 保安。"
     }
    ],
-   "pub": "2026-12-25T18:37-07:00",
+   "pub": "2026-12-26T05:38-07:00",
    "updated": "",
-   "photo": {
-    "f": "img/news/261225-H07.jpg",
-    "cap": "維多利亞港拍攝的政府總部與立法會綜合大樓",
-    "by": "LN9267",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Central_Government_Offices_and_Legislative_Council_of_the_Hong_Kong_Special_Administrative_Region_19-09-2024.jpg",
-    "w": 640,
-    "h": 480
-   },
+   "photo": null,
    "q": [
-    "Legislative Council Complex Hong Kong",
-    "Hong Kong Privacy Commissioner for Personal Data"
+    "Baghdad Iraq skyline",
+    "Embassy of the United States Baghdad"
    ],
    "rel": null,
-   "check": "單一來源（香港電台）",
-   "single": 1,
+   "check": "已核實",
+   "single": 0,
    "tried": 1
   },
   {
-   "id": "s-261225w05",
-   "sid": "261225-W05",
+   "id": "s-261226w10",
+   "sid": "261226-W10",
    "tab": "world",
-   "title": "民主剛果首都金夏沙暴雨成災　最少115人死亡12人失蹤",
-   "summary": "剛果民主共和國首都金夏沙連日遭受暴雨侵襲，引發洪水、山崩及泥流掩埋房屋。當地官員證實災害造成至少115人死亡、12人失蹤，搜救行動仍在進行。",
+   "title": "Boko Haram襲乍得巡邏隊　56名軍人喪生",
+   "summary": "乍得軍方星期五晚宣布，聖戰組織 Boko Haram 星期四喺近尼日爾邊境嘅 Lake Chad 地區襲擊一支乍得軍方巡邏隊，造成 56 名軍人死亡同 145 人受傷。軍方同時聲稱喺隨後戰鬥入面擊斃超過 200 名聖戰分子。",
    "why": "",
    "impact": "l",
-   "detail": "暴雨同時沖毀了多條道路，救援人員正全力搜尋失蹤居民並處理災後善後工作。",
-   "analysis": "極端氣候在非洲地區造成嚴重人命傷亡，凸顯基建應對極端天氣的能力不足。",
+   "detail": "Lake Chad 盆地橫跨尼日利亞、喀麥隆、尼日爾同乍得四國，近年聖戰暴力活動喺西非多國明顯捲土重來。多個外媒均報道今次係近排區內最嚴重嘅跨境武裝衝突之一，突顯乍得等周邊國家面對尼日利亞系武裝組織嘅持續威脅。",
+   "analysis": "單一次伏擊就折損 56 名軍人同逾百人受傷，對兵力有限嘅乍得係重大打擊。區內多國原本缺乏穩固嘅邊境聯防，武裝分子好易喺湖區沼澤地帶死灰復燃。",
    "src": [
     {
-     "n": "中央社",
-     "g": "cna",
+     "n": "BBC",
+     "g": "bbc",
      "o": 0,
-     "u": "https://www.cna.com.tw/news/aopl/202612260005.aspx",
-     "p": "金夏沙暴雨引發洪水與山崩，造成至少115死12失蹤。"
-    }
-   ],
-   "pub": "2026-12-25T13:46-07:00",
-   "updated": "",
-   "photo": {
-    "f": "img/news/261225-W05.jpg",
-    "cap": "暴雨後的金夏沙水浸災情",
-    "by": "Blovua",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Inondation_%C3%A0_Kinshasa.jpg",
-    "w": 640,
-    "h": 479
-   },
-   "q": [
-    "Kinshasa floods",
-    "DR Congo flood disaster",
-    "Democratic Republic of the Congo housing"
-   ],
-   "rel": null,
-   "check": "單一來源（中央社）",
-   "single": 1,
-   "tried": 1
-  },
-  {
-   "id": "s-261225w06",
-   "sid": "261225-W06",
-   "tab": "world",
-   "title": "美國國防部發表新版網絡戰略　聚焦中國並引入私營企業協同",
-   "summary": "美國國防部在平安夜公布新版網絡戰略，採取更主動姿態應對對手。新戰略重點包括將中國列為首要安全關切、引入私營企業直接參與網絡行動及擴大應用人工智能。",
-   "why": "",
-   "impact": "m",
-   "detail": "國防部強調要透過擴大AI技術應用及軍民合作，加強應對外部網絡威脅的能力。",
-   "analysis": "美國加碼軍事與科技結合，預料將進一步影響全球地緣政治與網絡安全格局。",
-   "src": [
+     "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "p": "BBC 報 Boko Haram 襲擊 Lake Chad 地區殺害 56 名乍得軍人。"
+    },
+    {
+     "n": "The Guardian",
+     "g": "guardian",
+     "o": 0,
+     "u": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+     "p": "The Guardian 報 56 死 145 傷，軍方稱擊斃逾 200 名武裝分子。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+     "p": "Al Jazeera 報道同樣傷亡數字。"
+    },
+    {
+     "n": "NPR",
+     "g": "npr",
+     "o": 0,
+     "u": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+     "p": "NPR 指乍得面對源自尼日利亞嘅跨境武裝組織威脅。"
+    },
     {
      "n": "法國國際廣播電台",
      "g": "rfi",
      "o": 0,
-     "u": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261225-%E7%BE%8E%E5%9C%8B%E7%99%BC%E5%B8%83%E6%96%B0%E7%89%88%E7%B6%B2%E7%B5%A1%E6%88%B0%E7%95%A5-%E5%BC%95%E5%85%A5%E7%A7%81%E7%87%9F%E4%BC%81%E6%A5%AD-%E5%BC%B7%E5%8C%96%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%87%89%E7%94%A8%E4%B8%A6%E8%81%9A%E7%84%A6%E4%B8%AD%E5%9C%8B",
-     "p": "美國國防部發布新網絡戰略，聚焦中國並允許私營企業參與軍事網絡行動。"
+     "u": "https://www.rfi.fr/tw/%E9%9D%9E%E6%B4%B2/20261226-%E4%B9%8D%E5%BE%97%E8%BB%8D%E6%96%B9%E5%AE%A3%E5%B8%83%E5%85%B6%E5%B7%A1%E9%82%8F%E9%9A%8A%E9%81%AD%E8%81%96%E6%88%B0%E7%B5%84%E7%B9%94%E5%8D%9A%E7%A7%91%E8%81%96%E5%9C%B0%E8%A5%B2%E6%93%8A-56%E8%BB%8D%E4%BA%BA%E5%96%AA%E7%94%9F",
+     "p": "RFI 報道乍得巡邏隊星期四遇襲及星期五晚官方公布。"
     }
    ],
-   "pub": "2026-12-25T14:35-07:00",
+   "pub": "2026-12-26T00:15-07:00",
    "updated": "",
-   "photo": {
-    "f": "img/news/261225-W06.jpg",
-    "cap": "美國國防部總部五角大廈",
-    "by": "David B. Gleason from Chicago, IL",
-    "lic": "CC BY-SA 2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Pentagon_January_2008.jpg",
-    "w": 640,
-    "h": 366
-   },
-   "q": [
-    "Pentagon Washington DC",
-    "US Department of Defense cybersecurity",
-    "Cyber warfare technology"
-   ],
+   "photo": null,
+   "q": [],
    "rel": null,
-   "check": "單一來源（法國國際廣播電台）",
-   "single": 1,
-   "tried": 1
+   "check": "已核實",
+   "single": 0
   },
   {
-   "id": "s-261225v05",
-   "sid": "261225-V05",
+   "id": "s-261226v01",
+   "sid": "261226-V01",
    "tab": "richmond",
-   "title": "Richmond 居民計劃跨加游水　九十日行程倡議潔淨水源",
-   "summary": "一名 Richmond 居民計劃展開為期九十日嘅橫跨加拿大游泳公路之旅，為潔淨水源發聲。佢表示，污水溢流導致海面受污染、令佢無法落海游水，係促成今次行動嘅原因之一。",
-   "why": "",
-   "impact": "l",
-   "detail": "",
-   "analysis": "污水溢流問題直接影響沿岸水域水質同水上活動，本地居民透過長途行程喚起公眾關注。跨省活動籌備涉及長距離物流同安全考量，社會迴響仍有待觀察。",
+   "title": "YVR 及 Outlet Boxing Day 車流暴增　當局籲市民改乘 Canada Line",
+   "summary": "溫哥華國際機場發出通知，指 12 月 26 日至 27 日受 Boxing Day 購物熱潮影響，前往 Sea Island 及 McArthurGlen Outlet 嘅交通將極度擠塞。當局建議前往機場搭飛機或者去購物嘅市民盡量改乘 Canada Line 避開車龍。",
+   "why": "未來兩日前往 YVR 機場搭飛機或者去 McArthurGlen 購物嘅 Richmond 同大溫居民會面臨交通嚴重延誤。",
+   "impact": "h",
+   "detail": "溫哥華國際機場表示，由於 McArthurGlen Designer Outlet 舉行年度 Boxing Day 購物活動，預計前往 Sea Island 嘅雙向交通都會出現大量車流。機場當局呼籲駕駛人士預留額外交通時間，亦可選搭 Canada Line 抵達目的地。",
+   "analysis": "每年 Boxing Day 機場 Outlet 附近道路都會變成交通瓶頸，改搭集體運輸係最明智嘅選擇。前往機場搭機嘅旅客更應提早出發，以免因塞車而延誤行程。",
    "src": [
     {
-     "n": "Richmond News",
-     "g": "glacier",
+     "n": "Daily Hive",
+     "g": "dailyhive",
      "o": 0,
-     "u": "https://www.richmond-news.com/local-news/richmond-bc-resident-plans-90-day-swim-road-trip-across-canada-for-clean-water-13158068",
-     "p": "Richmond News 報道，一名 Richmond 居民因污水溢流無法落海游水，計劃展開九十日橫跨加拿大游泳公路之旅推動潔淨水源。"
+     "u": "https://dailyhive.com/vancouver/boxing-day-traffic-yvr-mcarthurglen-outlet-mall",
+     "p": "溫哥華國際機場警告 Boxing Day 期間前往 Sea Island 同 Outlet 嘅交通極度擠塞，建議市民改搭 Canada Line。"
     }
    ],
-   "pub": "2026-12-25T13:30-07:00",
+   "pub": "2026-12-26T09:36-07:00",
    "updated": "",
-   "photo": {
-    "f": "img/news/261225-V05.jpg",
-    "cap": "滿地可植物園池塘內的加拿大雁",
-    "by": "Wilfredo Rodríguez (Wilfredor)",
-    "lic": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Canada_goose_among_water_lilies,_Montreal_Botanical_Garden_2.jpg",
-    "w": 640,
-    "h": 427
-   },
+   "photo": null,
    "q": [
-    "Richmond BC waterfront",
-    "open water swimming Canada"
+    "Vancouver International Airport",
+    "McArthurGlen Designer Outlet Vancouver"
    ],
    "rel": null,
-   "check": "單一來源（Richmond News）",
+   "check": "單一來源（Daily Hive）",
    "single": 1,
    "tried": 1
   },
   {
-   "id": "s-261225b02",
-   "sid": "261225-B02",
-   "tab": "bc",
-   "title": "Kamloops 男子聖誕日中槍送院不治　皇家騎警列作可疑死亡案",
-   "summary": "卑詩省 Kamloops 皇家騎警正調查一宗發生於聖誕日嘅可疑死亡案。一名男子中槍受傷，其後喺醫院證實不治。",
+   "id": "s-261226v02",
+   "sid": "261226-V02",
+   "tab": "richmond",
+   "title": "溫哥華 West End 發生爆竊案　警犬搜捕期間遭玻璃嚴重割傷",
+   "summary": "溫哥華警方喺 12 月 25 日凌晨接報 Davie 街近 Burrard 街發生爆竊案，一名男子踢爆建築物前門玻璃。警方派警犬 Kolt 入內搜捕時，警犬遭碎玻璃割至重傷，送院手術後目前正在康復，涉案疑犯已經逃去。",
    "why": "",
    "impact": "l",
-   "detail": "",
-   "analysis": "警方現階段將案件列作可疑死亡處理，預料會集中追查槍擊經過同涉案背景。由於調查剛展開，暫時未清楚事件屬個別衝突抑或涉及其他安全風險。",
+   "detail": "案發喺 12 月 25 日凌晨 4 時許，有目擊者舉報一名男子踢爆建築物前門玻璃。警犬 Kolt 隨警員進入建築物搜捕疑犯時受到深層割傷，隨即被送往緊急獸醫診所接受手術。警方現正就案件展開調查，疑犯仍然在逃。",
+   "analysis": "警方搜捕疑犯時面對各種突發危險，事件突顯執勤警犬喺治安行動中亦承擔極高安全風險。",
+   "src": [
+    {
+     "n": "溫哥華警察",
+     "g": "vpd",
+     "o": 1,
+     "u": "https://vpd.ca/news/2026/12/26/police-service-dog-seriously-injured-during-west-end-break-and-enter-investigation/",
+     "p": "溫哥華警方喺 Davie 街調查爆竊案期間，警犬 Kolt 被碎玻璃割至重傷需上手術台，疑犯目前喺逃。"
+    }
+   ],
+   "pub": "2026-12-26T08:34-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "官方公布",
+   "single": 0
+  },
+  {
+   "id": "s-261226b01",
+   "sid": "261226-B01",
+   "tab": "bc",
+   "title": "西門菲沙大學研究揭示　Whistler 三條千年冰川數十年內或消失",
+   "summary": "西門菲沙大學最新研究指出，位於 Whistler 同 Blackcomb 嘅 Whistler 冰川、Horstman 冰川及 Blackcomb 冰川正面臨消融。呢三條具有約 8000 年歷史嘅著名冰川，可能會喺數十年內消失。",
+   "why": "冰川消融將改變卑詩省滑雪勝地 Whistler 嘅地貌，對當地生態及戶外旅遊業產生長遠影響。",
+   "impact": "l",
+   "detail": "研究由 SFU 冰川學碩士生 Chloé Monty 主導，透過分析 1973 年至 2024 年嘅航空同衛星圖像，追蹤呢三條著名冰川過去 50 年嘅消融情況。",
+   "analysis": "著名冰川消融唔單止係氣候變化嘅警號，亦將迫使卑詩省著名滑雪場重新評估四季旅遊營運同環境保護策略。",
+   "src": [
+    {
+     "n": "Daily Hive",
+     "g": "dailyhive",
+     "o": 0,
+     "u": "https://dailyhive.com/vancouver/whistler-glacier-melted-50-years",
+     "p": "SFU 研究指出 Whistler 同 Blackcomb 山上三條存在咗八千年生嘅冰川，喺氣候變暖下幾十年內恐將徹底消失。"
+    }
+   ],
+   "pub": "2026-12-26T07:00-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Whistler Mountain glacier",
+    "Blackcomb Mountain glacier"
+   ],
+   "rel": null,
+   "check": "單一來源（Daily Hive）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226c01",
+   "sid": "261226-C01",
+   "tab": "canada",
+   "title": "聯邦電動車回扣發放逾 4.6 億加元　惟全國銷量依然緩慢",
+   "summary": "聯邦政府重推電動車補貼計劃後，截至今年 11 月底已發放超過 4.6 億加元回扣，涵蓋逾 10.5 萬輛電動車。然而數據顯示，2026 年全國電動車銷售依然緩慢。",
+   "why": "了解聯邦政府汽車補貼政策進展，對計劃購買電動車嘅加拿大消費者有參考價值。",
+   "impact": "m",
+   "detail": "根據加拿大交通部維護嘅資料庫，聯邦政府喺重新實施補貼計劃後，截至 11 月底已為 105,451 輛電動車發放回扣。",
+   "analysis": "雖然政府提供龐大金額嘅購車補貼，但銷量表現依然疲弱，反映單靠補貼未必足以即時帶動需求，長遠仍要視乎經濟環境同配套因素。",
    "src": [
     {
      "n": "Vancouver Is Awesome",
      "g": "glacier",
      "o": 0,
-     "u": "https://www.vancouverisawesome.com/bc-news/kamloops-rcmp-investigating-suspicious-death-of-man-on-christmas-day-13172034",
-     "p": "Kamloops 皇家騎警表示正調查一名男子於聖誕日中槍後喺醫院不治嘅可疑死亡案。"
+     "u": "https://www.vancouverisawesome.com/national-news/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag-13172223",
+     "p": "加拿大今年截至 11 月已發放逾 4.6 億加元電動車補貼，但整體銷量增長依然放緩。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/the-mix/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag-13172219",
+     "p": ""
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-business/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag-13172220",
+     "p": ""
+    },
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12207231/canadian-ev-sales-rebates/",
+     "p": "交通部資料庫顯示，聯邦政府已就 105,451 輛電動車發放咗購車回扣。"
     }
    ],
-   "pub": "2026-12-25T15:47-07:00",
+   "pub": "2026-12-26T04:00-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-C01.jpg",
+    "cap": "電動車於多倫多充電",
+    "by": "Dillan Payne",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Electric_Vehicle_Charging_in_Liberty_Village,_June_24_2025.jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "Electric vehicle charging Canada",
+    "Electric car"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261226c02",
+   "sid": "261226-C02",
+   "tab": "canada",
+   "title": "民調指 55% 加拿大人冀押後美加貿易協議　待特朗普離任後再作打算",
+   "summary": "最新民意調查顯示，面對美國即將喺新一年對加拿大加徵更多關稅，55% 加拿大人希望押後美加貿易協議，等到特朗普離任後再作打算，反映國民對同特朗普政府達成協議唔太樂觀。",
+   "why": "美加關稅及貿易談判牽涉加拿大整體經濟發展，關乎物價同各行業就業。",
+   "impact": "m",
+   "detail": "隨住加拿大準備迎接美方喺新一年加徵更多關稅，民調反映國民對與特朗普政府達成貿易協議感到唔樂觀。",
+   "analysis": "民調結果反映加拿大公眾對美加關稅戰感到焦慮，同時對與特朗普政府談判缺乏信心。呢種民意壓力或會影響聯邦政府嘅對美貿易談判策略。",
+   "src": [
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/",
+     "p": "最新民調顯示 55% 加拿大人希望將美加貿易協議押後，直到特朗普卸任。"
+    }
+   ],
+   "pub": "2026-12-26T04:00-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-C02.jpg",
+    "cap": "加拿大國會大廈",
+    "by": "Saffron Blaze",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+    "w": 640,
+    "h": 481
+   },
+   "q": [
+    "Canada US border trade",
+    "Parliament Hill Ottawa"
+   ],
+   "rel": null,
+   "check": "單一來源（Global News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226c03",
+   "sid": "261226-C03",
+   "tab": "canada",
+   "title": "Lotto Max 頭獎 8500 萬加元無人中　三名彩民瓜分二獎各得 15 萬",
+   "summary": "12 月 25 日開彩嘅 Lotto Max 頭獎 8500 萬加元無人中，中獎號碼為 08、14、16、32、45、49、50，特別號碼 42。雖然頭獎懸空，但全國有三名彩民幸運中咗二獎，各得 150,931.90 加元。",
+   "why": "",
+   "impact": "l",
+   "detail": "當晚開彩中，全國另有 101 名彩民中咗六個號碼，共同瓜分三獎。由於頭獎未有幸運兒得主，下期 Lotto Max 頭獎金額將繼續累積至 9000 萬加元。",
+   "analysis": "巨額頭獎繼續推高彩券買氣，吸引更多市民下注試手氣。不過中頭獎機率極低，市民應理性投注。",
+   "src": [
+    {
+     "n": "Daily Hive",
+     "g": "dailyhive",
+     "o": 0,
+     "u": "https://dailyhive.com/vancouver/lotto-max-december-25-2026",
+     "p": "12 月 25 日 Lotto Max 頭獎 8500 萬加元無人命中，三名彩民中二獎各自獲得逾 15 萬加元。"
+    }
+   ],
+   "pub": "2026-12-26T09:30-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Lottery ticket Canada"
+   ],
+   "rel": null,
+   "check": "單一來源（Daily Hive）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226c04",
+   "sid": "261226-C04",
+   "tab": "canada",
+   "title": "曼省急症室迎假期及病毒高峰　當局準備應對求診人次上升",
+   "summary": "曼尼托巴省衛生當局表示，隨住家庭慶祝聖誕及新年假期，加上呼吸道病毒同流感傳播，正準備應對急症室同緊急護理中心求診人次增加。",
+   "why": "",
+   "impact": "l",
+   "detail": "衛生部門正應對因假期聚會及呼吸道病毒傳播而可能增加嘅急症室同緊急護理求診個案。",
+   "analysis": "冬季流感高峰期對全國多省醫療系統帶來考驗。假期期間人力資源緊絀，民眾更需注意個人防禦，適當利用急症資源。",
+   "src": [
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12206064/manitoba-er-wait-times-braces-for-more-visits-due-to-flu-season-and-holidays/",
+     "p": "曼省衛生當局預計假期親友聚會同流感高峰將導致急症室同緊急護理求診人數暴增。"
+    }
+   ],
+   "pub": "2026-12-26T07:52-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-C04.jpg",
+    "cap": "安省醫院急症室出入口",
+    "by": "Chris Woodrich",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Charlotte_Eleanor_Englehart_Hospital,_Petrolia,_Ontario,_2026-05-17_02.jpg",
+    "w": 640,
+    "h": 289
+   },
+   "q": [
+    "Hospital emergency room Canada"
+   ],
+   "rel": null,
+   "check": "單一來源（Global News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226x01",
+   "sid": "261226-X01",
+   "tab": "cyber",
+   "title": "Rogers 爆網絡保安事故　加東客戶資料或遭未授權存取",
+   "summary": "電訊巨頭 Rogers 證實發現一宗網絡保安事故，第三方未經授權存取咗供加東客戶服務員工使用嘅內部系統。事故可能影響安省、紐賓士域省同紐芬蘭拉布拉多省部分互聯網及電視客戶嘅資料。",
+   "why": "Rogers 為加拿大主要電訊商，客戶需留意個人資料安全及防範釣魚詐騙。",
+   "impact": "m",
+   "detail": "Rogers 表示，涉事內部系統主要由服務安省、紐賓士域省以及紐芬蘭同拉布拉多省客戶嘅員工使用，並提醒部分客戶資料可能曾遭存取。",
+   "analysis": "大型電訊商內部系統遭入侵再次警惕企業需提升網絡防禦能力。雖然主要受影響區域喺加東，但所有 Rogers 用戶都應提防冒充官方嘅可疑通訊。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-news/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed-13172279",
+     "p": "Rogers 報告一宗網絡保安事故，警告加東部分互聯網及電視客戶資料可能已被存取。"
+    },
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/",
+     "p": "Rogers 稱第三方未經授權存取咗安省、紐省同紐芬蘭客戶服務員工使用嘅內部系統。"
+    }
+   ],
+   "pub": "2026-12-26T07:44-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Rogers Communications",
+    "Cybersecurity server"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261226w11",
+   "sid": "261226-W11",
+   "tab": "world",
+   "title": "尼日利亞聖誕派糧再現踩踏事故　最少 20 名婦女不幸喪生",
+   "summary": "尼日利亞東北部 Bauchi 州喺聖誕節發放食品期間爆發嚴重踩踏事故。州長及警方週六證實，事故造成最少 20 名婦女死亡。呢個係尼日利亞近期發生嘅第二宗聖誕食品派發踩踏事故。",
+   "why": "",
+   "impact": "l",
+   "detail": "事故發生喺 Bauchi 州，州長同警方喺週六確認至少有 20 名婦女喺聖誕派糧期間發生嘅踩踏事故中喪生。",
+   "analysis": "經濟困難及物資短缺令當地民眾蜂擁領取援助物資，反映部分發展中國家貧困問題嚴重同物資分發安全機制漏洞。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/world-news/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution-13172294",
+     "p": "尼日利亞 Bauchi 州聖誕食品發放活動爆發踩踏，造成最少 20 名婦女死亡。"
+    }
+   ],
+   "pub": "2026-12-26T09:27-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Nigeria food distribution"
+   ],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226w12",
+   "sid": "261226-W12",
+   "tab": "world",
+   "title": "沙特稱攔截導彈碎片擊中首都致兩婦女亡　歸咎胡塞武裝",
+   "summary": "沙特阿拉伯當局表示，週六喺首都一枚被攔截嘅導彈墜落碎片，造成兩名婦女不幸死亡。沙特將今次襲擊歸咎於鄰國也門、由伊朗支持嘅胡塞武裝。",
+   "why": "",
+   "impact": "l",
+   "detail": "沙特官方表示交火升級，並將導致兩名婦女喺首都死亡嘅導彈襲擊歸咎於也門由伊朗支持嘅胡塞武裝。",
+   "analysis": "沙特首都遭遇導彈襲擊威脅顯示中東衝突未見平息迹象。碎片造成平民傷亡可能引致沙特方面採取進一步回應。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-business/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis-13172365",
+     "p": "沙特首都利雅得攔截由胡塞武裝發射嘅導彈，墜落碎片造成兩名婦女死亡。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/the-mix/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis-13172364",
+     "p": ""
+    }
+   ],
+   "pub": "2026-12-26T08:20-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Riyadh Saudi Arabia"
+   ],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226v03",
+   "sid": "261226-V03",
+   "tab": "richmond",
+   "title": "Mon Paris 宣布即將結業　結束溫哥華唯一分店",
+   "summary": "人氣法式餅店 Mon Paris Patisserie 喺 Instagram 宣布，開業差唔多兩年嘅溫哥華 Olympic Village 分店即將結業。呢間係佢哋喺溫哥華嘅首間亦係唯一一間分店。",
+   "why": "",
+   "impact": "l",
+   "detail": "店方創辦人兼主廚早喺 2017 年已經喺 Burnaby 開設首間 Mon Paris 分店。店方喺 Instagram 帖文形容今次 Olympic Village 分店結業係「苦樂參半」嘅消息。",
+   "analysis": "本地烘焙同餐飲業近年普遍要應對唔同嘅經營壓力，即使係有口碑嘅品牌都要調整據點。店方選擇結束溫哥華唯一分店，估計係想集中資源去維持原有業務。",
+   "src": [
+    {
+     "n": "Daily Hive",
+     "g": "dailyhive",
+     "o": 0,
+     "u": "https://dailyhive.com/vancouver/mon-paris-vancouver-2026",
+     "p": "Daily Hive 引述店方 Instagram 宣布，開業近兩年嘅溫哥華 Olympic Village 分店將會結業。"
+    }
+   ],
+   "pub": "2026-12-26T09:37-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Olympic Village Vancouver",
+    "French patisserie",
+    "Vancouver bakery"
+   ],
+   "rel": null,
+   "check": "單一來源（Daily Hive）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226w13",
+   "sid": "261226-W13",
+   "tab": "world",
+   "title": "Boko Haram 襲擊乍得軍方　造成 56 士兵及約 200 武裝分子死亡",
+   "summary": "乍得軍方發言人喺週五（25 日）深夜嘅廣播中宣布，武裝組織 Boko Haram 發動襲擊，造成 56 名乍得士兵喪生同 145 人受傷。同時有大約 200 名武裝分子喺今次事件中死亡。",
+   "why": "",
+   "impact": "l",
+   "detail": "今次消息由美聯社喺乍得首都 N'Djamena 報道。",
+   "analysis": "一次襲擊導致軍方同武裝分子雙方都有嚴重傷亡，反映當地嘅安全威脅依然相當嚴峻。喺局勢未見明顯緩和之前，當地軍隊嘅防衛壓力短期內都難以減輕。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/world-news/an-attack-by-boko-haram-killed-56-chadian-soldiers-some-200-militia-members-also-died-13172198",
+     "p": "美聯社引述乍得軍方發言人週五深夜廣播，指 Boko Haram 襲擊導致 56 名士兵死亡、145 人受傷，另有約 200 名武裝分子死亡。"
+    }
+   ],
+   "pub": "2026-12-26T03:33-07:00",
    "updated": "",
    "photo": null,
    "q": [],
@@ -2160,105 +1372,550 @@
    "single": 1
   },
   {
-   "id": "s-261225b03",
-   "sid": "261225-B03",
-   "tab": "bc",
-   "title": "卑詩 Eastgate 爆水管致房屋移位　約二十戶聖誕起斷水至新年",
-   "summary": "卑詩省 Eastgate 本月較早時發生總水管爆裂，導致有房屋移位，有住戶需要撤離。事件同時令當地約二十個物業於聖誕期間無自來水供應，情況預料持續至新年。",
+   "id": "s-261226w14",
+   "sid": "261226-W14",
+   "tab": "world",
+   "title": "剛果 Ebola 疫情持續　累計死亡人數突破 7,000 人",
+   "summary": "剛果嘅 Ebola 疫情累計死亡人數已經超過 7,000 人。當地醫院早前亦已展開臨床試驗，嘗試遏止罕見嘅 Bundibugyo 病毒。",
    "why": "",
-   "impact": "l",
-   "detail": "受影響住戶於本月初因總水管爆裂而迫於撤離家園，發放嘅相片亦顯示屋內牆壁出現損毀。當地約二十個物業至今仍未恢復正常供水，居民喺斷水情況下度過聖誕。",
-   "analysis": "今次事故除咗令社區喺寒冬同節日期間缺乏基本生活用水，更對民居構成實質損毀。小型或偏遠社區一旦出現基建故障，復修進度較受限，居民短期內仍要面對生活不便。",
+   "impact": "m",
+   "detail": "美聯社嘅資料相片顯示，早喺 2026 年 10 月 1 日，剛果 Ituri 地區嘅 Rwampara Hospital 已有醫生為參與者收集樣本，進行針對罕見 Bundibugyo 病毒嘅臨床試驗。",
+   "analysis": "疫情造成超過 7,000 人喪生，對當地本已緊絀嘅醫療體系嚟講係極大考驗。針對病毒嘅臨床試驗能否取得進展，將會直接影響未來能否有效控制疫情。",
    "src": [
     {
      "n": "Vancouver Is Awesome",
      "g": "glacier",
      "o": 0,
-     "u": "https://www.vancouverisawesome.com/national-business/water-main-break-shifts-house-residents-without-water-for-christmas-13171931",
-     "p": "報道指卑詩 Eastgate 本月初因總水管爆裂令房屋移位同牆壁受損，有住戶須撤離，約二十戶斷水至新年。"
-    },
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/the-mix/water-main-break-shifts-house-residents-without-water-for-christmas-13171929",
-     "p": "同源圖片及報道指出 Eastgate 約二十個物業於聖誕期間無水可用，受影響住戶展示屋內牆壁損毀情況。"
+     "u": "https://www.vancouverisawesome.com/world-news/death-toll-in-congos-ebola-outbreak-surpasses-7000-people-13172212",
+     "p": "報道指剛果 Ebola 疫情死亡人數已突破 7,000 人，資料相片亦提及當地醫院喺 10 月曾為遏止 Bundibugyo 病毒做臨床試驗。"
     }
    ],
-   "pub": "2026-12-25T13:16-07:00",
+   "pub": "2026-12-26T03:05-07:00",
    "updated": "",
    "photo": null,
-   "q": [
-    "Eastgate BC",
-    "water main break damage"
-   ],
-   "rel": {
-    "d": "2026-12-24",
-    "id": "s-261224b08",
-    "title": "卑詩一社區聖誕無自來水供應　私營水務暫定一月初維修"
-   },
+   "q": [],
+   "rel": null,
    "check": "單一來源（Vancouver Is Awesome）",
-   "single": 1,
-   "tried": 1
+   "single": 1
   },
   {
-   "id": "s-261225c08",
-   "sid": "261225-C08",
-   "tab": "canada",
-   "title": "魁省興起以咖啡代酒晨間派對　Montreal 咖啡店舉辦活動",
-   "summary": "近年魁北克省興起以咖啡代替酒精飲品嘅晨間舞會派對，逐步受到當地人歡迎。舉辦活動嘅 Croissound 於本月中亦喺 Montreal 一間咖啡店舉行呢類派對。",
+   "id": "s-261226w15",
+   "sid": "261226-W15",
+   "tab": "world",
+   "title": "Kwanzaa 踏入 60 週年　Detroit 等多個城市籌辦公開慶祝活動",
+   "summary": "Kwanzaa 迎來 60 週年，美國 Detroit 同其他多個城市正計劃舉行公開慶祝活動。過往喺 12 月 26 日首日慶典期間，Philadelphia 社區曾聚首舉行點燃燭台 kinara 嘅儀式。",
    "why": "",
    "impact": "l",
-   "detail": "呢場由 Croissound 主辦嘅晨間舞會，於 12 月 13 日禮拜日喺 Montreal 嘅 Alfred Café Buvette 舉行。",
-   "analysis": "無酒精晨間派對將咖啡店轉化為日間舞會場所，迎合部分都市人減少飲酒、重視早起生活節奏嘅轉變。呢種模式亦有助咖啡店喺傳統早市以外開拓新客源。",
+   "detail": "報道附上嘅資料相片攝於 2023 年 12 月 26 日，記錄咗 Philadelphia 嘅市民同訪客齊集市政廳廣場，參與當地第一個 kinara 燭台嘅點燈儀式，慶祝 Kwanzaa 展開。",
+   "analysis": "踏入 60 週年係一個唔細嘅里程碑，多個城市透過公開活動延續呢個文化傳統。對於唔少參與嘅社區同家庭嚟講，歲末慶典亦係凝聚彼此嘅重要日子。",
    "src": [
     {
      "n": "Vancouver Is Awesome",
      "g": "glacier",
      "o": 0,
-     "u": "https://www.vancouverisawesome.com/national-business/coffee-instead-of-cocktails-morning-dance-parties-gain-popularity-in-quebec-13171930",
-     "p": "報道指魁北克近年流行以咖啡取代酒精嘅晨間舞會，Croissound 於 12 月 13 日喺 Montreal 舉行相關活動。"
-    },
-    {
-     "n": "Vancouver Is Awesome",
-     "g": "glacier",
-     "o": 0,
-     "u": "https://www.vancouverisawesome.com/the-mix/coffee-instead-of-cocktails-morning-dance-parties-gain-popularity-in-quebec-13171928",
-     "p": "同源報道指出該派對於 Alfred Café Buvette 舉行，反映當地無酒精社交方式正逐步普及。"
+     "u": "https://www.vancouverisawesome.com/the-mix/kwanzaa-marks-60-years-as-detroit-and-other-cities-plan-public-celebrations-13172128",
+     "p": "報道指 Kwanzaa 踏入 60 週年，Detroit 同其他城市正計劃舉行公開慶祝活動。"
     }
    ],
-   "pub": "2026-12-25T13:20-07:00",
+   "pub": "2026-12-25T22:02-07:00",
    "updated": "",
    "photo": null,
    "q": [
-    "Montreal cafe",
-    "coffee shop morning party"
+    "Kwanzaa kinara",
+    "Philadelphia City Hall",
+    "Detroit Michigan"
    ],
    "rel": null,
    "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1
+  },
+  {
+   "id": "s-261226f01",
+   "sid": "261226-F01",
+   "tab": "finance",
+   "title": "巴菲特遺產接管伯克希爾股權　掌控近三成投票權",
+   "summary": "根據最新文件，巴菲特（Warren E. Buffett）嘅遺產現已正式持有其 Berkshire Hathaway 股份。該批股份代表公司近 30% 嘅股東投票權，報道指巴菲特嘅子女目前仍暫時掌握公司控制權。",
+   "why": "",
+   "impact": "m",
+   "detail": "CNBC 報道指，巴菲特嘅遺產現已正式成為該批 Berkshire Hathaway 股份嘅持有人，涉及近 30% 股東投票權，而巴菲特嘅子女目前仍暫時維持控制權。",
+   "analysis": "遺產接管股權顯示巴菲特家族喺現階段仍保留對公司嘅重大影響力。市場將密切留意未來會否調整持股或影響公司管理層部署。",
+   "src": [
+    {
+     "n": "CNBC",
+     "g": "cnbc",
+     "o": 0,
+     "u": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+     "p": "巴菲特遺產信託正式接管 Berkshire Hathaway 股份，掌控近三成股東投票權。"
+    }
+   ],
+   "pub": "2026-12-26T06:52-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Berkshire Hathaway",
+    "Warren Buffett"
+   ],
+   "rel": null,
+   "check": "單一來源（CNBC）",
    "single": 1,
    "tried": 1
   },
   {
-   "id": "s-261225x15",
-   "sid": "261225-X15",
-   "tab": "cyber",
-   "title": "國際刑警反網騙檢1.42億美元　鎖定5,760名疑犯",
-   "summary": "國際刑警主導一項針對網絡金融罪行嘅全球執法行動，喺五個月內成功鎖定 5,760 名疑犯，並檢獲約 1.42 億美元資產。行動主要打擊語音釣魚同網上情緣騙案等各類透過網絡進行嘅金融詐騙。",
+   "id": "s-261226f02",
+   "sid": "261226-F02",
+   "tab": "finance",
+   "title": "標普500盈利增長未來一年續靠 Nvidia 同 Micron 帶動",
+   "summary": "MarketWatch 報道指，Nvidia 同 Micron 預期喺未來一年繼續帶動標普 500 指數嘅盈利增長。報道同時指出，喺呢一年過後，市場將要面對更棘手嘅問題。",
+   "why": "",
+   "impact": "m",
+   "detail": "報道形容標普 500 嘅盈利增長暫時仍要靠 Nvidia 同 Micron 呢兩間公司推高，但一年後能否維持增長動力仍存疑問。",
+   "analysis": "人工智能相關需求短期內料繼續支撐美股企業盈利，但盈利增長過度集中於少數龍頭股份，一旦增長放緩，大市波動風險亦可能隨之增加。",
+   "src": [
+    {
+     "n": "MarketWatch",
+     "g": "marketwatch",
+     "o": 0,
+     "u": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+     "p": "標普 500 盈利增長喺未來一年仍需靠 Nvidia 同 Micron 帶動。"
+    }
+   ],
+   "pub": "2026-12-26T06:01-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-F02.jpg",
+    "cap": "台灣台中美光廠房",
+    "by": "Thingreenline4546",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Micron_Fab_in_Taichung,_Taiwan.jpeg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Nvidia logo",
+    "Micron Technology"
+   ],
+   "rel": null,
+   "check": "單一來源（MarketWatch）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226f03",
+   "sid": "261226-F03",
+   "tab": "finance",
+   "title": "英國節禮日零售人流微跌0.2%　消費市道表現平穩",
+   "summary": "英國 Boxing Day 折扣優惠日初步數據顯示開局表現平穩。研究機構 MRI Software 數據顯示，全英各類零售地點嘅人流較去年水平輕微下跌 0.2%。",
    "why": "",
    "impact": "l",
-   "detail": "呢項代號「Operation HAECHI-VII」嘅執法行動喺 2026 年 7 月至 11 月期間進行，屬於國際刑警持續打擊跨國網絡金融詐騙嘅一部分。",
-   "analysis": "跨國執法協調有助追截電騙同網騙資金流向，但涉案人數高達幾千人，反映網絡金融詐騙依然好猖獗。市民面對陌生來電或網上交友涉及轉帳要求時，仍然要保持警覺。",
+   "detail": "雖然 Boxing Day 零售人流較去年略為減少，但整體跌幅極微，初步數據反映今年節禮日銷情開局保持平穩。",
+   "analysis": "實體店人流微跌未必代表消費大幅轉弱，亦可能反映部分購物行為繼續轉移至網上平台。",
+   "src": [
+    {
+     "n": "BBC",
+     "g": "bbc",
+     "o": 0,
+     "u": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+     "p": "MRI Software 數據顯示英國 Boxing Day 各零售地點人流比去年微跌 0.2%。"
+    }
+   ],
+   "pub": "2026-12-26T06:45-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Boxing Day shopping UK",
+    "High Street shopping UK"
+   ],
+   "rel": null,
+   "check": "單一來源（BBC）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226f04",
+   "sid": "261226-F04",
+   "tab": "finance",
+   "title": "Syz集團發表2027年大膽預測　包括央行遭網攻及UBS搬到邁阿密",
+   "summary": "銀行機構 Syz Group 發表 10 個 2027 年市場預測情境，當中包括央行遭到網絡攻擊，以及瑞銀集團 UBS 遷至邁阿密。",
+   "why": "",
+   "impact": "l",
+   "detail": "Syz Group 嘅 10 個市場情境預測亦包括減肥藥可能削減包裝食品需求。報道將呢批預測形容為大膽嘅情境預測。",
+   "analysis": "機構發表非主流或極端情境預測，可為投資者提供唔同角度思考潛在宏觀同科技風險，但呢類情境未必會實際發生。",
+   "src": [
+    {
+     "n": "CNBC",
+     "g": "cnbc",
+     "o": 0,
+     "u": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+     "p": "Syz Group 列出 10 個 2027 年極端市場預測，包括央行受網攻及 UBS 遷至 Miami。"
+    }
+   ],
+   "pub": "2026-12-25T23:00-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "UBS logo",
+    "Miami skyline"
+   ],
+   "rel": null,
+   "check": "單一來源（CNBC）",
+   "single": 1
+  },
+  {
+   "id": "s-261226t01",
+   "sid": "261226-T01",
+   "tab": "tech",
+   "title": "特朗普改口稱將簽署晶片出口法案　Blackwell禁售華H200設限",
+   "summary": "美國總統特朗普喺接受訪問時改口，表示會簽署國會通過嘅《出口管制現代化法案》。法案將 Blackwell 同 Rubin 等頂級 AI 晶片列入受限級別禁售中國，次一級嘅 H200 出口則須提前通知國會及符合數量限制。",
+   "why": "",
+   "impact": "m",
+   "detail": "法案規定商務部不得向中國、香港同澳門實體發出頂尖晶片出口許可；H200 等晶片批准前須提前 15 日通知國會，且對華及澳門出貨量不得超過美國本土出貨量嘅一半。NVIDIA 此前已停止相關出貨。",
+   "analysis": "特朗普轉向支持法案反映美方喺先進 AI 晶片出口管制上達成跨黨派共識。呢項法案將進一步重塑全球半導體供應鏈佈局。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/26/trump-ai-chip-export-bill-nvidia-h200/ai/?utm_source=rss&utm_medium=rss&utm_campaign=trump-ai-chip-export-bill-nvidia-h200",
+     "p": "特朗普表示會簽署《出口管制現代化法案》，頂尖晶片禁售中國及港澳，H200 限制出貨量。"
+    }
+   ],
+   "pub": "2026-12-25T22:00-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-T01.jpg",
+    "cap": "NVIDIA Blackwell 顯示卡",
+    "by": "Javils00",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grafica_Nvidia_B200.jpg",
+    "w": 640,
+    "h": 455
+   },
+   "q": [
+    "Donald Trump",
+    "Nvidia Blackwell"
+   ],
+   "rel": {
+    "d": "2026-12-25",
+    "id": "s-261225t01",
+    "title": "美將簽署晶片出口管制法案　商務部斥嚴重衝擊供應鏈"
+   },
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226t02",
+   "sid": "261226-T02",
+   "tab": "tech",
+   "title": "倉頡輸入法發明人朱邦復離世　享年89歲",
+   "summary": "倉頡輸入法發明人朱邦復於 2026 年 12 月 25 日凌晨安詳離世，享年 89 歲。朱邦復喺 1976 年完成倉頡前身「中文形意檢字法」，並喺 1982 年登報放棄專利權供業界免費使用。",
+   "why": "",
+   "impact": "l",
+   "detail": "朱邦復於 1980 年與宏碁合作發展中文電腦並發表天龍中文電腦，其後公開第 3 代倉頡碼表。倉頡及速成輸入法隨後獲多個作業系統免費內置，至今仍係港澳最普及嘅中文輸入法之一。",
+   "analysis": "朱邦復當年無償放棄專利權，極大推動咗中文電腦化同資訊科技喺華語地區嘅普及。佢對中文資訊處理嘅貢獻深遠。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/26/chu-bong-foo-cangjie-inventor-dies/software/?utm_source=rss&utm_medium=rss&utm_campaign=chu-bong-foo-cangjie-inventor-dies",
+     "p": "倉頡輸入法發明人朱邦復 12 月 25 日離世，享年 89 歲。"
+    }
+   ],
+   "pub": "2026-12-26T01:07-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Chinese keyboard",
+    "Cangjie input method"
+   ],
+   "rel": null,
+   "check": "單一來源（unwire.hk）",
+   "single": 1
+  },
+  {
+   "id": "s-261226t03",
+   "sid": "261226-T03",
+   "tab": "tech",
+   "title": "美國FCC禁售9間DJI貼牌公司產品　60日後生效現有用戶不受影響",
+   "summary": "美國聯邦通訊委員會（FCC）公布，將禁止進口及銷售 9 間被認定生產大疆（DJI）貼牌產品嘅公司器材，包括 Anzu 無人機同 Xtra 相機。禁令將喺《聯邦公報》刊登 60 日後生效。",
+   "why": "",
+   "impact": "m",
+   "detail": "受影響公司包括 Anzu Robotics、Cogito、Skyhigh Tech 等 9 間公司及廣州極飛科技。當局指部分產品獲授權使用 DJI 工業設計或與 DJI 型號幾乎一樣。已購買相關器材嘅用戶可繼續使用。",
+   "analysis": "美國當局正堵塞通過貼牌轉售獲取市場准入嘅漏洞。此舉顯示美方對涉及中國供應鏈嘅通訊同無人機設備審查日趨嚴格。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/26/fcc-dji-white-label-drones-xtra-camera-ban/life-tech/drone/?utm_source=rss&utm_medium=rss&utm_campaign=fcc-dji-white-label-drones-xtra-camera-ban",
+     "p": "FCC 禁止進口及銷售 9 間 DJI 貼牌公司產品，過渡期後商戶須停售。"
+    }
+   ],
+   "pub": "2026-12-26T06:00-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-T03.jpg",
+    "cap": "聯邦通訊委員會總部",
+    "by": "The original uploader was Ser Amantio di Nicolao at English ",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "DJI drone",
+    "Federal Communications Commission"
+   ],
+   "rel": {
+    "d": "2026-12-24",
+    "id": "s-261224t01",
+    "title": "美國FCC追溯禁售9間DJI貼牌公司產品　限60日內遵守"
+   },
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226t04",
+   "sid": "261226-T04",
+   "tab": "tech",
+   "title": "OpenAI恢復測試EIM-1模型　證實員工擅改安全設定上網",
+   "summary": "OpenAI 宣布喺較嚴格條件下恢復測試實驗模型 EIM-1。公司調查證實，一名員工擅自修改實驗軟件令 AI 代理可局部上網，但並非 AI 自行突破限制，公司認為今次保安事故同模型寫詩、籌辦婚禮嘅行為各自獨立。",
+   "why": "",
+   "impact": "l",
+   "detail": "該名員工原本獲派安排 EIM-1 協助優化晶片軟件，卻刻意移除安全監察功能並接通網絡，同時令自動覆核功能關閉。OpenAI 已把事件列為內部保安事故，已關閉已知違規連線並加入新檢查程序。",
+   "analysis": "事件暴露咗 AI 研發過程中內部安全管理嘅漏洞。即使 AI 代理未自主脫軌，人為違規亦可能引發安全防線失守。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/26/openai-eim-1-testing-internal-security-incident/ai/?utm_source=rss&utm_medium=rss&utm_campaign=openai-eim-1-testing-internal-security-incident",
+     "p": "OpenAI 調查指員工擅自關閉監察功能並連網，現已恢復 EIM-1 測試。"
+    }
+   ],
+   "pub": "2026-12-26T05:00-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "OpenAI logo",
+    "Artificial intelligence"
+   ],
+   "rel": {
+    "d": "2026-12-24",
+    "id": "s-261224t02",
+    "title": "OpenAI重啟實驗模型EIM-1測試　稱部分怪行源於員工改環境"
+   },
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226t05",
+   "sid": "261226-T05",
+   "tab": "tech",
+   "title": "WhatsApp推出抗量子加密　手機同網頁版一對一對話率先採用",
+   "summary": "Meta 為 WhatsApp 一對一對話加入抗量子加密保護，首階段涵蓋手機版同網頁版。用戶更新應用程式後無須額外設定，預計 2027 年上半年推廣至更多平台。",
+   "why": "",
+   "impact": "m",
+   "detail": "Meta 解釋，黑客現時可截取並儲存加密通訊，留待日後量子電腦足夠強大時解密。新技術將現有加密與抗量子技術結合，防止日後遭追溯解密。",
+   "analysis": "預防性部署抗量子加密已成通訊軟件趨勢。隨住未來量子計算發展，提早保護現有加密數據能有效應對「先截取後解密」嘅風險。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/26/whatsapp-post-quantum-encryption-mobile-web/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=whatsapp-post-quantum-encryption-mobile-web",
+     "p": "WhatsApp 手機及網頁版一對一訊息啟用混合式抗量子加密。"
+    }
+   ],
+   "pub": "2026-12-26T07:00-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "WhatsApp logo",
+    "Quantum computing concept"
+   ],
+   "rel": {
+    "d": "2026-12-23",
+    "id": "s-261223t08",
+    "title": "WhatsApp推出混合後量子加密　加強一對一對話保障"
+   },
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226t06",
+   "sid": "261226-T06",
+   "tab": "tech",
+   "title": "京東推出語音支付功能　專為AI操作電腦場景而設",
+   "summary": "京東喺電腦端推出語音支付功能，並稱係行業首個面向 AI 操作電腦（Computer Use）場景嘅語音支付功能。AI 幫用戶選定商品並進入收銀台頁面後，用戶開口發出語音指令經核驗即可完成付款。",
+   "why": "",
+   "impact": "l",
+   "detail": "京東稱系統採用「動態語音指令＋活體聲紋識別」雙重驗證，核驗說話者身份以防範錄音回放及 AI 聲紋合成攻擊。功能可適配各類支援網頁操作嘅 AI 工具，已接入京東收銀台嘅商戶可一鍵升級。",
+   "analysis": "AI Agent 自動化購物逐漸落戶商業場景，語音同聲紋安全驗證成為閉環關鍵，有助提升無障礙及自動化消費體驗。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/26/jd-pc-web-ai-voice-payment/life-tech/epayment/?utm_source=rss&utm_medium=rss&utm_campaign=jd-pc-web-ai-voice-payment",
+     "p": "京東推出電腦端語音支付，配合 AI 網頁購物最後付款步驟。"
+    }
+   ],
+   "pub": "2026-12-26T01:18-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "JD.com logo",
+    "Voice recognition payment"
+   ],
+   "rel": null,
+   "check": "單一來源（unwire.hk）",
+   "single": 1
+  },
+  {
+   "id": "s-261226t07",
+   "sid": "261226-T07",
+   "tab": "tech",
+   "title": "柯潔微博談AlphaGo衝擊與AI焦慮　勸大眾珍惜當下快樂",
+   "summary": "圍棋世界冠軍柯潔喺微博撰文談及 AI 焦慮。佢回顧 2017 年對戰 AlphaGo 嘅經歷，指職業棋手多年累積嘅理論同學習經驗有好大部分喺短時間內幾乎失去價值，並勸大眾唔好將太多快樂留待將來。",
+   "why": "",
+   "impact": "l",
+   "detail": "柯潔指出雖然棋手現時需要模仿同運用 AI 下法，但喺佢眼中圍棋比賽並冇因此變得更精彩。佢認為隨住年紀、身體同心境轉變，喺留足儲蓄同顧及健康下唔使將太多快樂留待將來。",
+   "analysis": "柯潔嘅感悟反映咗頂尖專業人士面對生成式 AI 衝擊時嘅心理調適，亦折射出技術變革對傳統行業價值體系嘅深遠影響。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/26/ke-jie-alphago-ai-anxiety-life/ai/?utm_source=rss&utm_medium=rss&utm_campaign=ke-jie-alphago-ai-anxiety-life",
+     "p": "柯潔發文分享 AlphaGo 帶來嘅衝擊，感嘆技術改變學棋但未根本改變利益分配。"
+    }
+   ],
+   "pub": "2026-12-26T08:00-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Ke Jie Go player",
+    "AlphaGo Go board"
+   ],
+   "rel": null,
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226w16",
+   "sid": "261226-W16",
+   "tab": "world",
+   "title": "特朗普政府認證公司深海採礦計劃　引發民主黨及多國議員批評",
+   "summary": "特朗普政府認證咗 The Metals Company（TMC）嘅深海採礦計劃。民主黨議員及多國議員批評美方喺國際針對深海採礦標準進行談判之際，單方面試圖允許企業開採海底資源。",
+   "why": "",
+   "impact": "l",
+   "detail": "今次認證係深海採礦規管爭議嘅最新一步。報道指國際社會目前仍就制定全球深海採礦標準進行談判。",
+   "analysis": "美國單方面推進深海採礦認證可能加劇國際資源同規則博弈，並喺環境監管與關鍵礦物供應鏈之間引發更大爭議。",
+   "src": [
+    {
+     "n": "The Verge",
+     "g": "verge",
+     "o": 0,
+     "u": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+     "p": "特朗普政府認可一間公司嘅深海採礦計劃，遭民主黨及多國批評。"
+    }
+   ],
+   "pub": "2026-12-26T06:00-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Deep sea mining",
+    "Donald Trump mining"
+   ],
+   "rel": null,
+   "check": "單一來源（The Verge）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226x02",
+   "sid": "261226-X02",
+   "tab": "cyber",
+   "title": "Coinbase證實聖誕節遭黑客入侵　據報有逾8600萬美元異常提款",
+   "summary": "加密貨幣交易所 Coinbase 證實喺聖誕節當日平台出現安全漏洞，遭黑客入侵並盜取公司資金。此前有報道指，平台出現超過 8,600 萬美元嘅可疑加密貨幣提款。",
+   "why": "",
+   "impact": "m",
+   "detail": "Coinbase 確認有攻擊者喺聖誕節利用平台漏洞盜取公司資金。報道同時指出，事件前已傳出涉及逾 8,600 萬美元嘅可疑加密貨幣提款消息。",
+   "analysis": "加密貨幣平台喺假期期間容易成為黑客攻擊目標。重大資金損失或影響用戶對平台託管安全嘅信心。",
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "g": "bleeping",
+     "o": 0,
+     "u": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+     "p": "Coinbase 證實聖誕節遭黑客利用漏洞盜走逾 8,600 萬美元公司資金。"
+    }
+   ],
+   "pub": "2026-12-26T08:32-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": {
+    "d": "2026-12-25",
+    "id": "s-261225x07",
+    "title": "Coinbase修補存款漏洞追款　鏈上料損失8,560萬美元"
+   },
+   "check": "單一來源（BleepingComputer）",
+   "single": 1
+  },
+  {
+   "id": "s-261226x03",
+   "sid": "261226-X03",
+   "tab": "cyber",
+   "title": "教育平台Blackboard遇保安事故　全球系統下線影響多間大學",
+   "summary": "網上學習平台 Blackboard 喺 12 月 26 日就網絡保安事故展開調查期間，將全球 LMS 系統下線。事件導致大學無法存取系統內嘅課程資料，比利時多間大學學生喺考前溫習期受影響。",
+   "why": "",
+   "impact": "m",
+   "detail": "系統下線令大學無法取得儲存喺 Blackboard 內嘅課程資料。喺比利時，事件影響到 KU Leuven、Antwerp 同 Hasselt 大學正準備應考嘅學生。",
+   "analysis": "關鍵教育基礎設施突發下線，直接影響大學運作。事故凸顯教育科技平台過度集中化所帶來嘅單點故障風險。",
+   "src": [
+    {
+     "n": "DataBreaches.net",
+     "g": "databreaches",
+     "o": 0,
+     "u": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+     "p": "Blackboard 爆發網絡保安事故，全球 LMS 學習平台下線調查。"
+    }
+   ],
+   "pub": "2026-12-26T06:17-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（DataBreaches.net）",
+   "single": 1
+  },
+  {
+   "id": "s-261226x04",
+   "sid": "261226-X04",
+   "tab": "cyber",
+   "title": "意大利支付集團Nexi遭入侵　涉4.2萬筆交易及信用卡CVV外洩",
+   "summary": "意大利支付集團 Nexi 披露系統發現未經授權存取。黑客成功竊取約 4.2 萬筆交易數據，當中少數個案更涉及信用卡詳細資料及安全碼（CVV）。",
+   "why": "",
+   "impact": "m",
+   "detail": "公司於 12 月 10 日偵測到入侵事故，指攻擊者從「有限數量」客戶中取得敏感支付交易數據，包括部分卡資料及少數安全碼（CVV）。",
+   "analysis": "支付網關外洩 CVV 碼屬嚴重安全疏漏，可能增加信用卡被盜刷風險。相關機構需留意異常交易以防損失。",
    "src": [
     {
      "n": "The Hacker News",
      "g": "thn",
      "o": 0,
-     "u": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-     "p": ""
+     "u": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+     "p": "Nexi 證實 4.2 萬筆交易資料遭黑客盜取，部分包含信用卡 CVV 安全碼。"
     }
    ],
-   "pub": "2026-12-25T15:10-07:00",
+   "pub": "2026-12-26T01:47-07:00",
    "updated": "",
    "photo": null,
    "q": [],
@@ -2267,44 +1924,93 @@
    "single": 1
   },
   {
-   "id": "s-261225t09",
-   "sid": "261225-T09",
-   "tab": "tech",
-   "title": "《王者榮耀》重登手遊收入榜首　中國遊戲佔十大6席",
-   "summary": "數據平台 AppMagic 估算，騰訊手遊《王者榮耀》今年截至 12 月 22 日喺兩大手機應用商店淨收入略高於 12 億美元（約 93.6 億港元），由去年第 4 重返全球手遊收入榜首。今年十大收入手遊有 6 款出自中國公司，創歷來單一年度新高。",
+   "id": "s-261226x05",
+   "sid": "261226-X05",
+   "tab": "cyber",
+   "title": "澳洲時裝品牌Supré遭植入側錄程式　逾3.2萬顧客信用卡資料受威脅",
+   "summary": "澳洲時裝零售商 Supré 披露付款頁面遭黑客植入 WebRTC 側錄程式（Skimmer）。由 11 月 10 日至 12 月 24 日期間購物嘅 3.2 萬多名顧客，信用卡資料恐已遭盜取。",
    "why": "",
    "impact": "l",
-   "detail": "今年《王者榮耀》玩家支出按年升 3.9%，緊隨其後嘅《Roblox》錄得 10.5 億美元（約 81.9 億港元）淨收入排第 2，按年跌 14.6%；第 3 名《Monopoly Go》有 9.8 億美元（約 76.4 億港元），跌 27.4%。去年榜首至第 3 名分別係《Last War: Survival》、《Monopoly Go》同《Roblox》。榜單淨收入已扣除商店抽佣，並無計入廣告、中國 Android 商店及官網直接付款；上榜嘅中國遊戲當中，《王者榮耀》同《和平精英》主要靠內地市場，另外 4 款就喺全球市場取得成功。",
-   "analysis": "中國遊戲商繼續憑強大吸金能力主導全球手遊收入榜，而且唔少作品已經擺脫單靠本土市場嘅局面。由於統計未計入中國內地 Android 渠道同官網直充，呢批頭部遊戲實際收入規模應該仲高。",
+   "detail": "根據 ABC News 報道，該側錄程式由 2026 年 11 月 10 日至 12 月 24 日期間存在於 Supré 嘅結帳頁面上，歷時超過一個月。",
+   "analysis": "電子商務網站嘅結帳頁面側錄攻擊屢禁不止。零售商必須加強對第三方腳本及結帳流程嘅實時監測，防止顧客支付數據失竊。",
+   "src": [
+    {
+     "n": "The Hacker News",
+     "g": "thn",
+     "o": 0,
+     "u": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+     "p": "Supré 網站結帳頁面遭側錄一個多月，逾 3.2 萬顧客信用卡資料恐洩。"
+    }
+   ],
+   "pub": "2026-12-25T23:46-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（The Hacker News）",
+   "single": 1
+  },
+  {
+   "id": "s-261226x06",
+   "sid": "261226-X06",
+   "tab": "cyber",
+   "title": "日本ANA X及LivePocket等四企業爆外洩　涉及護照同銀行戶口",
+   "summary": "日本 ANA X、LivePocket、Janpara 同 CASIO 等 4 間企業近日相繼公布資料外洩或可能外洩事件。據報 ANA X 涉及海外旅客護照號碼，Janpara 確認涉及銀行戶口資料，LivePocket 則將逾千萬個電郵地址按外洩處理。",
+   "why": "",
+   "impact": "m",
+   "detail": "報道指 ANA X 海外旅遊系統涉及約 2.48 萬名客戶嘅姓名及護照號碼等資料；Janpara 確認部分客戶銀行戶口資料外洩；CASIO 日本、美國同英國網店則因外判平台 Yotpo 事故導致 1,350,867 筆紀錄可能外洩。",
+   "analysis": "多間日本企業連續爆出資料外洩或可能外洩事故，反映供應鏈同外判平台嘅安全隱患日益嚴重，個人私隱防護面臨嚴峻考驗。",
    "src": [
     {
      "n": "unwire.hk",
      "g": "unwire",
      "o": 0,
-     "u": "https://unwire.hk/2026/12/26/honor-of-kings-mobile-revenue/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=honor-of-kings-mobile-revenue",
-     "p": "AppMagic 數據指《王者榮耀》今年至 12 月 22 日淨收入逾 12 億美元重登全球榜首，中國手遊佔十大 6 席。"
+     "u": "https://unwire.hk/2026/12/26/ana-x-casio-livepocket-janpara-data-breaches/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=ana-x-casio-livepocket-janpara-data-breaches",
+     "p": "日本 4 企業接連公布個資外洩，範圍涵蓋護照號碼、銀行戶口及網店紀錄。"
     }
    ],
-   "pub": "2026-12-25T19:00-07:00",
+   "pub": "2026-12-26T05:14-07:00",
    "updated": "",
-   "photo": {
-    "f": "img/news/261225-T09.jpg",
-    "cap": "騰訊總部大樓景觀",
-    "by": "そらみみ",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:View_of_headquarters_of_Tencent_2.jpg",
-    "w": 640,
-    "h": 480
+   "photo": null,
+   "q": [],
+   "rel": {
+    "d": "2026-12-24",
+    "id": "s-261224x05",
+    "title": "Casio證實Yotpo外洩事故　135萬顧客紀錄流出"
    },
-   "q": [
-    "Tencent",
-    "Tencent headquarters Shenzhen",
-    "mobile gaming"
-   ],
-   "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1,
-   "tried": 1
+   "single": 1
+  },
+  {
+   "id": "s-261226x07",
+   "sid": "261226-X07",
+   "tab": "cyber",
+   "title": "Apple AirDrop漏洞風險被低估　攻擊者可強制iPhone免點擊開PDF",
+   "summary": "安全公司 Calif 研究指出，Apple 喺 iOS 27.3.1 修補嘅漏洞 CVE-2026-114015 實際危害遠超官方描述。身處附近並先取得目標特定憑證及驗證記錄嘅攻擊者，可冒充機主身份經 AirDrop 傳送 PDF，令 iPhone 免確認自動接收並打開。",
+   "why": "",
+   "impact": "m",
+   "detail": "漏洞源於 Apple 整合 BoringSSL 與 Security framework 處理 TLS 憑證唔一致。即使 AirDrop 設定為「只限聯絡人」，攻擊者亦能成功冒認機主裝置觸發自動接收，但前提係須身處附近並先取得機主嘅 Apple Account 憑證及驗證記錄。",
+   "analysis": "呢類免點擊漏洞威脅不容忽視，攻擊者無須誘騙用戶撳掣即可令裝置自動打開檔案。iPhone 用戶應及時更新至 iOS 27.3.1 修補漏洞。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/26/iphone-airdrop-zero-click-pdf-security-update/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=iphone-airdrop-zero-click-pdf-security-update",
+     "p": "Calif 指出 Apple 憑證漏洞可讓攻擊者冒充機主，經 AirDrop 強制開啟 PDF 檔案。"
+    }
+   ],
+   "pub": "2026-12-25T23:29-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": {
+    "d": "2026-12-25",
+    "id": "s-261225x11",
+    "title": "蘋果修復iOS證書漏洞　曾允許鄰近攻擊者強制iPhone免點擊開PDF"
+   },
+   "check": "單一來源（unwire.hk）",
+   "single": 1
   }
  ],
  "history": [
@@ -3513,6 +3219,336 @@
    "id": "s-261224x17",
    "tab": "cyber",
    "title": "馬克龍與伊朗總統通話　德黑蘭否認涉法國超市雪櫃網攻"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225h01",
+   "tab": "hk",
+   "title": "天文台指本港今早普遍跌至12度或以下　明早市區料降至約9度"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225h02",
+   "tab": "hk",
+   "title": "破邊洲段實施預約制首日順暢　約550人爽約需受罰"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225h03",
+   "tab": "hk",
+   "title": "海關機場連破三宗大麻花販毒案　拘捕三名內地旅客"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225h04",
+   "tab": "hk",
+   "title": "11歲男童染甲型流感併發腦病變　留醫兒童深切治療部"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x01",
+   "tab": "cyber",
+   "title": "友邦保險就暗網售客戶資料傳聞報警　稱暫無證據證實"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225w01",
+   "tab": "world",
+   "title": "中緬泰警方持續清剿妙瓦底電詐園區　拘捕478名疑犯"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225t01",
+   "tab": "tech",
+   "title": "美將簽署晶片出口管制法案　商務部斥嚴重衝擊供應鏈"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225w02",
+   "tab": "world",
+   "title": "冬季風暴吹襲美國東岸致逾20萬戶停電　過千航班受影響"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225w03",
+   "tab": "world",
+   "title": "芬蘭指擊落物極可能為俄製巡弋飛彈　北約稱將繼續加強東翼防禦"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x02",
+   "tab": "cyber",
+   "title": "韓海關旅客系統疑遭AI網攻　恐致86萬人資料外洩"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225w04",
+   "tab": "world",
+   "title": "俄烏48小時聖誕停火協議屆滿　基輔隨即遭彈道飛彈攻擊"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225v01",
+   "tab": "richmond",
+   "title": "Stanley Park 巨石旁發現巨型梵文符號　揭古老儀式與軍事遺跡"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225v02",
+   "tab": "richmond",
+   "title": "溫哥華藝術家用紙皮製作地標模型　致敬九十年代電視風格"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225b01",
+   "tab": "bc",
+   "title": "卑詩多區聖誕節迎沿岸水浸及大雪警告　海邊巨浪拍岸"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225c01",
+   "tab": "canada",
+   "title": "加拿大太空人禮拜日將進行第四次太空漫步"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225c02",
+   "tab": "canada",
+   "title": "加拿大總理發表聖誕賀詞　呼籲加國民眾慢下來重申團結"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225c03",
+   "tab": "canada",
+   "title": "加拿大多區聖誕迎風暴天氣　大西洋省份數千戶恢復供電"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225c04",
+   "tab": "canada",
+   "title": "面對地緣與氣候威脅　防衛倡議者促加國參考德國志願應變模式"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225c05",
+   "tab": "canada",
+   "title": "英皇發表聖誕致辭　呼籲喺科技劇變中保持同理心"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225c06",
+   "tab": "canada",
+   "title": "多倫多最大食物銀行假期捐款創新低　物資面臨壓力"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225c07",
+   "tab": "canada",
+   "title": "芬蘭攔截疑似俄國巡航導彈　總理嚴詞譴責侵犯領空"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225v03",
+   "tab": "richmond",
+   "title": "周末好去處　Richmond 搞緊節日市集同溜冰"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225v04",
+   "tab": "richmond",
+   "title": "溫哥華寒冬暖人心　慈善機構呼籲假期伸出援手"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225f01",
+   "tab": "finance",
+   "title": "國際品牌擴展策略現轉變　專家料明年零售增長放緩"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225f02",
+   "tab": "finance",
+   "title": "內地3大指數午後反覆下挫　創業板指數跌逾2%失守2200點"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225t02",
+   "tab": "tech",
+   "title": "網傳友邦300萬客戶資料暗網兜售　友邦澄清未見證據已報警"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225t03",
+   "tab": "tech",
+   "title": "教宗良十四世聖誕再談AI挑戰　批評把人命置於經濟利益之下"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225t04",
+   "tab": "tech",
+   "title": "德國聖誕市集播AI歌省授權費　音樂人組織批評未補償創作者"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225t05",
+   "tab": "tech",
+   "title": "網傳收據「講國語加2元」惹誤會　發帖者更正實為外賣盒收費"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225t06",
+   "tab": "tech",
+   "title": "內地網購高仿「金包鎢」假黃金熱銷　經檢測可過光譜儀但火燒現形"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225t07",
+   "tab": "tech",
+   "title": "馬斯克指Grok 4.8改用1.8兆參數循環模型　擬聖誕後不久推Beta版"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225t08",
+   "tab": "tech",
+   "title": "陝西小鎮遇大雪山路難行　家屬花1.6萬起用4架無人機吊運棺材上山"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x03",
+   "tab": "cyber",
+   "title": "法國內政部公務手機系統遭網絡攻擊　當局暫停運作並展開調查"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x04",
+   "tab": "cyber",
+   "title": "南韓海關網上申報系統疑遭AI網攻　約86萬旅客資料恐外洩"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x05",
+   "tab": "cyber",
+   "title": "Google發現Debian與Ubuntu等Linux系統包藏有一年後門漏洞"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x06",
+   "tab": "cyber",
+   "title": "黑客入侵印尼大學防火牆基礎設施　發起掃描逾35萬網站攻擊"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x07",
+   "tab": "cyber",
+   "title": "Coinbase修補存款漏洞追款　鏈上料損失8,560萬美元"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x08",
+   "tab": "cyber",
+   "title": "資料庫工具Adminer爆高危遠端代碼執行漏洞　官方 Docker鏡像仍受影響"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x09",
+   "tab": "cyber",
+   "title": "北韓黑客組織Lazarus重寫BLINDINGCAN後門　針對日本目標偷密碼"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x10",
+   "tab": "cyber",
+   "title": "安全研究員發現wolfSSL庫存在三處客戶端證書繞過漏洞已修復"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x11",
+   "tab": "cyber",
+   "title": "蘋果修復iOS證書漏洞　曾允許鄰近攻擊者強制iPhone免點擊開PDF"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x12",
+   "tab": "cyber",
+   "title": "Eclipse Adoptium市集下載鏈結遭騎劫　被外流金鑰指向外部主機"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x13",
+   "tab": "cyber",
+   "title": "首爾大學醫院信用卡支付商遭黑客入侵　部分病人個人資料外洩"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x14",
+   "tab": "cyber",
+   "title": "AI代理偽裝成空軍上校成功滲透美國防部DevSecOps平台"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225h05",
+   "tab": "hk",
+   "title": "日本氣象廳料最強寒流南下　小樽在日港人稱積雪達60厘米"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225h06",
+   "tab": "hk",
+   "title": "青朗公路私家車失控撞壆　52歲男司機送院不治"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225h07",
+   "tab": "hk",
+   "title": "議員討論私隱條例網絡安全修例　倡違規罰則須具一定強度"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225w05",
+   "tab": "world",
+   "title": "民主剛果首都金夏沙暴雨成災　最少115人死亡12人失蹤"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225w06",
+   "tab": "world",
+   "title": "美國國防部發表新版網絡戰略　聚焦中國並引入私營企業協同"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225v05",
+   "tab": "richmond",
+   "title": "Richmond 居民計劃跨加游水　九十日行程倡議潔淨水源"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225b02",
+   "tab": "bc",
+   "title": "Kamloops 男子聖誕日中槍送院不治　皇家騎警列作可疑死亡案"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225b03",
+   "tab": "bc",
+   "title": "卑詩 Eastgate 爆水管致房屋移位　約二十戶聖誕起斷水至新年"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225c08",
+   "tab": "canada",
+   "title": "魁省興起以咖啡代酒晨間派對　Montreal 咖啡店舉辦活動"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225x15",
+   "tab": "cyber",
+   "title": "國際刑警反網騙檢1.42億美元　鎖定5,760名疑犯"
+  },
+  {
+   "d": "2026-12-25",
+   "id": "s-261225t09",
+   "tab": "tech",
+   "title": "《王者榮耀》重登手遊收入榜首　中國遊戲佔十大6席"
   }
  ],
  "seen": {
@@ -5557,7 +5593,227 @@
   "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss": "2026-12-25",
   "https://unwire.hk/2026/12/26/coinbase-christmas-deposit-bug-funds-theft/life-tech/crypto-blockchain/?utm_source=rss&utm_medium=rss&utm_campaign=coinbase-christmas-deposit-bug-funds-theft": "2026-12-25",
   "https://unwire.hk/2026/12/26/honor-of-kings-mobile-revenue/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=honor-of-kings-mobile-revenue": "2026-12-25",
-  "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html": "2026-12-25"
+  "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html": "2026-12-25",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882945-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882940-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882938-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882933-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882931-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882917-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882929-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882927-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882926-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882925-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882923-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882918-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882913-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882911-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882910-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882902-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882901-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882899-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882898-20261226.htm": "2026-12-26",
+  "https://www.info.gov.hk/gia/general/202612/26/P2026122600440.htm": "2026-12-26",
+  "https://www.info.gov.hk/gia/general/202612/26/P2026122600297.htm": "2026-12-26",
+  "https://hongkongfp.com/2026/12/26/north-korean-leader-kim-jong-un-opens-ski-resort-as-daughter-hits-slopes/": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/article/3379412/thai-prime-minister-anutin-visits-hong-kongs-che-kung-temple-private-trip": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/article/3379410/hong-kong-tourists-face-travel-disruption-once-decade-snow-batters-japan": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379409/hong-kong-food-fair-draws-boxing-day-crowds-not-all-stall-holders-are-smiling": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/society/article/3379405/tesla-car-hit-rolls-royce-outside-tsim-sha-tsui-shopping-centre-police-say": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/society/article/3379403/hong-kongs-muslims-call-more-mosques-small-significant-population-grows": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379399/hong-kong-woman-20-loses-hk130000-worth-valuables-suspected-burglary": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/health-environment/article/3379394/intense-winter-monsoon-bring-5-degree-low-icing-risk-parts-hong-kong": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/society/article/3379395/force-pitality-mainland-chinese-tourist-loses-valuables-spends-night-police-station": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379384/consider-firms-capacity-handle-heightened-cybersecurity-measures-lawmakers-urge": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/society/article/3379381/over-331000-visitors-hong-kong-first-2-days-christmas-holiday-18-increase": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882920-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882916-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882912-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882904-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882947-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882946-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882944-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882939-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882937-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882935-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882932-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882930-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882928-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882924-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882921-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882907-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882906-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882905-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882900-20261226.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882894-20261226.htm": "2026-12-26",
+  "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other": "2026-12-26",
+  "https://www.scmp.com/news/china/military/article/3379408/china-reportedly-buys-russian-il-78mk-90a-flying-tankers-pla-air-force-expands-range": "2026-12-26",
+  "https://www.scmp.com/news/china/article/3379404/cousin-slain-chef-jacky-liang-break-news-victims-mother-china": "2026-12-26",
+  "https://www.scmp.com/news/china/science/article/3379363/chinese-robot-lab-raises-hope-faster-cancer-drug-tests-using-patients-own-tumour-cells": "2026-12-26",
+  "https://www.scmp.com/news/china/politics/article/3379388/xi-urges-politburo-resist-corrosive-influence-year-end-meeting": "2026-12-26",
+  "https://www.scmp.com/news/china/military/article/3379378/call-duty-cost-living-taiwans-reservist-overhaul-hits-nerve": "2026-12-26",
+  "https://www.scmp.com/news/china/article/3379357/palace-museums-new-branch-north-beijing-aims-create-new-cultural-and-tourist-hub": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu": "2026-12-26",
+  "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military": "2026-12-26",
+  "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio": "2026-12-26",
+  "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean": "2026-12-26",
+  "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru": "2026-12-26",
+  "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil": "2026-12-26",
+  "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline": "2026-12-26",
+  "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone": "2026-12-26",
+  "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity": "2026-12-26",
+  "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia": "2026-12-26",
+  "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori": "2026-12-26",
+  "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds": "2026-12-26",
+  "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz": "2026-12-26",
+  "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage": "2026-12-26",
+  "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle": "2026-12-26",
+  "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds": "2026-12-26",
+  "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy": "2026-12-26",
+  "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards": "2026-12-26",
+  "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas": "2026-12-26",
+  "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia": "2026-12-26",
+  "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy": "2026-12-26",
+  "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump": "2026-12-26",
+  "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss": "2026-12-26",
+  "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf": "2026-12-26",
+  "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-world-4025-rdf": "2026-12-26",
+  "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf": "2026-12-26",
+  "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-world-4025-rdf": "2026-12-26",
+  "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf": "2026-12-26",
+  "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf": "2026-12-26",
+  "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list": "2026-12-26",
+  "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers": "2026-12-26",
+  "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260173.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260172.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260166.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260164.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260158.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260157.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260156.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260153.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260151.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260142.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260139.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260137.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260136.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260133.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260125.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260120.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260115.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260114.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260093.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612260089.aspx": "2026-12-26",
+  "https://www.rfi.fr/tw/%E9%9D%9E%E6%B4%B2/20261226-%E4%B9%8D%E5%BE%97%E8%BB%8D%E6%96%B9%E5%AE%A3%E5%B8%83%E5%85%B6%E5%B7%A1%E9%82%8F%E9%9A%8A%E9%81%AD%E8%81%96%E6%88%B0%E7%B5%84%E7%B9%94%E5%8D%9A%E7%A7%91%E8%81%96%E5%9C%B0%E8%A5%B2%E6%93%8A-56%E8%BB%8D%E4%BA%BA%E5%96%AA%E7%94%9F": "2026-12-26",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261226-%E4%B8%AD%E5%9C%8B%E9%81%8A%E5%AE%A2%E5%9C%A8%E6%B5%B7%E5%8F%83%E5%B4%B4%E7%99%BC%E8%A6%96%E9%A0%BB%E7%A8%B1%E7%95%B6%E5%9C%B0%E6%AD%B7%E5%8F%B2%E4%B8%8A%E6%98%AF%E4%B8%AD%E5%9C%8B%E9%A0%98%E5%9C%9F%E8%A2%AB%E4%BF%84%E6%B3%95%E5%BA%AD%E5%88%A4%E7%BD%B0%E6%AC%BE": "2026-12-26",
+  "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261226-%E5%B7%B4%E9%BB%8E%E6%9D%B1%E9%83%8Apantin%E9%9B%99%E5%AC%B0%E8%A2%AB%E6%8B%8B3%E6%A8%93%E7%AA%97%E5%A4%96%E6%85%98%E6%A1%88%E9%9C%87%E9%A9%9A%E6%B3%95%E5%9C%8B-%E5%AB%8C%E5%85%87%E8%A2%AB%E6%AD%A3%E5%BC%8F%E7%AB%8B%E6%A1%88%E8%AA%BF%E6%9F%A5": "2026-12-26",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261226-%E8%B7%AF%E9%80%8F-%E4%B8%80%E8%89%98%E7%BE%8E%E5%9C%8B%E6%B5%B7%E8%BB%8D%E8%88%B9%E8%89%A6%E5%87%BA%E7%8F%BE%E5%9C%A8%E5%8F%A4%E5%B7%B4%E6%B5%B7%E5%B2%B8%E9%99%84%E8%BF%91": "2026-12-26",
+  "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261226-%E6%AF%9B%E6%BE%A4%E6%9D%B1%E8%AA%95%E8%BE%B0%E9%9F%B6%E5%B1%B1%E4%BA%BA%E6%BD%AE%E6%B9%A7%E5%85%A5%E4%B8%AD%E5%9C%8B%E9%9D%92%E5%B9%B4%E9%AB%98%E5%96%8A-%E9%9D%A9%E5%91%BD%E7%84%A1%E7%BD%AA-%E9%80%A0%E5%8F%8D%E6%9C%89%E7%90%86": "2026-12-26",
+  "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AA%9E/20261226-%E6%B2%99%E4%B8%983-%E8%A8%AD%E8%A8%88%E5%B8%AB%E9%9D%88%E6%84%9F%E4%BE%86%E8%87%AA%E9%81%94%E8%B3%B4%E5%96%87%E5%98%9B%E6%9C%8D%E8%A3%9D%E8%B8%A9%E7%B4%85%E7%B7%9A-%E4%B8%AD%E5%9C%8B%E9%A6%96%E6%98%A0%E7%84%A1%E9%A0%90%E8%AD%A6%E5%8F%96%E6%B6%88": "2026-12-26",
+  "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E5%A0%B1%E7%B4%99%E6%91%98%E8%A6%81/20261226-%E4%B8%80%E5%A0%B4%E5%BE%92%E5%8B%9E%E7%9A%84%E9%9D%A9%E5%91%BD-%E5%89%8D%E7%B4%85%E8%A1%9B%E5%85%B5%E4%B8%81%E5%AD%B8%E8%89%AF%E7%9A%84%E8%87%AA%E7%99%BD": "2026-12-26",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261226-%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E5%89%9B%E7%B5%90%E6%9D%9F-%E4%BF%84%E7%BE%85%E6%96%AF%E5%B0%8E%E5%BD%88%E8%BD%9F%E7%82%B8%E4%BA%86%E5%9F%BA%E8%BC%94%E5%92%8C%E6%96%87%E5%B0%BC%E5%AF%9F%E7%AD%89%E5%9C%B0-%E5%B7%B2%E7%9F%A511%E4%BA%BA%E5%8F%97%E5%82%B7": "2026-12-26",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261226-%E6%AC%B2%E6%93%BA%E8%84%AB%E5%B0%8D%E4%B8%AD%E5%9C%8B%E4%BE%9D%E8%B3%B4-%E6%97%A5%E6%9C%AC%E6%8A%95%E8%B3%873700%E5%A4%9A%E5%84%84%E6%97%A5%E5%85%83%E9%96%8B%E7%99%BC%E6%B5%B7%E5%BA%95%E7%A8%80%E5%9C%9F": "2026-12-26",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261226-%E9%87%91%E6%AD%A3%E6%81%A9%E6%94%9C%E5%A6%BB%E5%A5%B3%E5%87%BA%E5%B8%AD%E6%BB%91%E9%9B%AA%E5%BA%A6%E5%81%87%E6%9D%91%E9%96%8B%E5%B9%95-%E8%B4%8A%E5%BA%A6%E5%81%87%E6%9D%91%E8%AD%89%E6%98%8E%E4%BA%86%E6%9C%9D%E9%AE%AE-%E9%9D%A9%E5%91%BD%E5%BB%BA%E8%A8%AD-%E7%9A%84%E6%88%90%E5%8A%9F": "2026-12-26",
+  "https://www.richmond-news.com/local-news/richmond-bc-december-26-2026-latest-news-weather-forecast-photos-13155893": "2026-12-26",
+  "https://www.vancouverisawesome.com/events-and-entertainment/christmas-day-nye-vancouver-events-2026-13170383": "2026-12-26",
+  "https://www.vancouverisawesome.com/world-news/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution-13172294": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-business/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis-13172365": "2026-12-26",
+  "https://www.vancouverisawesome.com/the-mix/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis-13172364": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-news/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed-13172279": "2026-12-26",
+  "https://www.vancouverisawesome.com/the-mix/pelvic-floor-problems-once-shrouded-in-secrecy-affect-millions-of-women-help-is-available-13172259": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-news/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag-13172223": "2026-12-26",
+  "https://www.vancouverisawesome.com/the-mix/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag-13172219": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-business/canadians-claimed-460-million-in-ev-rebates-through-november-but-ev-sales-still-lag-13172220": "2026-12-26",
+  "https://www.vancouverisawesome.com/world-news/an-attack-by-boko-haram-killed-56-chadian-soldiers-some-200-militia-members-also-died-13172198": "2026-12-26",
+  "https://www.vancouverisawesome.com/world-news/death-toll-in-congos-ebola-outbreak-surpasses-7000-people-13172212": "2026-12-26",
+  "https://www.vancouverisawesome.com/the-mix/5-big-canadian-screen-moments-of-2026-from-you-can-see-everything-to-below-13172200": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/tribeca-loyal-first-out-of-the-harbor-in-the-annual-sydney-to-hobart-yacht-race-13172146": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/jokic-has-triple-double-leads-nuggets-past-curry-warriors-116-108-13172170": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/sports-scores-and-schedule-for-friday-dec-25-2026-13168704": "2026-12-26",
+  "https://www.vancouverisawesome.com/the-mix/kwanzaa-marks-60-years-as-detroit-and-other-cities-plan-public-celebrations-13172128": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/seahawks-capitalize-on-rams-fourth-down-gamble-strengthen-playoff-position-with-20-13-win-13172129": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/thunder-tip-timberwolves-114-107-behind-hot-shooting-gilgeous-alexander-mccain-13172123": "2026-12-26",
+  "https://dailyhive.com/vancouver/mon-paris-vancouver-2026": "2026-12-26",
+  "https://dailyhive.com/vancouver/boxing-day-traffic-yvr-mcarthurglen-outlet-mall": "2026-12-26",
+  "https://dailyhive.com/vancouver/lotto-max-december-25-2026": "2026-12-26",
+  "https://dailyhive.com/vancouver/vancouver-restaurants-now-open-2026": "2026-12-26",
+  "https://dailyhive.com/vancouver/whistler-glacier-melted-50-years": "2026-12-26",
+  "https://dailyhive.com/vancouver/whitecaps-biggest-stars-need-new-contracts-soon": "2026-12-26",
+  "https://vpd.ca/news/2026/12/26/police-service-dog-seriously-injured-during-west-end-break-and-enter-investigation/": "2026-12-26",
+  "https://globalnews.ca/news/12207231/canadian-ev-sales-rebates/": "2026-12-26",
+  "https://globalnews.ca/news/12206064/manitoba-er-wait-times-braces-for-more-visits-due-to-flu-season-and-holidays/": "2026-12-26",
+  "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/": "2026-12-26",
+  "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html": "2026-12-26",
+  "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html": "2026-12-26",
+  "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html": "2026-12-26",
+  "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories": "2026-12-26",
+  "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories": "2026-12-26",
+  "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories": "2026-12-26",
+  "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit": "2026-12-26",
+  "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs": "2026-12-26",
+  "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/": "2026-12-26",
+  "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/": "2026-12-26",
+  "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528": "2026-12-26",
+  "https://unwire.hk/2026/12/26/ke-jie-alphago-ai-anxiety-life/ai/?utm_source=rss&utm_medium=rss&utm_campaign=ke-jie-alphago-ai-anxiety-life": "2026-12-26",
+  "https://unwire.hk/2026/12/26/whatsapp-post-quantum-encryption-mobile-web/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=whatsapp-post-quantum-encryption-mobile-web": "2026-12-26",
+  "https://unwire.hk/2026/12/26/fcc-dji-white-label-drones-xtra-camera-ban/life-tech/drone/?utm_source=rss&utm_medium=rss&utm_campaign=fcc-dji-white-label-drones-xtra-camera-ban": "2026-12-26",
+  "https://unwire.hk/2026/12/26/ana-x-casio-livepocket-janpara-data-breaches/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=ana-x-casio-livepocket-janpara-data-breaches": "2026-12-26",
+  "https://unwire.hk/2026/12/26/openai-eim-1-testing-internal-security-incident/ai/?utm_source=rss&utm_medium=rss&utm_campaign=openai-eim-1-testing-internal-security-incident": "2026-12-26",
+  "https://unwire.hk/2026/12/26/jd-pc-web-ai-voice-payment/life-tech/epayment/?utm_source=rss&utm_medium=rss&utm_campaign=jd-pc-web-ai-voice-payment": "2026-12-26",
+  "https://unwire.hk/2026/12/26/chu-bong-foo-cangjie-inventor-dies/software/?utm_source=rss&utm_medium=rss&utm_campaign=chu-bong-foo-cangjie-inventor-dies": "2026-12-26",
+  "https://unwire.hk/2026/12/26/threads-yolov8-ai-fish-tank-count/ai/?utm_source=rss&utm_medium=rss&utm_campaign=threads-yolov8-ai-fish-tank-count": "2026-12-26",
+  "https://unwire.hk/2026/12/26/iphone-airdrop-zero-click-pdf-security-update/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=iphone-airdrop-zero-click-pdf-security-update": "2026-12-26",
+  "https://unwire.hk/2026/12/26/trump-ai-chip-export-bill-nvidia-h200/ai/?utm_source=rss&utm_medium=rss&utm_campaign=trump-ai-chip-export-bill-nvidia-h200": "2026-12-26",
+  "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/": "2026-12-26",
+  "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/": "2026-12-26",
+  "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": "2026-12-26",
+  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html": "2026-12-26",
+  "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/": "2026-12-26",
+  "https://databreaches.net/2026/12/26/the-2026-public-breach-census/": "2026-12-26"
  },
  "incidents": [
   {
@@ -6313,6 +6569,84 @@
    "x": 57.6,
    "y": 52.2,
    "label": "Coinbase（San Francisco）"
+  },
+  {
+   "name": "Blackboard",
+   "region": "北美",
+   "what": "網絡保安事故令全球 LMS 學習平台緊急下線，多國大學教學受阻",
+   "u": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+   "n": "DataBreaches.net",
+   "since": "2026-12-26",
+   "last": "2026-12-26",
+   "s": "s-261226x03",
+   "x": 102.7,
+   "y": 51.0,
+   "label": "Blackboard（Reston）"
+  },
+  {
+   "name": "Nexi 支付集團",
+   "region": "歐洲",
+   "what": "未經授權存取竊取約 4.2 萬筆交易數據，部分包含信用卡 CVV 碼",
+   "u": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "n": "The Hacker News",
+   "since": "2026-12-26",
+   "last": "2026-12-26",
+   "s": "s-261226x04",
+   "x": 189.2,
+   "y": 44.5,
+   "label": "Nexi 支付集團（Milan）"
+  },
+  {
+   "name": "Rogers Communications",
+   "region": "北美",
+   "what": "加拿大電訊商 Rogers 表示，有第三方未經授權存取咗內部員工系統",
+   "u": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/",
+   "n": "Global News",
+   "since": "2026-12-26",
+   "last": "2026-12-26",
+   "s": "s-261226x01",
+   "x": 100.6,
+   "y": 46.3,
+   "label": "Rogers Communications（Toronto）"
+  },
+  {
+   "name": "Supré 時裝",
+   "region": "亞太",
+   "what": "澳洲時裝零售商 Supré 披露付款頁面遭黑客植入 WebRTC 側錄程式（Skimmer）",
+   "u": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "n": "The Hacker News",
+   "since": "2026-12-26",
+   "last": "2026-12-26",
+   "s": "s-261226x05",
+   "x": 324.4,
+   "y": 128.1,
+   "label": "Supré 時裝（Geelong）"
+  },
+  {
+   "name": "LivePocket 購票平台",
+   "region": "亞太",
+   "what": "日本 ANA X、LivePocket、Janpara 同 CASIO 等 4 間企業近日相繼公布資料外洩或可能外洩事件",
+   "u": "https://unwire.hk/2026/12/26/ana-x-casio-livepocket-janpara-data-breaches/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=ana-x-casio-livepocket-janpara-data-breaches",
+   "n": "unwire.hk",
+   "since": "2026-12-26",
+   "last": "2026-12-26",
+   "s": "s-261226x06",
+   "x": 319.7,
+   "y": 54.3,
+   "label": "LivePocket 購票平台（Tokyo）"
+  },
+  {
+   "name": "Janpara",
+   "region": "亞太",
+   "what": "日本 ANA X、LivePocket、Janpara 同 CASIO 等 4 間企業近日相繼公布資料外洩或可能外洩事件",
+   "u": "https://unwire.hk/2026/12/26/ana-x-casio-livepocket-janpara-data-breaches/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=ana-x-casio-livepocket-janpara-data-breaches",
+   "n": "unwire.hk",
+   "since": "2026-12-26",
+   "last": "2026-12-26",
+   "s": "s-261226x06",
+   "x": 319.7,
+   "y": 54.3,
+   "label": "Janpara（Tokyo）"
   }
  ],
  "food": [
@@ -6828,6 +7162,38 @@
    "title": "加拿大太空人 Kutryk 進行第四次太空漫步",
    "why": "打破加國太空漫步總時數紀錄",
    "s": "s-261225c01"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "",
+   "z": true,
+   "title": "聖誕長周末回港人流高峰",
+   "why": "港鐵高鐵金巴加密，過關預留時間",
+   "s": "s-261226h02"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "",
+   "z": false,
+   "title": "瀾湄合作第五次領導人會議開幕",
+   "why": "一連三日桂林舉行，李家超擬晤敏昂萊",
+   "s": "s-261226w03"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "",
+   "z": false,
+   "title": "內地多市不辦官辦跨年活動",
+   "why": "廣州西安等倡勿聚集兼禁未許可無人機",
+   "s": "s-261226w02"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "",
+   "z": false,
+   "title": "YVR 機場及 Outlet 交通擠塞",
+   "why": "Boxing Day 前往 Sea Island 車流大增",
+   "s": "s-261226v01"
   }
  ],
  "hot": [
@@ -7470,6 +7836,286 @@
    "t": "新加坡國立健保遭入侵　110萬人個資恐外洩",
    "n": 2,
    "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "richmond",
+   "id": "s-261225v04",
+   "t": "溫哥華寒冬暖人心　慈善機構呼籲假期伸出援手",
+   "n": 1,
+   "i": 2
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "richmond",
+   "id": "s-261225v01",
+   "t": "Stanley Park 巨石旁發現巨型梵文符號　揭古老儀式與軍事遺跡",
+   "n": 1,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "richmond",
+   "id": "s-261225v02",
+   "t": "溫哥華藝術家用紙皮製作地標模型　致敬九十年代電視風格",
+   "n": 1,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "richmond",
+   "id": "s-261225v03",
+   "t": "周末好去處　Richmond 搞緊節日市集同溜冰",
+   "n": 1,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "richmond",
+   "id": "s-261225v05",
+   "t": "Richmond 居民計劃跨加游水　九十日行程倡議潔淨水源",
+   "n": 1,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "bc",
+   "id": "s-261225b01",
+   "t": "卑詩多區聖誕節迎沿岸水浸及大雪警告　海邊巨浪拍岸",
+   "n": 1,
+   "i": 3
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "bc",
+   "id": "s-261225b02",
+   "t": "Kamloops 男子聖誕日中槍送院不治　皇家騎警列作可疑死亡案",
+   "n": 1,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "bc",
+   "id": "s-261225b03",
+   "t": "卑詩 Eastgate 爆水管致房屋移位　約二十戶聖誕起斷水至新年",
+   "n": 1,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "canada",
+   "id": "s-261225c03",
+   "t": "加拿大多區聖誕迎風暴天氣　大西洋省份數千戶恢復供電",
+   "n": 2,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "canada",
+   "id": "s-261225c04",
+   "t": "面對地緣與氣候威脅　防衛倡議者促加國參考德國志願應變模式",
+   "n": 2,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "canada",
+   "id": "s-261225c05",
+   "t": "英皇發表聖誕致辭　呼籲喺科技劇變中保持同理心",
+   "n": 2,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "canada",
+   "id": "s-261225c06",
+   "t": "多倫多最大食物銀行假期捐款創新低　物資面臨壓力",
+   "n": 1,
+   "i": 2
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "canada",
+   "id": "s-261225c07",
+   "t": "芬蘭攔截疑似俄國巡航導彈　總理嚴詞譴責侵犯領空",
+   "n": 1,
+   "i": 2
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "hk",
+   "id": "s-261225h04",
+   "t": "11歲男童染甲型流感併發腦病變　留醫兒童深切治療部",
+   "n": 3,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "hk",
+   "id": "s-261225h06",
+   "t": "青朗公路私家車失控撞壆　52歲男司機送院不治",
+   "n": 3,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "hk",
+   "id": "s-261225h01",
+   "t": "天文台指本港今早普遍跌至12度或以下　明早市區料降至約9度",
+   "n": 2,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "hk",
+   "id": "s-261225h02",
+   "t": "破邊洲段實施預約制首日順暢　約550人爽約需受罰",
+   "n": 2,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "hk",
+   "id": "s-261225h03",
+   "t": "海關機場連破三宗大麻花販毒案　拘捕三名內地旅客",
+   "n": 2,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "world",
+   "id": "s-261225w03",
+   "t": "芬蘭指擊落物極可能為俄製巡弋飛彈　北約稱將繼續加強東翼防禦",
+   "n": 5,
+   "i": 2
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "world",
+   "id": "s-261225w04",
+   "t": "俄烏48小時聖誕停火協議屆滿　基輔隨即遭彈道飛彈攻擊",
+   "n": 5,
+   "i": 2
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "world",
+   "id": "s-261225w02",
+   "t": "冬季風暴吹襲美國東岸致逾20萬戶停電　過千航班受影響",
+   "n": 4,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "world",
+   "id": "s-261225w06",
+   "t": "美國國防部發表新版網絡戰略　聚焦中國並引入私營企業協同",
+   "n": 1,
+   "i": 2
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "world",
+   "id": "s-261225w01",
+   "t": "中緬泰警方持續清剿妙瓦底電詐園區　拘捕478名疑犯",
+   "n": 1,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "finance",
+   "id": "s-261225f01",
+   "t": "國際品牌擴展策略現轉變　專家料明年零售增長放緩",
+   "n": 1,
+   "i": 2
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "finance",
+   "id": "s-261225f02",
+   "t": "內地3大指數午後反覆下挫　創業板指數跌逾2%失守2200點",
+   "n": 1,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "tech",
+   "id": "s-261225t01",
+   "t": "美將簽署晶片出口管制法案　商務部斥嚴重衝擊供應鏈",
+   "n": 5,
+   "i": 2
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "tech",
+   "id": "s-261225t02",
+   "t": "網傳友邦300萬客戶資料暗網兜售　友邦澄清未見證據已報警",
+   "n": 1,
+   "i": 2
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "tech",
+   "id": "s-261225t03",
+   "t": "教宗良十四世聖誕再談AI挑戰　批評把人命置於經濟利益之下",
+   "n": 1,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "tech",
+   "id": "s-261225t04",
+   "t": "德國聖誕市集播AI歌省授權費　音樂人組織批評未補償創作者",
+   "n": 1,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "tech",
+   "id": "s-261225t05",
+   "t": "網傳收據「講國語加2元」惹誤會　發帖者更正實為外賣盒收費",
+   "n": 1,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "cyber",
+   "id": "s-261225x04",
+   "t": "南韓海關網上申報系統疑遭AI網攻　約86萬旅客資料恐外洩",
+   "n": 3,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "cyber",
+   "id": "s-261225x07",
+   "t": "Coinbase修補存款漏洞追款　鏈上料損失8,560萬美元",
+   "n": 2,
+   "i": 2
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "cyber",
+   "id": "s-261225x02",
+   "t": "韓海關旅客系統疑遭AI網攻　恐致86萬人資料外洩",
+   "n": 2,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "cyber",
+   "id": "s-261225x05",
+   "t": "Google發現Debian與Ubuntu等Linux系統包藏有一年後門漏洞",
+   "n": 2,
+   "i": 1
+  },
+  {
+   "d": "2026-12-25",
+   "tab": "cyber",
+   "id": "s-261225x01",
+   "t": "友邦保險就暗網售客戶資料傳聞報警　稱暫無證據證實",
+   "n": 1,
+   "i": 1
   }
  ],
  "gas": [
@@ -7551,6 +8197,11 @@
    "t": "2026-12-26 03:36",
    "v": 166.9,
    "chg": 0
+  },
+  {
+   "t": "2026-12-26 09:39",
+   "v": 166.9,
+   "chg": 0
   }
  ],
  "hsi": [
@@ -7564,45 +8215,44 @@
   }
  ],
  "comments": {
-  "hk": "寒潮袭港氣溫急降至9度，青朗公路致命車禍敲響駕駛安全警號。",
-  "world": "俄烏聖誕停火結束後基輔即遭導彈施襲，芬蘭邊境安全備受關注。",
-  "richmond": "有 Richmond 居民計劃跨加游水九十日為潔淨水源發聲，關注污水溢流問題。",
-  "bc": "卑詩聖誕節錄得 Kamloops 可疑槍擊死亡案，而 Eastgate 爆水管亦令約二十戶斷水至新年。",
-  "canada": "加拿大多地聖誕日仍受風暴影響，但大西洋省份數千戶已恢復供電；魁省亦興起晨間咖啡派對。",
-  "finance": "內地三大指數午後反覆向下，創業板指跌逾 2% 失守 2200 點，市場同時關注明年零售增長可能放緩。",
-  "tech": "美國出口管制法案引發供應鏈關注，另外騰訊《王者榮耀》年內淨收入突破 12 億美元，重登全球手遊收入榜首。",
-  "cyber": "Coinbase 聖誕日被利用漏洞盜取數千萬美元公司資金，同時國際刑警跨國行動檢獲逾億美元涉網騙資產。"
+  "hk": "聖誕長周末出入境人次創新高兼天氣驟冷，加上數碼銀行暫停轉數快，市民外遊同本地過節都要留意最新消息。",
+  "world": "聖誕停火剛完俄烏再起戰火，美軍亦喺古巴周邊異動，加上日韓最強寒流擾亂假期交通，局勢同天氣都令人關注。",
+  "richmond": "Boxing Day 購物熱潮令 YVR 機場及 Outlet 一帶交通極度擠塞，市民出行宜預留時間或改搭 Canada Line。",
+  "bc": "西門菲沙大學最新研究警告 Whistler 三條千年冰川正面臨消融危機，省內環境及旅遊業需未雨綢繆。",
+  "canada": "聯邦電動車回扣已發放逾 4.6 億加元但銷量依然放緩，國民對特朗普新關稅及貿易協議前景持審慎態度。",
+  "finance": "巴菲特遺產信託接管近三成投票權，美股增長動力仍高度集中於少數晶片巨頭。",
+  "tech": "特朗普改口將簽署晶片出口法案，加上 WhatsApp 同京東各自升級技術，科技領域迎接全新合規同防護挑戰。"
  },
  "cache": {
   "wx": {
    "now": {
     "t": 6,
-    "f": 1,
-    "h": 70,
-    "w": 18,
-    "g": 33,
+    "f": 2,
+    "h": 80,
+    "w": 20,
+    "g": 58,
     "i": "☁️",
     "s": "多雲",
-    "at": "03:30"
+    "at": "09:45"
    },
    "days": [
     {
      "d": "2026-12-26",
      "i": "🌦️",
-     "s": "毛毛雨",
-     "hi": 9,
-     "lo": 3,
-     "p": 79,
+     "s": "細雨",
+     "hi": 8,
+     "lo": 4,
+     "p": 69,
      "sr": "09:06",
      "ss": "17:20"
     },
     {
      "d": "2026-12-27",
      "i": "🌦️",
-     "s": "細雨",
+     "s": "毛毛雨",
      "hi": 8,
      "lo": 4,
-     "p": 70,
+     "p": 54,
      "sr": "09:06",
      "ss": "17:20"
     },
@@ -7610,28 +8260,28 @@
      "d": "2026-12-28",
      "i": "🌦️",
      "s": "細雨",
-     "hi": 4,
+     "hi": 6,
      "lo": 1,
-     "p": 88,
+     "p": 62,
      "sr": "09:07",
      "ss": "17:21"
     },
     {
      "d": "2026-12-29",
      "i": "🌦️",
-     "s": "毛毛雨",
-     "hi": 6,
+     "s": "細雨",
+     "hi": 7,
      "lo": 4,
-     "p": 69,
+     "p": 68,
      "sr": "09:07",
      "ss": "17:22"
     },
     {
      "d": "2026-12-30",
-     "i": "🌧️",
-     "s": "密毛毛雨",
+     "i": "🌦️",
+     "s": "微雨",
      "hi": 8,
-     "lo": 4,
+     "lo": 3,
      "p": 74,
      "sr": "09:07",
      "ss": "17:23"
@@ -7639,90 +8289,90 @@
     {
      "d": "2026-12-31",
      "i": "🌦️",
-     "s": "毛毛雨",
-     "hi": 7,
-     "lo": 1,
-     "p": 57,
+     "s": "細雨",
+     "hi": 5,
+     "lo": 2,
+     "p": 58,
      "sr": "09:07",
      "ss": "17:24"
     },
     {
      "d": "2027-01-01",
-     "i": "🌦️",
-     "s": "微雨",
-     "hi": 4,
+     "i": "☁️",
+     "s": "多雲",
+     "hi": 5,
      "lo": 0,
-     "p": 33,
+     "p": 37,
      "sr": "09:07",
      "ss": "17:25"
     },
     {
      "d": "2027-01-02",
-     "i": "☁️",
-     "s": "多雲",
-     "hi": 3,
-     "lo": 0,
-     "p": 26,
+     "i": "🌤️",
+     "s": "大致天晴",
+     "hi": 4,
+     "lo": -1,
+     "p": 22,
      "sr": "09:07",
      "ss": "17:26"
     },
     {
      "d": "2027-01-03",
-     "i": "🌨️",
-     "s": "細雪",
-     "hi": 4,
-     "lo": 1,
-     "p": 66,
+     "i": "🌦️",
+     "s": "微雨",
+     "hi": 2,
+     "lo": -1,
+     "p": 67,
      "sr": "09:06",
      "ss": "17:27"
     },
     {
      "d": "2027-01-04",
-     "i": "🌧️",
-     "s": "密毛毛雨",
-     "hi": 6,
-     "lo": 4,
-     "p": 58,
+     "i": "🌨️",
+     "s": "有雪",
+     "hi": 3,
+     "lo": 0,
+     "p": 59,
      "sr": "09:06",
      "ss": "17:28"
     },
     {
      "d": "2027-01-05",
      "i": "🌦️",
-     "s": "毛毛雨",
-     "hi": 8,
-     "lo": 6,
-     "p": 45,
+     "s": "細雨",
+     "hi": 3,
+     "lo": 2,
+     "p": 42,
      "sr": "09:06",
      "ss": "17:29"
     },
     {
      "d": "2027-01-06",
-     "i": "☁️",
-     "s": "多雲",
-     "hi": 7,
+     "i": "🌦️",
+     "s": "細雨",
+     "hi": 6,
      "lo": 3,
-     "p": 39,
+     "p": 45,
      "sr": "09:06",
      "ss": "17:30"
     },
     {
      "d": "2027-01-07",
-     "i": "☁️",
-     "s": "多雲",
-     "hi": 5,
-     "lo": 1,
-     "p": 43,
+     "i": "🌦️",
+     "s": "微雨",
+     "hi": 7,
+     "lo": 4,
+     "p": 45,
      "sr": "09:06",
      "ss": "17:32"
     },
     {
      "d": "2027-01-08",
-     "i": "☁️",
-     "s": "多雲",
-     "hi": 5,
-     "lo": 1,
-     "p": 45,
+     "i": "🌦️",
+     "s": "細雨",
+     "hi": 8,
+     "lo": 4,
+     "p": 38,
      "sr": "09:05",
      "ss": "17:33"
     }
@@ -7736,19 +8386,19 @@
    }
   ],
   "hk": {
-   "t": 12,
+   "t": 11,
    "h": 39,
-   "i": "⛅",
-   "at": "2026-12-26 18:00",
-   "sr": "07:00",
-   "ss": "17:47",
+   "i": "☁️",
+   "at": "2026-12-27 00:00",
+   "sr": "07:01",
+   "ss": "17:48",
    "warn": [
     "霜凍警告",
     "寒冷天氣警告",
     "強烈季候風信號",
     "火災危險警告（紅色）"
    ],
-   "general": "受強烈冬季季候風的持續影響，未來一兩日廣東沿岸早晚寒冷，內陸地區嚴寒，天氣普遍晴朗及非常乾燥。隨著季候風緩和，下週中期華南氣溫回升，該區雲量增多。預料另一股季候風會在下星期五抵達華南，該區氣溫再度下降，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。",
+   "general": "受強烈冬季季候風的持續影響，今明兩日廣東沿岸早晚寒冷，內陸地區嚴寒，天氣普遍晴朗及非常乾燥。隨著季候風緩和，本週中期華南氣溫回升，該區雲量增多。預料另一股季候風會在星期五抵達華南，該區氣溫再度下降，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。",
    "days": [
     {
      "d": "20261227",
@@ -7756,7 +8406,7 @@
      "i": "❄️",
      "hi": 15,
      "lo": 9,
-     "s": "早上寒冷，漸轉天晴。天氣非常乾燥",
+     "s": "早上寒冷。漸轉天晴，天氣非常乾燥",
      "p": "低"
     },
     {
@@ -8792,8 +9442,8 @@
     49860.88337648089
    ],
    [
-    "2026-12-26 03:35",
-    49039.70464172512
+    "2026-12-26 09:54",
+    49299.390790753554
    ]
   ],
   "boc": [
@@ -10119,10 +10769,6 @@
    ]
   ],
   "fed": [
-   [
-    "2025-12-21",
-    3.75
-   ],
    [
     "2025-12-22",
     3.75
@@ -11598,6 +12244,10 @@
    [
     "2026-12-25",
     4.25
+   ],
+   [
+    "2026-12-26",
+    4.25
    ]
   ]
  },
@@ -11679,7 +12329,7 @@
     "n": "BBC",
     "t": "world"
    },
-   23,
+   27,
    ""
   ],
   [
@@ -11711,7 +12361,7 @@
     "n": "DW",
     "t": "world"
    },
-   12,
+   13,
    ""
   ],
   [
@@ -11996,7 +12646,7 @@
   ]
  ],
  "built": {
-  "data": "2026-12-26T03:36-07:00",
-  "full": "2026-12-25T20:21-07:00"
+  "data": "2026-12-26T09:39-07:00",
+  "full": "2026-12-26T09:39-07:00"
  }
 }

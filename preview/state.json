@@ -2386,6 +2386,446 @@
    "rel": null,
    "check": "單一來源（DataBreaches.net）",
    "single": 1
+  },
+  {
+   "id": "s-261226w20",
+   "sid": "261226-W20",
+   "tab": "world",
+   "title": "以軍空襲貝魯特近郊　真主黨證實參謀長身亡",
+   "summary": "以色列軍方發動空襲，目標係黎巴嫩首都貝魯特以南地區，真主黨隨後證實其參謀長伊薩喺空襲中身亡。今次係雙方六月達成停火協議以來，以軍對首都附近最嚴重嘅一次打擊。",
+   "why": "",
+   "impact": "m",
+   "detail": "以色列軍方指空襲行動旨在消除即時威脅，而今次亦係以色列新領導層上台後，首次對真主黨高層發動呢類打擊。空襲後真主黨支持者喺貝魯特一帶示威，令首都陷入癱瘓。",
+   "analysis": "中東局勢再度升級，脆弱嘅停火協議隨時可能全面破裂。",
+   "src": [
+    {
+     "n": "The Guardian",
+     "g": "guardian",
+     "o": 0,
+     "u": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+     "p": "以色列軍方在貝魯特以南擊殺真主黨軍事指揮官。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+     "p": "以色列軍方表示攻擊真主黨參謀長是為了消除即時威脅。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612270078.aspx",
+     "p": "真主黨證實參謀長伊薩在以軍空襲中身亡。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612270013.aspx",
+     "p": "以軍空襲貝魯特以南鎖定真主黨參謀長。"
+    }
+   ],
+   "pub": "2026-12-26T14:51-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-W20.jpg",
+    "cap": "貝魯特天際線景觀",
+    "by": "Laura C Ellis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beirut_skylines_2019.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Beirut skyline",
+    "Hezbollah flag",
+    "Israel Defense Forces"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261226w21",
+   "sid": "261226-W21",
+   "tab": "world",
+   "title": "疑似俄無人機闖波蘭空域　墜毀遠離居民區無傷亡",
+   "summary": "波蘭國防部長表示，一架疑似俄羅斯無人機侵犯波蘭領空，飛行約20公里後喺境內墜毀。初步調查顯示無人機可能受烏克蘭電子戰干擾而偏航，事件未造成人員傷亡。",
+   "why": "",
+   "impact": "m",
+   "detail": "波蘭國防部長指無人機一進入領空即被追蹤，最終喺遠離居民區嘅地點墜毀。北約正與波蘭當局保持聯繫並持續監控，加上鄰近北約成員國亦接連發生空域遭入侵事件，令北約東翼緊張情勢進一步升高。",
+   "analysis": "俄烏戰事外溢風險持續增加，北約東翼成員國防空壓力顯著升溫。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882967-20261227.htm",
+     "p": "波蘭國防部長指疑似俄羅斯無人機在境內墜毀，初步調查受烏克蘭電子戰干擾影響。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+     "p": "波蘭和芬蘭報告俄羅斯侵犯軍事領空，引發北約憂慮。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612270014.aspx",
+     "p": "波蘭軍方指俄無人機闖入空域停留約兩分半後墜毀。"
+    },
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261226-%E6%B3%A2%E8%98%AD%E7%A8%B1%E4%B8%80%E6%9E%B6%E4%BF%84%E7%BE%85%E6%96%AF%E7%84%A1%E4%BA%BA%E6%A9%9F%E4%BE%B5%E7%8A%AF%E5%85%B6%E9%A0%98%E7%A9%BA%E4%B8%A6%E5%A2%9C%E6%AF%80",
+     "p": "波蘭通報俄羅斯無人機侵犯領空並在境內墜毀。"
+    }
+   ],
+   "pub": "2026-12-26T14:21-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Polish flag",
+    "NATO flag",
+    "military drone"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261226w22",
+   "sid": "261226-W22",
+   "tab": "world",
+   "title": "古巴總統強調面對美軍威脅絕不投降　美調派加油機引關注",
+   "summary": "外界揣測美軍可能對古巴採取軍事行動，古巴總統迪亞斯卡內爾強調古巴絕不投降。飛行資料顯示美軍近期向佛羅里達州調派近20架空中加油機，美國駐聯合國大使則指古巴政權正搖搖欲墜。",
+   "why": "",
+   "impact": "m",
+   "detail": "古巴總統指國家正面臨能源封鎖、心理戰同輿論攻勢，強調必須贏得經濟戰。美國兩黨國會議員則表態反對軍事干預古巴，而飛航資料亦顯示美軍同時派遣搜救機同大型軍艦逼近古巴外海。",
+   "analysis": "美古關係急劇惡化，加勒比海地區嘅地緣政治緊張局勢正全面升級。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1882970-20261227.htm",
+     "p": "古巴國家主席表示古巴清楚面臨挑戰並強調不會投降。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+     "p": "美國駐聯合國大使指古巴是史上最孤立。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612270043.aspx",
+     "p": "古巴總統指面對美國侵略絕不投降。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612270040.aspx",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612270015.aspx",
+     "p": "美軍調派空中加油機並派遣軍艦逼近古巴外海。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612270010.aspx",
+     "p": "美國駐聯合國大使指古巴政權搖搖欲墜，兩黨議員反對軍事干預。"
+    },
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261226-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E6%85%AE%E5%B0%8D%E5%8F%A4%E5%B7%B4%E5%8B%95%E6%AD%A6-%E7%BE%8E%E8%BB%8D%E8%BF%9120%E6%9E%B6%E7%A9%BA%E4%B8%AD%E5%8A%A0%E6%B2%B9%E6%A9%9F%E5%90%91%E4%BD%9B%E7%BE%85%E9%87%8C%E9%81%94%E5%B7%9E%E9%9B%86%E7%B5%90",
+     "p": "美軍向佛羅里達州調派近20架空中加油機。"
+    }
+   ],
+   "pub": "2026-12-26T14:17-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Havana Cuba",
+    "US Capitol",
+    "military aircraft"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261226w23",
+   "sid": "261226-W23",
+   "tab": "world",
+   "title": "以色列反政府示威演變成嚴重衝突　數千人特拉維夫抗議",
+   "summary": "數千人響應前總理尼坦雅胡號召，在特拉維夫走上街頭抗議艾森科特政府，期間爆發嚴重警民衝突。",
+   "why": "",
+   "impact": "l",
+   "detail": "示威者突破路障並湧入主要高速公路，防暴警察出動震撼彈平息。現任總理艾森科特警告各方切勿煽動危險言論。",
+   "analysis": "國內政治鬥爭白熱化，以色列內部社會撕裂情況進一步加劇。",
+   "src": [
+    {
+     "n": "BBC",
+     "g": "bbc",
+     "o": 0,
+     "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "p": "示威者與以色列警察衝突，防暴警察使用震撼彈。"
+    },
+    {
+     "n": "The Guardian",
+     "g": "guardian",
+     "o": 0,
+     "u": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+     "p": "以色列警方報告反政府示威爆發嚴重暴力，31名警察受傷約100人被捕。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+     "p": ""
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+     "p": "尼坦雅胡在特拉維夫號召數千人抗議新政府。"
+    },
+    {
+     "n": "NPR",
+     "g": "npr",
+     "o": 0,
+     "u": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+     "p": "以色列抗議新政府活動演變成暴力衝突。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612270020.aspx",
+     "p": "尼坦雅胡號召示威爆發衝突，31警傷29人被捕。"
+    }
+   ],
+   "pub": "2026-12-26T16:26-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-W23.jpg",
+    "cap": "特拉維夫南部花園的抗議營地",
+    "by": "Roi Boshi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Protest_encampment_in_Lewinsky%27s_garden._South_Tel_Aviv._Sep._2011.jpg",
+    "w": 640,
+    "h": 342
+   },
+   "q": [
+    "Tel Aviv protest",
+    "Israeli police",
+    "Benjamin Netanyahu"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261226v05",
+   "sid": "261226-V05",
+   "tab": "richmond",
+   "title": "曾為冰球之王格斯基簽約人　Nelson Skalbania 離世享年 88 歲",
+   "summary": "曾經喺溫哥華同愛民頓等地活躍、簽入一代冰球球星 Wayne Gretzky 職業生涯首份合約嘅知名商界大亨 Nelson Skalbania 離世，享年 88 歲。生前以私人飛機、憑握手同喺餐巾紙上簽訂協議聞名商界。",
+   "why": "",
+   "impact": "l",
+   "detail": "Nelson Skalbania 喺 1978 年 6 月 12 日以 7 年合約簽下當時年僅 17 歲嘅 Wayne Gretzky 加盟世界冰球協會（WHA）嘅 Indianapolis Racers。佢生前作風大膽，靠握手、餐巾紙協議同私人飛機喺溫哥華同愛民頓等地打響名堂。",
+   "analysis": "佢嘅離世標誌着加國早期職業冰球發展一個時代嘅結束，令唔少老一輩球迷不勝唏噓。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-sports/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88-13172959",
+     "p": "Nelson Skalbania 離世，享年 88 歲，生前曾簽下 17 歲嘅 Wayne Gretzky。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-news/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88-13172983",
+     "p": ""
+    },
+    {
+     "n": "Global News BC",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12207355/gretzky-nelson-skalbania-dies-88/",
+     "p": "呢位巨商生前喺溫哥華同愛民頓等地活躍，以手頭握有私人飛機同拿破崙式嘅合約聞名。"
+    }
+   ],
+   "pub": "2026-12-26T15:24-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Wayne Gretzky",
+    "Nelson Skalbania",
+    "World Hockey Association"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261226b02",
+   "sid": "261226-B02",
+   "tab": "bc",
+   "title": "溫哥華島發生交通意外　救護車與私家車相撞",
+   "summary": "卑詩省皇家騎警正調查一宗發生喺聖誕日嘅交通意外，涉及一架卑詩救護服務車輛同私家車，事發地點位於溫哥華島嘅 North Cowichan。",
+   "why": "",
+   "impact": "l",
+   "detail": "溫哥華島 North Cowichan 嘅皇家騎警正就一宗聖誕日發生嘅交通意外展開調查，涉事車輛包括一架卑詩救護服務（BC Ambulance Service）車輛同一架私家車。",
+   "analysis": "假期期間發生救援車輛碰撞，難免令人關注急切服務喺節日期間嘅路面安全。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/bc-news/rcmp-investigating-crash-between-ambulance-and-passenger-vehicle-on-vancouver-island-13172845",
+     "p": "Vancouver Island 嘅 North Cowichan 發生聖誕日救護車與私家車相撞意外，皇家騎警正調查中。"
+    }
+   ],
+   "pub": "2026-12-26T16:46-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1
+  },
+  {
+   "id": "s-261226x10",
+   "sid": "261226-X10",
+   "tab": "cyber",
+   "title": "Bunnings 警告網上顧客或受黑客影響　Electrolux 約 1.8 萬名客信用卡資料或被盜",
+   "summary": "五金巨頭 Bunnings 向全體網上購物者發出電郵警告，指佢哋可能受到本月初發生嘅黑客攻擊波及。同時，家電巨頭 Electrolux 亦透露，有約 1.8 萬名網上顧客嘅信用卡資料可能被盜。",
+   "why": "",
+   "impact": "l",
+   "detail": "Electrolux 喺聖誕節當日發現潛在漏洞並關閉電子商務營運，並向顧客表示惡意程式碼喺零售網站潛伏咗幾個月。Bunnings 則透過電郵向網上客戶發出警告。",
+   "analysis": "惡意程式碼可以喺零售網站潛伏幾個月先被發現，反映大型零售商嘅電子商務平台存在安全隱患。",
+   "src": [
+    {
+     "n": "The Guardian",
+     "g": "guardian",
+     "o": 0,
+     "u": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+     "p": "Bunnings向全體網上購物者警告可能受黑客攻擊影響，同時Electrolux揭露有約 1.8萬名網上顧客信用卡資料可能外洩。"
+    }
+   ],
+   "pub": "2026-12-26T21:26-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261226-X10.jpg",
+    "cap": "Bunnings 坎寧頓分店",
+    "by": "Gnangcomapp",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bunnings_cannington_store_gn.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Bunnings Warehouse store",
+    "Electrolux logo",
+    "Cyber security breach"
+   ],
+   "rel": null,
+   "check": "單一來源（The Guardian）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226x11",
+   "sid": "261226-X11",
+   "tab": "cyber",
+   "title": "livi bank 暫停個人 App 轉數快功能　強調其他銀行服務不受影響",
+   "summary": "livi bank 公布旗下 livi app 發現有限度異常活動，基於網絡安全考慮，已暫停個人客戶在流動程式內使用轉數快功能。銀行強調其他銀行服務不受影響，暫時未有證據顯示出現未經授權交易。",
+   "why": "喺香港有使用 livi bank 嘅讀者需要留意轉數快暫停，暫時無法透過 App 進行即時轉帳。",
+   "impact": "m",
+   "detail": "銀行喺 12月 25日發現程式異常，翌日公布並實施額外保護措施。資訊科技商會榮譽會長方保僑認為，暫停即時轉帳屬預防措施，避免異常活動擴大。銀行暫未公布恢復時間，並提醒客戶檢查交易紀錄及提防可疑訊息。",
+   "analysis": "金融機構面對潛在漏洞時採取果斷預防措施，有助防止損失擴大，但亦突顯流動理財平台面臨嘅安全挑戰。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/27/livi-bank-app-fps-transfer-suspension/life-tech/epayment/?utm_source=rss&utm_medium=rss&utm_campaign=livi-bank-app-fps-transfer-suspension",
+     "p": "livi bank 發現 app 有異常活動，暫停個人客戶的轉數快功能，其他服務維持正常。"
+    }
+   ],
+   "pub": "2026-12-26T13:19-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "livi bank logo",
+    "Mobile banking security",
+    "Faster Payment System Hong Kong"
+   ],
+   "rel": null,
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261226t09",
+   "sid": "261226-T09",
+   "tab": "tech",
+   "title": "報道指北韓黑客利用 AI 及社交工程　發動加密貨幣交易所攻擊",
+   "summary": "外媒報道指，北韓黑客在發動加密貨幣相關攻擊時，除了利用社交工程外，更借助人工智能（AI）技術，曾成功入侵至少 5名交易所員工的電腦。",
+   "why": "",
+   "impact": "l",
+   "detail": "報道提到，在加密貨幣平台 Binance今年秋季因 63億美元黑客事件被迫暫停提款前，北韓黑客已經透過上述手法入侵多名員工嘅電腦系統。",
+   "analysis": "黑客組織越來越多採用 AI 工具提升攻擊效率，令金融及加密貨幣機構面臨更大防禦壓力。",
+   "src": [
+    {
+     "n": "TechCrunch",
+     "g": "techcrunch",
+     "o": 0,
+     "u": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "p": "北韓黑客透過 AI 及社交工程入侵加密貨幣交易所員工電腦。"
+    }
+   ],
+   "pub": "2026-12-26T14:30-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Binance office",
+    "Cryptocurrency hacking",
+    "AI security threat"
+   ],
+   "rel": null,
+   "check": "單一來源（TechCrunch）",
+   "single": 1,
+   "tried": 1
   }
  ],
  "history": [
@@ -6235,7 +6675,132 @@
   "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": "2026-12-26",
   "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/": "2026-12-26",
   "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/": "2026-12-26",
-  "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/": "2026-12-26"
+  "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882980-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882979-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882978-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882977-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882973-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882971-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882968-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882965-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882963-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882960-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882959-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882958-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882957-20261227.htm": "2026-12-26",
+  "https://www.info.gov.hk/gia/general/202612/27/P2026122700317.htm": "2026-12-26",
+  "https://www.info.gov.hk/gia/general/202612/27/P2026122600248.htm": "2026-12-26",
+  "https://www.info.gov.hk/gia/general/202612/27/P2026122400448.htm": "2026-12-26",
+  "https://www.info.gov.hk/gia/general/202612/27/P2026122700214.htm": "2026-12-26",
+  "https://www.info.gov.hk/gia/general/202612/27/P2026122400461.htm": "2026-12-26",
+  "https://www.info.gov.hk/gia/general/202612/27/P2026122700001.htm": "2026-12-26",
+  "https://hongkongfp.com/2026/12/27/breaking-the-fall-how-two-hong-kong-stuntmen-survive-a-fading-soundstage/": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379436/hong-kong-must-adopt-bottom-line-thinking-weather-global-risks-paul-chan": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/society/article/3377411/hong-kong-hit-internet-outage-after-2006-taiwan-earthquake-scmp-archive": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/society/article/3379428/charity-calls-better-mental-health-support-ethnic-minority-hongkongers": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/society/article/3379431/hong-kongs-livi-bank-suspends-fps-transfers-app-after-detecting-unusual-activity": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/society/article/3379427/hong-kong-records-coldest-morning-winter-so-far": "2026-12-26",
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379383/can-hong-kongs-drone-shows-scale-new-heights-end-symphony-lights": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882970-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882967-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882955-20261227.htm": "2026-12-26",
+  "https://news.rthk.hk/rthk/ch/component/k2/1882954-20261227.htm": "2026-12-26",
+  "https://www.scmp.com/news/china/military/article/3379080/how-chinas-navy-teaming-manned-patrol-planes-drones-hunt-submarines": "2026-12-26",
+  "https://www.scmp.com/news/china/article/3378545/beijing-miami-10-key-reads-xi-jinping-and-donald-trumps-4-summits-2026": "2026-12-26",
+  "https://www.scmp.com/opinion/china-opinion/article/3379055/escaping-chinese-countryside-feel-we-have-arrived": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost": "2026-12-26",
+  "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack": "2026-12-26",
+  "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger": "2026-12-26",
+  "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent": "2026-12-26",
+  "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire": "2026-12-26",
+  "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop": "2026-12-26",
+  "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration": "2026-12-26",
+  "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss": "2026-12-26",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss": "2026-12-26",
+  "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement": "2026-12-26",
+  "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270078.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270071.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270067.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270064.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270060.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270045.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270043.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270040.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270037.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270036.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270026.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270024.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270022.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270020.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270015.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270014.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270013.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270012.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270011.aspx": "2026-12-26",
+  "https://www.cna.com.tw/news/aopl/202612270010.aspx": "2026-12-26",
+  "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261226-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E6%85%AE%E5%B0%8D%E5%8F%A4%E5%B7%B4%E5%8B%95%E6%AD%A6-%E7%BE%8E%E8%BB%8D%E8%BF%9120%E6%9E%B6%E7%A9%BA%E4%B8%AD%E5%8A%A0%E6%B2%B9%E6%A9%9F%E5%90%91%E4%BD%9B%E7%BE%85%E9%87%8C%E9%81%94%E5%B7%9E%E9%9B%86%E7%B5%90": "2026-12-26",
+  "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261226-%E6%B3%A2%E8%98%AD%E7%A8%B1%E4%B8%80%E6%9E%B6%E4%BF%84%E7%BE%85%E6%96%AF%E7%84%A1%E4%BA%BA%E6%A9%9F%E4%BE%B5%E7%8A%AF%E5%85%B6%E9%A0%98%E7%A9%BA%E4%B8%A6%E5%A2%9C%E6%AF%80": "2026-12-26",
+  "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E8%A6%81%E8%81%9E%E5%88%86%E6%9E%90/20261226-%E8%8F%AF%E7%82%BA22%E6%AD%B2%E5%A5%B3%E5%93%A1%E5%B7%A5%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E5%A2%9C%E6%A8%93%E8%BA%AB%E4%BA%A1%EF%BC%8C%E4%B8%AD%E5%9C%8B%E5%B9%B4%E8%BC%95%E4%BA%BA%E7%9A%84%E8%81%B7%E5%A0%B4%E5%9B%B0%E5%A2%83%E5%86%8D%E5%BC%95%E9%97%9C%E6%B3%A8": "2026-12-26",
+  "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261226-%E5%9F%BA%E8%BC%94%E6%95%B8%E5%8D%83%E6%A3%9F%E4%BD%8F%E5%AE%85%E6%A8%93%E4%BE%9B%E6%9A%96%E4%B8%AD%E6%96%B7-%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E8%AD%A6%E5%91%8A%E4%BF%84%E8%BB%8D%E6%88%96%E5%9C%A8%E6%96%B0%E5%B9%B4%E5%89%8D%E7%99%BC%E5%8B%95%E5%A4%A7%E8%A6%8F%E6%A8%A1%E8%A5%B2%E6%93%8A": "2026-12-26",
+  "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261226-%E6%AD%90%E5%AE%89%E7%B5%84%E7%B9%94%E6%88%90%E5%93%A1%E5%9C%8B%E5%B0%B1%E6%9C%AA%E4%BE%86%E5%9B%9B%E5%B9%B4%E8%BC%AA%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9C%8B%E5%AE%89%E6%8E%92%E9%81%94%E6%88%90%E5%85%B1%E8%AD%98": "2026-12-26",
+  "https://www.rfi.fr/tw/%E9%9D%9E%E6%B4%B2/20261226-%E5%89%9B%E6%9E%9C-%E9%87%91-%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%B7%B2%E8%87%B4%E9%80%BE7000%E4%BA%BA%E6%AD%BB%E4%BA%A1-%E7%97%85%E6%AD%BB%E7%8E%87%E7%B4%84%E9%81%9450": "2026-12-26",
+  "https://www.richmond-news.com/opinion/column-words-reveal-the-global-mood-13170467": "2026-12-26",
+  "https://www.vancouverisawesome.com/highlights/diver-discovers-long-sunken-boat-in-alice-lake-13171843": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/bolduc-scores-in-overtime-as-canadiens-send-leafs-to-seventh-straight-loss-13172960": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/commanders-defence-keeps-vikings-from-clinching-in-17-10-win-13173031": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/cootes-registers-hat-trick-canada-cruises-past-switzerland-in-world-junior-opener-13172909": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/barron-scores-short-handed-goal-to-lift-jets-to-3-2-win-over-scuffling-wild-13173001": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/sceptres-slip-past-havoc-3-2-in-pwhl-shootout-13172958": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88-13172959": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-news/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88-13172983": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/bane-scores-29-black-adds-18-to-lead-magic-to-94-84-win-over-raptors-13172944": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/perines-strong-running-gives-afc-north-leading-bengals-boost-in-41-23-win-over-colts-13172903": "2026-12-26",
+  "https://www.vancouverisawesome.com/bc-news/rcmp-investigating-crash-between-ambulance-and-passenger-vehicle-on-vancouver-island-13172845": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/charge-still-in-search-of-first-regulation-win-after-beating-victoire-in-overtime-13172830": "2026-12-26",
+  "https://www.vancouverisawesome.com/world-news/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months-13172661": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-business/is-boxing-day-still-popular-heres-what-shoppers-across-canada-have-to-say-13172597": "2026-12-26",
+  "https://www.vancouverisawesome.com/the-mix/is-boxing-day-still-popular-heres-what-shoppers-across-canada-have-to-say-13172596": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-news/is-boxing-day-still-popular-heres-what-shoppers-across-canada-have-to-say-13172568": "2026-12-26",
+  "https://www.vancouverisawesome.com/national-sports/leslies-ot-winner-lifts-charge-past-victoire-for-3-2-victory-13172753": "2026-12-26",
+  "https://dailyhive.com/vancouver/canucks-prospects-cootes-malhotra-canada-world-juniors-opener": "2026-12-26",
+  "https://globalnews.ca/news/12207355/gretzky-nelson-skalbania-dies-88/": "2026-12-26",
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/": "2026-12-26",
+  "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/": "2026-12-26",
+  "https://unwire.hk/2026/12/27/livi-bank-app-fps-transfer-suspension/life-tech/epayment/?utm_source=rss&utm_medium=rss&utm_campaign=livi-bank-app-fps-transfer-suspension": "2026-12-26"
  },
  "incidents": [
   {
@@ -7082,6 +7647,32 @@
    "x": 98.6,
    "y": 61.5,
    "label": "Orlando Health 醫療系統（Orlando）"
+  },
+  {
+   "name": "Bunnings",
+   "region": "亞太",
+   "what": "網上購物者可能受黑客攻擊影響，正向客戶發出警告信通知（12月 26日公布）。",
+   "u": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+   "n": "The Guardian",
+   "since": "2026-12-26",
+   "last": "2026-12-26",
+   "s": "s-261226x10",
+   "x": 295.9,
+   "y": 122.0,
+   "label": "Bunnings（Perth）"
+  },
+  {
+   "name": "Electrolux",
+   "region": "歐洲",
+   "what": "發現潛在漏洞並於聖誕節關閉電商營運，約 1.8萬名網上顧客信用卡資料可能被盜（12月 26日公布）。",
+   "u": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+   "n": "The Guardian",
+   "since": "2026-12-26",
+   "last": "2026-12-26",
+   "s": "s-261226x10",
+   "x": 198.1,
+   "y": 30.7,
+   "label": "Electrolux（Stockholm）"
   }
  ],
  "food": [
@@ -8642,6 +9233,11 @@
    "t": "2026-12-26 13:28",
    "v": 166.9,
    "chg": 0
+  },
+  {
+   "t": "2026-12-26 22:35",
+   "v": 166.9,
+   "chg": 0
   }
  ],
  "hsi": [
@@ -8655,26 +9251,26 @@
   }
  ],
  "comments": {
-  "hk": "強烈季候風信號已經取消，但市區今早仍跌至約9度，高地近冰點，市民要繼續留意風寒效應同做好保暖。",
-  "world": "Florida空域突設限，Hormuz海峽油輪撞水雷起火，Beirut機場亦再受阻，全球安全風險升溫。",
-  "richmond": "Richmond 中學生獲頒社區慈善獎項，展現本地年輕一代對社區嘅熱心關懷與貢獻。",
-  "bc": "卑詩沿岸受強風吹襲引致數千戶停電同航班取消，居民出行同用電宜多加留意。",
-  "canada": "聯邦政府將於 1 月調升退休金與老金金額，同時更新印度旅遊警示提醒國民遵守當地法規。",
-  "finance": "財經版今日冇重大新消息，外圍繼續關注英國節禮日零售氣氛同消費表現。",
-  "tech": "新研究揭示 AI 聊天機械人面對用戶質疑時容易放棄穩妥醫療建議，使用要加倍留神。",
-  "cyber": "再有醫療同政府平台出事，Orlando Health 同日本 Mynaportal 分別受網攻影響。"
+  "hk": "長假期尾聲口岸持續迎來人流，天文台錄得入冬最低溫市民注意保暖。",
+  "world": "中東局勢因以軍空襲貝魯特升溫，波蘭通報俄無人機闖入領空。",
+  "richmond": "今日焦點落在一代冰球推手 Nelson Skalbania 離世，本地體壇深感哀悼。",
+  "bc": "溫哥華島聖誕日發生救護車車禍，警方正調查意外成因。",
+  "canada": "世青盃開鑼，加國青年軍表現搶鏡。",
+  "finance": "節日市道平穩，投資者觀望假期後嘅市場走勢。",
+  "tech": "AI 技術喺各行各業嘅應用同保安挑戰持續成為焦點。",
+  "cyber": "金融機構同零售商頻傳保安事故，用戶需加強個人帳戶保安。"
  },
  "cache": {
   "wx": {
    "now": {
-    "t": 7,
+    "t": 6,
     "f": 3,
-    "h": 82,
-    "w": 22,
-    "g": 57,
+    "h": 87,
+    "w": 9,
+    "g": 29,
     "i": "☁️",
     "s": "多雲",
-    "at": "13:30"
+    "at": "22:30"
    },
    "days": [
     {
@@ -8682,58 +9278,58 @@
      "i": "🌦️",
      "s": "細雨",
      "hi": 8,
-     "lo": 4,
-     "p": 75,
+     "lo": 5,
+     "p": 72,
      "sr": "09:06",
      "ss": "17:20"
     },
     {
      "d": "2026-12-27",
      "i": "🌦️",
-     "s": "微雨",
+     "s": "毛毛雨",
      "hi": 8,
-     "lo": 3,
-     "p": 53,
+     "lo": 4,
+     "p": 34,
      "sr": "09:06",
      "ss": "17:20"
     },
     {
      "d": "2026-12-28",
      "i": "🌦️",
-     "s": "毛毛雨",
-     "hi": 7,
-     "lo": 2,
-     "p": 62,
+     "s": "微雨",
+     "hi": 8,
+     "lo": 4,
+     "p": 77,
      "sr": "09:07",
      "ss": "17:21"
     },
     {
      "d": "2026-12-29",
      "i": "🌦️",
-     "s": "驟雨",
+     "s": "毛毛雨",
      "hi": 7,
-     "lo": 3,
-     "p": 68,
+     "lo": 4,
+     "p": 76,
      "sr": "09:07",
      "ss": "17:22"
     },
     {
      "d": "2026-12-30",
      "i": "🌦️",
-     "s": "微雨",
+     "s": "細雨",
      "hi": 9,
-     "lo": 3,
-     "p": 74,
+     "lo": 4,
+     "p": 88,
      "sr": "09:07",
      "ss": "17:23"
     },
     {
      "d": "2026-12-31",
-     "i": "🌨️",
-     "s": "細雪",
-     "hi": 5,
-     "lo": 1,
-     "p": 58,
+     "i": "🌦️",
+     "s": "驟雨",
+     "hi": 6,
+     "lo": 2,
+     "p": 64,
      "sr": "09:07",
      "ss": "17:24"
     },
@@ -8741,79 +9337,79 @@
      "d": "2027-01-01",
      "i": "☁️",
      "s": "多雲",
-     "hi": 6,
+     "hi": 5,
      "lo": 0,
-     "p": 37,
+     "p": 36,
      "sr": "09:07",
      "ss": "17:25"
     },
     {
      "d": "2027-01-02",
-     "i": "☁️",
-     "s": "多雲",
-     "hi": 5,
-     "lo": 0,
-     "p": 22,
+     "i": "🌦️",
+     "s": "微雨",
+     "hi": 4,
+     "lo": 1,
+     "p": 27,
      "sr": "09:07",
      "ss": "17:26"
     },
     {
      "d": "2027-01-03",
-     "i": "🌧️",
-     "s": "密毛毛雨",
-     "hi": 4,
-     "lo": 1,
-     "p": 67,
+     "i": "🌦️",
+     "s": "細雨",
+     "hi": 5,
+     "lo": 3,
+     "p": 71,
      "sr": "09:06",
      "ss": "17:27"
     },
     {
      "d": "2027-01-04",
      "i": "🌦️",
-     "s": "細雨",
-     "hi": 5,
+     "s": "微雨",
+     "hi": 6,
      "lo": 4,
-     "p": 59,
+     "p": 58,
      "sr": "09:06",
      "ss": "17:28"
     },
     {
      "d": "2027-01-05",
-     "i": "☁️",
-     "s": "多雲",
+     "i": "🌦️",
+     "s": "細雨",
      "hi": 7,
-     "lo": 3,
-     "p": 42,
+     "lo": 5,
+     "p": 44,
      "sr": "09:06",
      "ss": "17:29"
     },
     {
      "d": "2027-01-06",
-     "i": "☁️",
-     "s": "多雲",
-     "hi": 5,
-     "lo": 0,
-     "p": 43,
+     "i": "🌦️",
+     "s": "細雨",
+     "hi": 6,
+     "lo": 4,
+     "p": 41,
      "sr": "09:06",
      "ss": "17:30"
     },
     {
      "d": "2027-01-07",
-     "i": "☁️",
-     "s": "多雲",
-     "hi": 4,
-     "lo": -1,
-     "p": 35,
+     "i": "🌦️",
+     "s": "細雨",
+     "hi": 8,
+     "lo": 6,
+     "p": 45,
      "sr": "09:06",
      "ss": "17:32"
     },
     {
      "d": "2027-01-08",
-     "i": "🌦️",
-     "s": "微雨",
-     "hi": 7,
-     "lo": 2,
-     "p": 31,
+     "i": "☁️",
+     "s": "多雲",
+     "hi": 9,
+     "lo": 4,
+     "p": 45,
      "sr": "09:05",
      "ss": "17:33"
     }
@@ -8827,80 +9423,70 @@
    }
   ],
   "hk": {
-   "t": 10,
-   "h": 38,
-   "i": "☁️",
-   "at": "2026-12-27 04:00",
+   "t": 14,
+   "h": 27,
+   "i": "☀️",
+   "at": "2026-12-27 13:00",
    "sr": "07:01",
    "ss": "17:48",
    "warn": [
-    "霜凍警告",
     "寒冷天氣警告",
     "火災危險警告（紅色）"
    ],
-   "general": "受強烈冬季季候風的持續影響，今明兩日廣東沿岸早晚寒冷，內陸地區嚴寒，天氣普遍晴朗及非常乾燥。隨著季候風緩和，本週中期華南氣溫回升，該區雲量增多。預料另一股季候風會在星期五抵達華南，該區氣溫再度下降，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。",
+   "general": "冬季季候風會在明日繼續為廣東帶來寒冷及乾燥的天氣。隨著季候風緩和及一道雲帶逐漸覆蓋沿岸地區，隨後兩三日該區氣溫回升及雲量增多。預料另一股季候風會在元旦抵達華南，該區天氣轉涼，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。",
    "days": [
-    {
-     "d": "20261227",
-     "wk": "星期日",
-     "i": "❄️",
-     "hi": 15,
-     "lo": 9,
-     "s": "早上寒冷。漸轉天晴，天氣非常乾燥",
-     "p": "低"
-    },
     {
      "d": "20261228",
      "wk": "星期一",
      "i": "❄️",
      "hi": 17,
      "lo": 12,
-     "s": "初時天晴，天氣寒冷及乾燥。日間漸轉多雲",
+     "s": "初時天晴，天氣寒冷及乾燥，稍後漸轉多雲",
      "p": "低"
     },
     {
      "d": "20261229",
      "wk": "星期二",
      "i": "⛅",
-     "hi": 21,
+     "hi": 20,
      "lo": 16,
-     "s": "大致多雲。早晚有一兩陣微雨，日間部分時間天色明朗",
+     "s": "大致多雲。早晚有一兩陣微雨。日間部分時間天色明朗",
      "p": "低"
     },
     {
      "d": "20261230",
      "wk": "星期三",
-     "i": "🌤️",
+     "i": "⛅",
      "hi": 22,
      "lo": 19,
-     "s": "大致多雲。早晚有一兩陣微雨，日間短暫時間有陽光",
+     "s": "大致多雲。早晚有一兩陣雨，日間部分時間天色明朗",
      "p": "低"
     },
     {
      "d": "20261231",
      "wk": "星期四",
      "i": "🌤️",
-     "hi": 23,
-     "lo": 19,
-     "s": "大致多雲，初時有一兩陣微雨。日間部分時間有陽光及溫暖",
+     "hi": 24,
+     "lo": 20,
+     "s": "大致多雲，初時有一兩陣微雨。日間部分時間有陽光及溫暖。早晚能見度較低",
      "p": "低"
     },
     {
      "d": "20270101",
      "wk": "星期五",
      "i": "❄️",
-     "hi": 21,
+     "hi": 22,
      "lo": 16,
-     "s": "大致多雲。天氣轉涼。日間短暫時間有陽光及乾燥",
+     "s": "大致多雲。初時能見度較低。日間短暫時間有陽光。天氣轉涼",
      "p": "低"
     },
     {
      "d": "20270102",
      "wk": "星期六",
-     "i": "🌤️",
+     "i": "❄️",
      "hi": 19,
      "lo": 14,
-     "s": "部分時間有陽光及乾燥。早晚清涼",
+     "s": "大致多雲。早晚有一兩陣微雨。日間部分時間天色明朗",
      "p": "低"
     },
     {
@@ -8909,16 +9495,25 @@
      "i": "🌤️",
      "hi": 18,
      "lo": 13,
-     "s": "部分時間有陽光及乾燥。早上相當清涼",
+     "s": "大致多雲。早上有一兩陣微雨及相當清涼。日間短暫時間有陽光",
      "p": "低"
     },
     {
      "d": "20270104",
      "wk": "星期一",
-     "i": "☀️",
-     "hi": 21,
+     "i": "🌤️",
+     "hi": 19,
+     "lo": 14,
+     "s": "大致多雲。日間部分時間有陽光及乾燥。早晚清涼",
+     "p": "低"
+    },
+    {
+     "d": "20270105",
+     "wk": "星期二",
+     "i": "🌤️",
+     "hi": 20,
      "lo": 15,
-     "s": "大致天晴。早晚清涼，日間乾燥",
+     "s": "大致多雲。日間部分時間有陽光及乾燥。早晚清涼",
      "p": "低"
     }
    ]
@@ -9842,10 +10437,6 @@
   ],
   "btc": [
    [
-    "2026-12-16 17:00",
-    43997.72832298428
-   ],
-   [
     "2026-12-17 17:00",
     44773.932433549475
    ],
@@ -9882,8 +10473,12 @@
     49860.88337648089
    ],
    [
-    "2026-12-26 13:36",
-    49409.54567401422
+    "2026-12-26 17:00",
+    49303.161768484984
+   ],
+   [
+    "2026-12-26 22:43",
+    49241.145308880776
    ]
   ],
   "boc": [
@@ -12769,7 +13364,7 @@
     "n": "BBC",
     "t": "world"
    },
-   30,
+   31,
    ""
   ],
   [
@@ -13086,7 +13681,7 @@
   ]
  ],
  "built": {
-  "data": "2026-12-26T13:28-07:00",
-  "full": "2026-12-26T13:28-07:00"
+  "data": "2026-12-26T22:35-07:00",
+  "full": "2026-12-26T22:35-07:00"
  }
 }

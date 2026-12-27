@@ -546,13 +546,55 @@
    "id": "s-261227w07",
    "sid": "261227-W07",
    "tab": "world",
-   "title": "塞爾維亞舉行總統大選　學生運動代表成競逐熱門",
-   "summary": "塞爾維亞今日舉行總統選舉投票，超過644萬選民將喺3名候選人中選出新總統。前總統武契奇辭職後，獲反腐敗及支持民主學生運動推舉嘅大學教授薩伊契奇，被視為熱門勝選人選。",
+   "title": "塞爾維亞大選初步結果出爐　學生運動代表奪逾八成票",
+   "summary": "塞爾維亞週日（12月27日）提前舉行總統大選，民調機構 CRTA 嘅初步數據顯示，獲學生運動 Student List 支持嘅化學教授 Radomir Saičić 攞到 83.7% 選票。Student List 已經宣布首輪勝出，不過今次選舉遭到主要反對黨杯葛，整體投票率亦偏低。",
    "why": "",
-   "impact": "l",
-   "detail": "塞爾維亞喺經歷工廠爆炸同政治動盪後舉行大選。如果首輪投票無候選人得票過半，將由得票最高嘅兩人進入第二輪決勝，當局將喺96小時內公布結果。",
-   "analysis": "學生力量帶動嘅民主轉型大選，標誌著塞爾維亞政治格局進入新階段。",
+   "impact": "m",
+   "detail": "今次大選係三方競逐，除咗65歲嘅 Belgrade 大學教授 Radomir Saičić，仲有前總理 Ivica Dačić 同商人 Bogoljub Karić。Student List 早前已經喺10月25日嘅國會選舉奪得壓倒性多數議席，擊敗咗 Aleksandar Vučić 嘅政黨。今次選舉亦受月初嘅事故陰霾影響，塞爾維亞一間軍工廠喺12月12日發生爆炸，導致20人死亡，原因至今仲未查明。",
+   "analysis": "主要反對黨杯葛令投票率偏低，新當選總統之後要面對點樣凝聚唔同政治陣營嘅挑戰。學生運動喺議會同總統寶座雙線報捷，預料會主導塞爾維亞未來一段時間嘅政治方向。",
    "src": [
+    {
+     "n": "BBC",
+     "g": "bbc",
+     "o": 0,
+     "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "p": "BBC 引述民調機構 CRTA 初步數據，指 Student List 候選人 Radomir Saičić 攞到 83.7% 選票。"
+    },
+    {
+     "n": "The Guardian",
+     "g": "guardian",
+     "o": 0,
+     "u": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+     "p": "The Guardian 指出，呢場選舉遭到主要反對黨杯葛，而且喺月初軍工廠致命爆炸後舉行。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+     "p": "Al Jazeera 話如果勝出，將進一步鞏固 10 月擊敗 Aleksandar Vučić 政黨嘅學生運動勢力。"
+    },
+    {
+     "n": "DW",
+     "g": "dw",
+     "o": 0,
+     "u": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+     "p": "DW 指化學教授 Radomir Saičić 係選前熱門，對手包括前總理 Ivica Dačić 同商人 Bogoljub Karić。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612280007.aspx",
+     "p": "中央社報道，塞爾維亞「學生名單」運動已經宣布 Belgrade 大學教授 Radomir Saičić 當選。"
+    },
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261227-%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%B8%BD%E7%B5%B1%E9%81%B8%E8%88%89-%E5%AD%B8%E7%94%9F%E5%9C%98%E9%AB%94%E6%8E%A8%E8%88%89%E7%9A%84%E5%80%99%E9%81%B8%E4%BA%BA%E8%96%A9%E4%BC%8A%E5%A5%91%E5%A5%87%E9%A6%96%E8%BC%AA%E5%8B%9D%E5%87%BA",
+     "p": "法國國際廣播電台話投票率偏低，並提到 12 月 12 日嘅軍工廠爆炸造成 20 人死、原因未明。"
+    },
     {
      "n": "香港電台",
      "g": "rthk",
@@ -583,7 +625,7 @@
     }
    ],
    "pub": "2026-12-27T00:24-07:00",
-   "updated": "",
+   "updated": "2026-12-27T15:10-07:00",
    "photo": {
     "f": "img/news/261227-W07.jpg",
     "cap": "塞爾維亞貝爾格萊德聖薩瓦教堂",
@@ -997,13 +1039,27 @@
    "id": "s-261227c04",
    "sid": "261227-C04",
    "tab": "canada",
-   "title": "大西洋風暴後多數復電　紐賓士域約五千戶仍斷電",
-   "summary": "聖誕節風暴橫掃加東海洋省份之後，大西洋地區絕大部分受影響嘅加拿大居民已經恢復電力供應。不過喺 New Brunswick，目前仍然有大約 5,000 人未有電用。",
+   "title": "大西洋省份再迎風雨恐停電　紐賓士域尚餘約二千人斷電",
+   "summary": "聖誕日風暴橫掃大西洋省份之後，紐賓士域省目前大約仲有 2,000 人未恢復供電。不過大西洋省份正準備迎接新一輪潮濕同大風天氣，當地仍然有可能再出現停電。",
    "why": "",
    "impact": "l",
    "detail": "",
-   "analysis": "雖然大部分地區喺兩日內成功復電，但寒冬期間局部地區停電對受影響家庭依然非常唔方便。隨住搶修推進，餘下斷電用戶嘅供電預計會陸續恢復，但仍反映極端天氣對電網嘅衝擊。",
+   "analysis": "上一場風暴未完全完成搶修又再遇上新嘅大風雨，對當地電網同維修人員嚟講係相當大嘅考驗。連續冬季惡劣天氣會拖慢復電進度，亦增加搶修壓力。",
    "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-business/maritime-provinces-bracing-for-more-wet-windy-weather-and-potential-power-outages-13173350",
+     "p": "Vancouver Is Awesome 報道紐賓士域省尚有約 2,000 人停電，大西洋省份正戒備更多風雨。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/the-mix/maritime-provinces-bracing-for-more-wet-windy-weather-and-potential-power-outages-13173348",
+     "p": "同一報道提醒當地喺新一輪潮濕大風天氣下仍有潛在停電風險。"
+    },
     {
      "n": "Vancouver Is Awesome",
      "g": "glacier",
@@ -1020,7 +1076,7 @@
     }
    ],
    "pub": "2026-12-27T08:54-07:00",
-   "updated": "",
+   "updated": "2026-12-27T15:10-07:00",
    "photo": null,
    "q": [
     "NB Power line repair",
@@ -1626,6 +1682,488 @@
    "rel": null,
    "check": "單一來源（DataBreaches.net）",
    "single": 1
+  },
+  {
+   "id": "s-261227w11",
+   "sid": "261227-W11",
+   "tab": "world",
+   "title": "Donald Trump拒簽對華晶片法案　惟稱會任其成法",
+   "summary": "美國總統 Donald Trump 週日（12月27日）推翻早前提過會簽署嘅承諾，宣布唔會簽署針對中國嘅晶片管制法案，但會任由該項法案繼續推進並成為法律。佢喺社交媒體發長文，形容法案係「錯誤引導嘅立法」，認為冇必要而且會對中美關係造成嚴重損害，又話美國本身已經有足夠法律權限保護先進晶片。",
+   "why": "",
+   "impact": "m",
+   "detail": "",
+   "analysis": "唔簽字但放行成法係一種政治折衷，既可以向中國表達唔係自己主動推行，又避免喺國內正面否決國會法案。之後美國商界同北京點樣回應法案落地，將決定雙邊科技摩擦會唔會再升溫。",
+   "src": [
+    {
+     "n": "SCMP",
+     "g": "scmp",
+     "o": 0,
+     "u": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+     "p": "SCMP 引述 Donald Trump 喺社交媒體嘅長文，指法案冇必要而且會嚴重損害對華關係，佢唔會簽署但會任其成法。"
+    }
+   ],
+   "pub": "2026-12-27T15:04-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Donald Trump White House",
+    "United States Capitol building",
+    "semiconductor chip"
+   ],
+   "rel": {
+    "d": "2026-12-24",
+    "id": "s-261224w11",
+    "title": "特朗普預告簽署晶片出口管制法案　北京斥損害關係警告反制"
+   },
+   "check": "單一來源（SCMP）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227f04",
+   "sid": "261227-F04",
+   "tab": "finance",
+   "title": "中國11月工業企業利潤升4.9%　增速較上月大減",
+   "summary": "中國國家統計局週日（12月27日）公布，11月規模以上工業企業利潤按年增長4.9%，較10月嘅20.1%大幅放緩。今年頭11個月唔同行業嘅盈利表現明顯分化，其中汽車製造業利潤按年跌28.5%，但計算機、通信同其他電子設備製造業就按年大升103.1%。",
+   "why": "",
+   "impact": "m",
+   "detail": "",
+   "analysis": "工業盈利增速由逾兩成急跌至不足半成，反映整體經濟復蘇基礎仲係唔太穩固。汽車業同電子設備業一跌一升，顯示傳統製造同科技相關產業嘅差距正不斷拉開。",
+   "src": [
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261227-%E4%B8%AD%E5%9C%8B11%E6%9C%88%E5%B7%A5%E6%A5%AD%E4%BC%81%E6%A5%AD%E5%88%A9%E6%BD%A4%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%B74-9-%E5%A2%9E%E9%80%9F%E5%A4%A7%E5%B9%85%E6%94%BE%E7%B7%A9",
+     "p": "法國國際廣播電台引述中國國家統計局數據，指 11 月工業利潤按年升 4.9%，同 10 月嘅 20.1% 相比大幅放緩。"
+    }
+   ],
+   "pub": "2026-12-27T14:33-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "China factory manufacturing",
+    "Beijing skyline financial district",
+    "Chinese electronics factory"
+   ],
+   "rel": null,
+   "check": "單一來源（法國國際廣播電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227w12",
+   "sid": "261227-W12",
+   "tab": "world",
+   "title": "加勒比共同體願斡旋美古　Donald Trump稱有機會解放古巴",
+   "summary": "美軍持續喺古巴附近軍演之際，總部設喺 Georgetown 嘅加勒比共同體（CARICOM）宣布，願意喺雙方同意下充當美國同古巴之間嘅溝通橋樑，避免區內爆發軍事對抗。另一邊廂，Donald Trump 據報喺同 Fox News 記者通話時，指責古巴製造更多無人機同導彈並稱「有機會解放古巴」；而美國民主、共和兩黨議員則齊聲反對動武。",
+   "why": "",
+   "impact": "m",
+   "detail": "CARICOM 喺聲明入面警告，喺區內採取軍事行動可能會對整個加勒比地區嘅社會同經濟穩定產生負面影響，重申尊重國家主權、不干涉內政同聯合國憲章禁止使用武力等原則，呼籲唔好令古巴民眾原本嚴峻嘅處境雪上加霜。古巴國家主席 Miguel Díaz-Canel 喺社交媒體回應，話古巴唔希望、亦唔懼怕戰爭，會不惜一切代價捍衛主權。據報道，美古關係近期因為美國加強制裁同實施嚴格能源限制、限制古巴進口石油而惡化。駐 Tel Aviv 嘅 Fox News 記者 Trey Yingst 指，Donald Trump 喺約20分鐘嘅通話中表現不滿，並講出上述針對古巴嘅言論。美國國會有多名民主黨領袖同部分共和黨議員表態反對，認為美國唔應該再發動另一場戰爭。",
+   "analysis": "加勒比國家擔心戰火波及區域經濟，但美國國內跨黨派嘅反戰聲音亦令華府未必容易輕易升級行動。未來幾日美軍動向同雙方外交回應，會係判斷局勢會唔會進一步失控嘅關鍵。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883028-20261228.htm",
+     "p": "香港電台指 CARICOM 重申不干涉內政等原則，而古巴國家主席 Miguel Díaz-Canel 話唔希望亦唔懼怕戰爭。"
+    },
+    {
+     "n": "The Guardian",
+     "g": "guardian",
+     "o": 0,
+     "u": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+     "p": "The Guardian 引述 Fox News 記者通話報道，指 Donald Trump 指責古巴製造更多無人機同導彈並稱「有機會解放古巴」。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+     "p": "Al Jazeera 話喺 Donald Trump 考慮對古巴採取軍事行動之際，加勒比領袖呼籲各方克制。"
+    },
+    {
+     "n": "NPR",
+     "g": "npr",
+     "o": 0,
+     "u": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "p": "NPR 指美軍正喺古巴附近演習，並提到美國加強制裁同能源限制導致古巴石油進口受阻。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612280008.aspx",
+     "p": "中央社指多名美國民主黨國會領袖同部分共和黨議員反對動武，認為唔應該再打另一場戰爭。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612280003.aspx",
+     "p": "中央社報道，總部設喺 Georgetown 嘅 CARICOM 表態願意斡旋美古談判。"
+    },
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261227-%E7%BE%8E%E5%9C%8B%E8%B7%A8%E9%BB%A8%E6%B4%BE%E8%AD%B0%E5%93%A1%E5%8F%8D%E5%B0%8D%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%8D%E5%8F%A4%E5%B7%B4%E5%8B%95%E6%AD%A6",
+     "p": "法國國際廣播電台指 Donald Trump 持續施壓並多次揚言採取行動，引發美國跨黨派議員反對。"
+    }
+   ],
+   "pub": "2026-12-27T10:20-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261227-W12.jpg",
+    "cap": "古巴國會大廈與經典老車",
+    "by": "Fraganda",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:National-Capitol-and-classic-cars-in-Havana-Cuba-225-031-061A.jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "Havana Cuba Capitolio",
+    "Georgetown Guyana",
+    "United States military Caribbean"
+   ],
+   "rel": {
+    "d": "2026-12-26",
+    "id": "s-261226w22",
+    "title": "古巴總統強調面對美軍威脅絕不投降　美調派加油機引關注"
+   },
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261227v06",
+   "sid": "261227-V06",
+   "tab": "richmond",
+   "title": "Frenchies Island 割草　除香蒲助原生植物",
+   "summary": "喺 Richmond 偏遠嘅 Frenchies Island，當地每年會割草兩次，專門清除外來入侵嘅香蒲（cattails），等原生植物更容易生長。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "雖然偏遠小島嘅生態維護未必即時影響市區居民嘅日常生活，但控制外來物種有助保護當地原有生態。如果唔定期處理，繁殖力強嘅香蒲可能會逐步取代原生植物。",
+   "src": [
+    {
+     "n": "Richmond News",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.richmond-news.com/local-news/battling-invasive-cattails-at-remote-richmond-bc-island-13167429",
+     "p": "Richmond News 報道 Frenchies Island 每年會割兩次香蒲，協助原生植物生長。"
+    }
+   ],
+   "pub": "2026-12-27T13:30-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Frenchies Island Richmond BC",
+    "Fraser River Richmond BC cattails",
+    "Richmond BC wetland"
+   ],
+   "rel": null,
+   "check": "單一來源（Richmond News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227v07",
+   "sid": "261227-V07",
+   "tab": "richmond",
+   "title": "溫哥華警方尋失蹤 46 歲男子　籲市民目擊即打 911",
+   "summary": "溫哥華警方（VPD）呼籲公眾協助搵一名失蹤嘅 46 歲男子，佢喺 12 月 23 日約 17:00 踩住黑色 Opus 單車離開 Denman 街同 Comox 街附近寓所後就冇返過屋企。男子係白人，身高約 6 呎 1 吋至 6 呎 3 吋，最後露面時着住黑色外套、深色褲同鞋，並帶住一個黑色健身袋。",
+   "why": "如果市民見到特徵相符嘅男子，警方要求立即致電 911。",
+   "impact": "l",
+   "detail": "",
+   "analysis": "男子已經失蹤幾日，適逢冬季天氣寒冷，警方公開具體衣著同單車資料有助擴大社區留意範圍。附近居民同路過嘅市民多加留意，往往係盡快搵返失蹤人士嘅關鍵。",
+   "src": [
+    {
+     "n": "溫哥華警察",
+     "g": "vpd",
+     "o": 1,
+     "u": "https://vpd.ca/news/2026/12/27/vpd-appeals-for-help-locating-missing-46-year-old-man/",
+     "p": "溫哥華警方發布失蹤男子嘅身高、衣著同單車特徵，呼籲知情或目擊市民即打 911。"
+    }
+   ],
+   "pub": "2026-12-27T13:18-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "官方公布",
+   "single": 0
+  },
+  {
+   "id": "s-261227v08",
+   "sid": "261227-V08",
+   "tab": "richmond",
+   "title": "Richmond 九記餐廳將結業　經營 29 年難敵成本上升",
+   "summary": "喺 Richmond 經營咗 29 年嘅九記（No. 9 Restaurant）宣布會喺 2026 年聖誕節後結業。店主話由於食材同人工成本不斷上升、侵蝕利潤，最終決定關門。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "開業近三十年嘅老字號都要因為食材同人工雙重壓力而離場，可見本地食肆嘅經營環境愈嚟愈困難。往後可能會見到更多獨立經營嘅餐廳面臨同樣嘅結業抉擇。",
+   "src": [
+    {
+     "n": "Global News BC",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12207633/no-9-restaurant-closing-richmond-bc/",
+     "p": "Global News BC 指 No. 9 Restaurant 經營 29 年後，因食材及人工成本上漲影響利潤而決定結業。"
+    }
+   ],
+   "pub": "2026-12-27T11:20-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "No 9 Restaurant Richmond BC",
+    "Richmond BC restaurant"
+   ],
+   "rel": null,
+   "check": "單一來源（Global News BC）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227b02",
+   "sid": "261227-B02",
+   "tab": "bc",
+   "title": "卑詩 Comox Valley 慈善冷房故障　數百份火雞聖誕餐報銷",
+   "summary": "卑詩省 Comox Valley 嘅慈善團體 Earl Naswell Community Christmas Society 遇到步入式冷房故障，令義工準備好嘅數百份火雞聖誕晚餐變壞。報道指，事件並冇打擊團體嘅精神。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "慈善機構喺假期期間本來已經人手同資源緊絀，一次設備故障就可以令大量準備工作白費。事件亦顯示社區組織喺冷鏈同廚房設備保養方面，往往好需要穩定嘅額外支援。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/bc-news/walk-in-cooler-malfunction-spoils-bc-charitys-christmas-dinner-but-not-its-spirit-13173565",
+     "p": "加拿大通訊社報道 Comox Valley 一個慈善團體因冷房壞咗，數百份火雞聖誕餐變壞。"
+    }
+   ],
+   "pub": "2026-12-27T14:56-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261227-B02.jpg",
+    "cap": "從華盛頓山遠眺科莫谷",
+    "by": "Masterhatch",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Comox_Valley_from_Mt_Washington.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Comox Valley British Columbia",
+    "Courtenay BC"
+   ],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227c05",
+   "sid": "261227-C05",
+   "tab": "canada",
+   "title": "加國食檢局解除部分家禽隔離令　涉卑詩等三省四個場地",
+   "summary": "加拿大食品檢驗局（CFIA）撤銷咗對四個商業及非商業家禽場地嘅隔離封鎖令，涉及卑詩省、阿省同曼省。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "逐步撤銷隔離令有助減輕受影響養殖戶嘅營運壓力，不過業界仍然要保持警覺同嚴格執行場地防護。相關舉動亦反映出呢幾個場地嘅風險已經回落到局方可以放寬管制嘅水平。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-business/canadian-food-inspection-agency-lifts-some-containment-orders-on-poultry-facilities-13173606",
+     "p": "加拿大食品檢驗局撤銷咗卑詩省、阿省及曼省共四個家禽場所嘅隔離令。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/the-mix/canadian-food-inspection-agency-lifts-some-containment-orders-on-poultry-facilities-13173604",
+     "p": "報道指獲解封嘅場地同時涵蓋商業同非商業設施。"
+    }
+   ],
+   "pub": "2026-12-27T13:08-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Abbotsford BC poultry farm",
+    "Canadian Food Inspection Agency",
+    "British Columbia farm"
+   ],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227c06",
+   "sid": "261227-C06",
+   "tab": "canada",
+   "title": "加國促避免非必要赴古巴　Anand 籲美古緊張下守國際法",
+   "summary": "喺美國同古巴局勢緊張之際，Anand 話國際法必須受到尊重。當局亦敦促加拿大人避免所有非必要前往古巴嘅行程，而身處當地嘅民眾就被建議留意當地傳媒同聽從地方當局指示。",
+   "why": "而家正值冬季，打算去古巴旅遊或者有親友喺當地嘅讀者，要密切留意呢項避免非必要旅遊嘅呼籲同當地最新消息。",
+   "impact": "m",
+   "detail": "",
+   "analysis": "古巴向來係加拿大人冬季外遊熱點之一，發出避免非必要旅遊呼籲，預料會影響唔少旅客嘅出行計劃。政府強調尊重國際法嘅取態，亦反映外交上希望保持原則立場同防止局勢進一步惡化。",
+   "src": [
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12207789/cuba-us-tensions-canada-response/",
+     "p": "Global News 報道 Anand 強調美古緊張下須尊重國際法，並呼籲国民避免非必要前往古巴。"
+    }
+   ],
+   "pub": "2026-12-27T14:54-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Havana Cuba",
+    "Global Affairs Canada Ottawa",
+    "Canada passport travel advisory"
+   ],
+   "rel": null,
+   "check": "單一來源（Global News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227c07",
+   "sid": "261227-C07",
+   "tab": "canada",
+   "title": "加拿大太空人進行第四次太空漫步　執行國際太空站維修",
+   "summary": "加拿大太空人 Joshua Kutryk 喺禮拜日再次去到國際太空站外面，進行佢第四次太空漫步維修任務。佢三日前嘅平安夜先至花咗大半日修理太空站嘅冷卻系統。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "喺短短三日內再次出艙進行維修，睇得出國際太空站近期嘅系統保養工作相當繁忙，對太空人嘅體力同專業要求都好高。加拿大太空人頻密參與核心維修，亦顯示出加拿大喺國際太空站合作入面嘅重要地位。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-news/canadian-astronaut-joshua-kutryk-tackles-space-station-repairs-on-fourth-spacewalk-13173133",
+     "p": "加拿大通訊社報道 Kutryk 禮拜日喺國際太空站外執行第四次太空漫步維修。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-business/canadian-astronaut-joshua-kutryk-tackles-space-station-repairs-on-fourth-spacewalk-13173648",
+     "p": "報道提到佢三日前平安夜先啱啱花大半日維修過太空站冷卻系統。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/the-mix/canadian-astronaut-joshua-kutryk-tackles-space-station-repairs-on-fourth-spacewalk-13173645",
+     "p": "報道確認呢次係佢短時間內再次出艙進行站外工作。"
+    }
+   ],
+   "pub": "2026-12-27T14:40-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261227-C07.jpg",
+    "cap": "美國太空人在國際太空站外",
+    "by": "NASA Johnson",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Chris_Williams_during_a_spacewalk_outside_the_International_Space_Station_(iss074e040292).jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "International Space Station spacewalk",
+    "Joshua Kutryk astronaut",
+    "Canadian Space Agency"
+   ],
+   "rel": {
+    "d": "2026-12-25",
+    "id": "s-261225c01",
+    "title": "加拿大太空人禮拜日將進行第四次太空漫步"
+   },
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227t08",
+   "sid": "261227-T08",
+   "tab": "tech",
+   "title": "Google為Gemini設限　防止AI削弱密碼學安全機制",
+   "summary": "Google 宣布為旗下 Gemini 人工智能模型增設安全防護欄，防止模型削弱現有嘅密碼學安全技術。對科技公司而言，以安全為由去限制 AI 功能往往係一項充滿爭議嘅決定。",
+   "why": "",
+   "impact": "l",
+   "detail": "Google 表示正為 Gemini 模型加入安全防護，防止 AI 削弱密碼學機制。對科技企業而言，以安全為名去限制 AI 模型嘅能力，往往係一項充滿爭議同兩難嘅決定。",
+   "analysis": "AI 編程與數學推理能力突飛猛進，一旦觸及密碼學底層架構，可能對現行網絡加密體系構成難以預測嘅衝擊。Google 主動喺模型層面設下禁區，反映業界對 AI 武器化嘅戒心正與日俱增。",
+   "src": [
+    {
+     "n": "TechCrunch",
+     "g": "techcrunch",
+     "o": 0,
+     "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "p": "TechCrunch 報道 Google 為 Gemini 加入防護欄，防止模型削弱密碼學加密機制。"
+    }
+   ],
+   "pub": "2026-12-27T12:32-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261227-T08.jpg",
+    "cap": "Google 位於加州山景城的總部",
+    "by": "David Nagle",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Outside_Googleplex_in_Mountain_View,_California.jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "Google Gemini logo",
+    "Googleplex Mountain View"
+   ],
+   "rel": null,
+   "check": "單一來源（TechCrunch）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227x06",
+   "sid": "261227-X06",
+   "tab": "cyber",
+   "title": "法國AI企業Mistral證實曾遭網攻　數小時內受控已強化安全",
+   "summary": "法國人工智能初創企業 Mistral 證實，公司喺 11 月曾經遭到網絡攻擊，相關入侵活動喺幾個鐘頭之內已經受控。事發之後公司已經採取必要應對措施，進一步強化整體平台嘅保安防禦。",
+   "why": "",
+   "impact": "l",
+   "detail": "Mistral 喺周日證實呢次攻擊，但未有透露外洩資料詳情或者黑客具體身份。公司強調入侵喺短時間內被遏止，其後已即時升級防護架構。",
+   "analysis": "隨住人工智能成為全球科技焦點，頂尖 AI 研發機構嘅核心數據與模型權重正成為黑客垂涎嘅目標。今次事件反映即使係行業先鋒，喺高速擴展業務嘅同時亦面臨巨大嘅網絡安全防守壓力。",
+   "src": [
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261227-%E6%B3%95%E5%9C%8B%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BC%81%E6%A5%ADmistral%E8%AD%89%E5%AF%A6%E6%9B%BE%E9%81%AD%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A-%E5%B7%B2%E5%8A%A0%E5%BC%B7%E5%B9%B3%E5%8F%B0%E5%AE%89%E5%85%A8%E9%98%B2%E7%AF%84",
+     "p": "法廣報道 Mistral 證實 11 月曾遭網絡攻擊，入侵喺數小時內受控，公司已加強平台保安。"
+    }
+   ],
+   "pub": "2026-12-27T14:23-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Mistral AI",
+    "Paris tech startup"
+   ],
+   "rel": null,
+   "check": "單一來源（法國國際廣播電台）",
+   "single": 1,
+   "tried": 1
   }
  ],
  "history": [
@@ -6236,7 +6774,76 @@
   "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/": "2026-12-27",
   "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/": "2026-12-27",
   "https://databreaches.net/2026/12/27/rajasthan-more-than-120-government-websites-shut-over-cyber-attack-threat/": "2026-12-27",
-  "https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide/": "2026-12-27"
+  "https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide/": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883028-20261228.htm": "2026-12-27",
+  "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law": "2026-12-27",
+  "https://www.scmp.com/news/china/politics/article/3379437/anthropologist-xiang-biao-what-young-chinese-are-really-trying-escape": "2026-12-27",
+  "https://www.scmp.com/opinion/world-opinion/article/3379001/iran-war-exposes-fragility-americas-encirclement-china": "2026-12-27",
+  "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss": "2026-12-27",
+  "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss": "2026-12-27",
+  "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us": "2026-12-27",
+  "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest": "2026-12-27",
+  "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah": "2026-12-27",
+  "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford": "2026-12-27",
+  "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season": "2026-12-27",
+  "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party": "2026-12-27",
+  "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting": "2026-12-27",
+  "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss": "2026-12-27",
+  "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf": "2026-12-27",
+  "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand": "2026-12-27",
+  "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle": "2026-12-27",
+  "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says": "2026-12-27",
+  "https://www.cna.com.tw/news/aopl/202612280008.aspx": "2026-12-27",
+  "https://www.cna.com.tw/news/aopl/202612280007.aspx": "2026-12-27",
+  "https://www.cna.com.tw/news/aopl/202612280006.aspx": "2026-12-27",
+  "https://www.cna.com.tw/news/aopl/202612280004.aspx": "2026-12-27",
+  "https://www.cna.com.tw/news/aopl/202612280003.aspx": "2026-12-27",
+  "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261227-%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E7%B8%BD%E7%B5%B1%E9%81%B8%E8%88%89-%E5%AD%B8%E7%94%9F%E5%9C%98%E9%AB%94%E6%8E%A8%E8%88%89%E7%9A%84%E5%80%99%E9%81%B8%E4%BA%BA%E8%96%A9%E4%BC%8A%E5%A5%91%E5%A5%87%E9%A6%96%E8%BC%AA%E5%8B%9D%E5%87%BA": "2026-12-27",
+  "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261227-%E8%8A%AC%E8%98%AD%E8%AD%A6%E6%96%B9%E7%A2%BA%E8%AA%8D%E6%97%A5%E5%89%8D%E6%93%8A%E8%90%BD%E7%9A%84%E9%A3%9B%E8%A1%8C%E7%89%A9%E7%82%BA%E4%BF%84%E7%BE%85%E6%96%AFkh-101%E5%B7%A1%E8%88%AA%E5%B0%8E%E5%BD%88": "2026-12-27",
+  "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E8%A6%81%E8%81%9E%E5%88%86%E6%9E%90/20261227-%E5%93%88%E5%88%A9%C2%B7%E6%B3%A2%E7%89%B9%E6%96%B0%E5%8A%87%E8%81%96%E8%AA%95%E7%AF%80%E5%9C%A8%E5%85%A8%E7%90%83100%E5%80%8B%E5%9C%8B%E5%AE%B6%E5%90%8C%E6%AD%A5%E6%8E%A8%E5%87%BA%EF%BC%8C%E4%B8%AD%E5%9C%8B%E8%A7%80%E7%9C%BE%E5%8D%BB%E9%82%84%E8%A6%81%E5%86%8D%E7%AD%89%E4%B8%80%E7%AD%89": "2026-12-27",
+  "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261227-%E7%BE%8E%E5%9C%8B%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E9%99%90%E5%88%B6%E4%B8%8B-%E4%B8%AD%E5%9C%8Bai%E4%BC%81%E6%A5%AD%E5%8A%A0%E5%BF%AB%E6%8E%A1%E7%94%A8%E8%8F%AF%E7%82%BA%E8%8A%AF%E7%89%87": "2026-12-27",
+  "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261227-%E6%B3%95%E5%9C%8B%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BC%81%E6%A5%ADmistral%E8%AD%89%E5%AF%A6%E6%9B%BE%E9%81%AD%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A-%E5%B7%B2%E5%8A%A0%E5%BC%B7%E5%B9%B3%E5%8F%B0%E5%AE%89%E5%85%A8%E9%98%B2%E7%AF%84": "2026-12-27",
+  "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261227-%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%A3%E5%B8%83%E6%93%AC%E5%85%A8%E9%9D%A2%E7%A6%81%E6%AD%A2%E5%BE%9E%E7%BE%8E%E5%9C%8B%E5%90%91%E7%B4%A2%E9%A6%AC%E9%87%8C%E5%8C%AF%E6%AC%BE": "2026-12-27",
+  "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261227-%E4%B8%AD%E5%9C%8B11%E6%9C%88%E5%B7%A5%E6%A5%AD%E4%BC%81%E6%A5%AD%E5%88%A9%E6%BD%A4%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%B74-9-%E5%A2%9E%E9%80%9F%E5%A4%A7%E5%B9%85%E6%94%BE%E7%B7%A9": "2026-12-27",
+  "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261227-%E7%BE%8E%E5%9C%8B%E8%B7%A8%E9%BB%A8%E6%B4%BE%E8%AD%B0%E5%93%A1%E5%8F%8D%E5%B0%8D%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%8D%E5%8F%A4%E5%B7%B4%E5%8B%95%E6%AD%A6": "2026-12-27",
+  "https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20261227-%E6%93%81%E6%9C%89170%E5%B9%B4%E6%AD%B7%E5%8F%B2%E7%9A%84%E5%B7%B4%E9%BB%8Ebhv%E7%99%BE%E8%B2%A8%E5%95%86%E5%A0%B4%E5%91%A8%E6%97%A5%E8%B5%B7%E6%B0%B8%E4%B9%85%E9%97%9C%E9%96%89%EF%BC%8C%E5%B8%82%E6%B0%91%E5%89%8D%E4%BE%86%E5%91%8A%E5%88%A5": "2026-12-27",
+  "https://www.richmond-news.com/local-news/battling-invasive-cattails-at-remote-richmond-bc-island-13167429": "2026-12-27",
+  "https://www.vancouverisawesome.com/national-business/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him-13173647": "2026-12-27",
+  "https://www.vancouverisawesome.com/the-mix/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him-13173644": "2026-12-27",
+  "https://www.vancouverisawesome.com/bc-news/walk-in-cooler-malfunction-spoils-bc-charitys-christmas-dinner-but-not-its-spirit-13173565": "2026-12-27",
+  "https://www.vancouverisawesome.com/world-news/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election-13173076": "2026-12-27",
+  "https://www.vancouverisawesome.com/national-sports/panthers-make-life-miserable-for-new-steelers-qb-will-howard-during-ugly-16-6-victory-13173649": "2026-12-27",
+  "https://www.vancouverisawesome.com/national-news/canadian-astronaut-joshua-kutryk-tackles-space-station-repairs-on-fourth-spacewalk-13173133": "2026-12-27",
+  "https://www.vancouverisawesome.com/national-business/canadian-astronaut-joshua-kutryk-tackles-space-station-repairs-on-fourth-spacewalk-13173648": "2026-12-27",
+  "https://www.vancouverisawesome.com/the-mix/canadian-astronaut-joshua-kutryk-tackles-space-station-repairs-on-fourth-spacewalk-13173645": "2026-12-27",
+  "https://www.vancouverisawesome.com/national-business/maritime-provinces-bracing-for-more-wet-windy-weather-and-potential-power-outages-13173350": "2026-12-27",
+  "https://www.vancouverisawesome.com/the-mix/maritime-provinces-bracing-for-more-wet-windy-weather-and-potential-power-outages-13173348": "2026-12-27",
+  "https://www.vancouverisawesome.com/national-business/canadian-food-inspection-agency-lifts-some-containment-orders-on-poultry-facilities-13173606": "2026-12-27",
+  "https://www.vancouverisawesome.com/the-mix/canadian-food-inspection-agency-lifts-some-containment-orders-on-poultry-facilities-13173604": "2026-12-27",
+  "https://www.vancouverisawesome.com/the-mix/a-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-kills-at-least-21-people-13173180": "2026-12-27",
+  "https://www.vancouverisawesome.com/the-mix/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office-13173493": "2026-12-27",
+  "https://www.vancouverisawesome.com/national-sports/pwhl-rescinds-roberts-one-game-ban-for-illegal-check-to-the-head-13173495": "2026-12-27",
+  "https://dailyhive.com/vancouver/vancouver-events-december-28-january-3": "2026-12-27",
+  "https://dailyhive.com/vancouver/michael-buble-2026-christmas-milestone": "2026-12-27",
+  "https://vpd.ca/news/2026/12/27/vpd-appeals-for-help-locating-missing-46-year-old-man/": "2026-12-27",
+  "https://globalnews.ca/news/12207633/no-9-restaurant-closing-richmond-bc/": "2026-12-27",
+  "https://globalnews.ca/news/12207789/cuba-us-tensions-canada-response/": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883030-20261228.htm": "2026-12-27",
+  "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories": "2026-12-27",
+  "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/": "2026-12-27",
+  "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/": "2026-12-27",
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": "2026-12-27"
  },
  "incidents": [
   {
@@ -7122,6 +7729,19 @@
    "x": 179.9,
    "y": 38.5,
    "label": "Vodafone（London）"
+  },
+  {
+   "name": "Mistral AI",
+   "region": "歐洲",
+   "what": "11月遭網絡攻擊，入侵在數小時內受控，已採取措施加強平台防護。",
+   "u": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261227-%E6%B3%95%E5%9C%8B%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BC%81%E6%A5%ADmistral%E8%AD%89%E5%AF%A6%E6%9B%BE%E9%81%AD%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A-%E5%B7%B2%E5%8A%A0%E5%BC%B7%E5%B9%B3%E5%8F%B0%E5%AE%89%E5%85%A8%E9%98%B2%E7%AF%84",
+   "n": "法國國際廣播電台",
+   "since": "2026-12-27",
+   "last": "2026-12-27",
+   "s": "s-261227x06",
+   "x": 182.3,
+   "y": 41.1,
+   "label": "Mistral AI（Paris）"
   }
  ],
  "food": [
@@ -7684,6 +8304,30 @@
    "z": false,
    "title": "日本皇宮開放賀年活動",
    "why": "首批女性儀衛隊員將正式亮相",
+   "s": null
+  },
+  {
+   "d": "2026-12-28",
+   "t": "",
+   "z": false,
+   "title": "強風暴吹襲美國東岸14州同華盛頓",
+   "why": "暴雨強風或打亂假期後返程同交通",
+   "s": null
+  },
+  {
+   "d": "2026-12-30",
+   "t": "11:00",
+   "z": false,
+   "title": "聯儲局公布12月議息紀錄",
+   "why": "市場尋找明年加息步伐線索",
+   "s": null
+  },
+  {
+   "d": "2027-01-02",
+   "t": "",
+   "z": false,
+   "title": "特朗普簽署晶片法案限期",
+   "why": "關注法案生效及中方反制",
    "s": null
   }
  ],
@@ -8996,6 +9640,11 @@
    "t": "2026-12-27 11:00",
    "v": 166.9,
    "chg": 0
+  },
+  {
+   "t": "2026-12-27 15:10",
+   "v": 166.9,
+   "chg": 0
   }
  ],
  "hsi": [
@@ -9010,25 +9659,25 @@
  ],
  "comments": {
   "hk": "本港氣溫急降至8.8度創入冬新低，寒潮襲港之餘流感亦未見頂，市民要注意保暖同個人衛生。",
-  "world": "中東及俄烏戰局喺聖誕假後持續升溫，以軍空襲擊斃真主黨高層，烏軍亦首度以國產彈道導彈反擊俄境。",
-  "richmond": "今日大溫高潮位觸發沿岸水浸警告，海傍及碼頭受淹，另外 Delta 及市中心豪宅成交價均低於估價。",
-  "bc": "假期風暴過後全省忙於清理善後，此前多處停電同渡輪停航，出行前宜繼續留意最新交通消息。",
-  "canada": "聯邦斥最高 16 億投資 Cohere 惹質疑，總理頻密外訪成政治焦點，明年能源基建動向同樣受關注。",
+  "world": "今日國際焦點係美國對華晶片法案出現變數、內地工業盈利明顯放緩，同時塞爾維亞大選同美古關係亦有新發展。",
+  "richmond": "今日大溫焦點係 Richmond 九記將結業同溫哥華警方尋失蹤男子，亦有本地濕地除草保育消息。",
+  "bc": "省內方面，Comox Valley 一個慈善團體喺聖誕日因冷房故障，令數百份火雞聖誕餐變壞。",
+  "canada": "全國重點有古巴非必要旅遊呼籲、紐賓士域尚餘約二千人停電，同食檢局撤銷四個家禽場地隔離令。",
   "finance": "年結前夕市場氣氛審慎，投資者觀望聖誕升市與晶片政策走向。",
-  "tech": "日本氣象廳向跨國科企發牌，台積電產能利用率高企推動晶圓加價。",
-  "cyber": "英加兩國電訊巨頭相繼爆出保安事故，客戶資料面臨外洩風險。"
+  "tech": "Google為Gemini增設防護機制防止破壞密碼學，顯示AI安全監管延伸至核心加密技術。",
+  "cyber": "法國Mistral證實曾遭網攻但數小時內受控，凸顯新興AI企業正面臨嚴峻保安考驗。"
  },
  "cache": {
   "wx": {
    "now": {
-    "t": 7,
+    "t": 8,
     "f": 4,
-    "h": 88,
-    "w": 13,
-    "g": 40,
+    "h": 84,
+    "w": 14,
+    "g": 32,
     "i": "☁️",
     "s": "多雲",
-    "at": "11:15"
+    "at": "15:15"
    },
    "days": [
     {
@@ -9043,11 +9692,11 @@
     },
     {
      "d": "2026-12-28",
-     "i": "🌦️",
-     "s": "毛毛雨",
+     "i": "🌧️",
+     "s": "密毛毛雨",
      "hi": 8,
      "lo": 5,
-     "p": 70,
+     "p": 58,
      "sr": "09:07",
      "ss": "17:21"
     },
@@ -9056,8 +9705,8 @@
      "i": "🌦️",
      "s": "毛毛雨",
      "hi": 8,
-     "lo": 4,
-     "p": 79,
+     "lo": 3,
+     "p": 71,
      "sr": "09:07",
      "ss": "17:22"
     },
@@ -9067,7 +9716,7 @@
      "s": "細雨",
      "hi": 8,
      "lo": 4,
-     "p": 77,
+     "p": 74,
      "sr": "09:07",
      "ss": "17:23"
     },
@@ -9077,7 +9726,7 @@
      "s": "密毛毛雨",
      "hi": 8,
      "lo": 2,
-     "p": 68,
+     "p": 61,
      "sr": "09:07",
      "ss": "17:24"
     },
@@ -9087,7 +9736,7 @@
      "s": "有雪",
      "hi": 5,
      "lo": 0,
-     "p": 40,
+     "p": 31,
      "sr": "09:07",
      "ss": "17:25"
     },
@@ -9107,7 +9756,7 @@
      "s": "細雨",
      "hi": 6,
      "lo": 3,
-     "p": 69,
+     "p": 70,
      "sr": "09:06",
      "ss": "17:27"
     },
@@ -9137,7 +9786,7 @@
      "s": "多雲",
      "hi": 6,
      "lo": 0,
-     "p": 48,
+     "p": 52,
      "sr": "09:06",
      "ss": "17:30"
     },
@@ -9147,7 +9796,7 @@
      "s": "天晴",
      "hi": 4,
      "lo": -1,
-     "p": 44,
+     "p": 42,
      "sr": "09:06",
      "ss": "17:32"
     },
@@ -9157,7 +9806,7 @@
      "s": "大致天晴",
      "hi": 3,
      "lo": -2,
-     "p": 27,
+     "p": 29,
      "sr": "09:05",
      "ss": "17:33"
     },
@@ -9167,7 +9816,7 @@
      "s": "多雲",
      "hi": 3,
      "lo": -3,
-     "p": 36,
+     "p": 35,
      "sr": "09:05",
      "ss": "17:34"
     }
@@ -9182,9 +9831,9 @@
   ],
   "hk": {
    "t": 13,
-   "h": 45,
+   "h": 47,
    "i": "🌤️",
-   "at": "2026-12-28 02:00",
+   "at": "2026-12-28 06:00",
    "sr": "07:01",
    "ss": "17:48",
    "warn": [
@@ -9200,7 +9849,7 @@
      "i": "❄️",
      "hi": 17,
      "lo": 11,
-     "s": "早上寒冷。初時非常乾燥。漸轉多雲。日間部分時間有陽光",
+     "s": "早上寒冷。初時非常乾燥。大致多雲。日間部分時間有陽光",
      "p": "低"
     },
     {
@@ -10236,8 +10885,8 @@
     49303.161768484984
    ],
    [
-    "2026-12-27 11:17",
-    50233.393937568544
+    "2026-12-27 15:19",
+    49869.68510596358
    ]
   ],
   "boc": [
@@ -13440,7 +14089,7 @@
   ]
  ],
  "built": {
-  "data": "2026-12-27T11:00-07:00",
-  "full": "2026-12-27T11:00-07:00"
+  "data": "2026-12-27T15:10-07:00",
+  "full": "2026-12-27T15:10-07:00"
  }
 }

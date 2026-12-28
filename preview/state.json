@@ -2164,6 +2164,607 @@
    "check": "單一來源（法國國際廣播電台）",
    "single": 1,
    "tried": 1
+  },
+  {
+   "id": "s-261227h07",
+   "sid": "261227-H07",
+   "tab": "hk",
+   "title": "留學中介被揭偽造錄取通知書　城大表明取消代交申請資格",
+   "summary": "消委會指近年接獲多宗教育中介服務投訴，有大學發現不良中介改為偽造錄取通知書。城大強調無委託中介招生，若發現申請人由中介代交申請將會被取消資格。",
+   "why": "",
+   "impact": "m",
+   "detail": "消委會由2023年至今年11月接獲73宗升學中介投訴，涉及金額逾709萬港元，最高一宗達90萬港元。有大學表示不良中介因應校方加強查核，改為偽造仿真度高嘅錄取通知書。城大澄清無委託任何中介，並表明所有申請人必須經官方網站提交。教育局亦重申不存在內部推薦或保證取錄途徑。",
+   "analysis": "留學中介手法層出不窮，學生報讀海外或本地院校時應透過官方途徑，以免墮入陷阱兼金錢受損。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883050-20261228.htm",
+     "p": "消委會由2023年至今年11月錄得73宗升學中介投訴，有大學指不良中介轉為偽造錄取通知書。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883047-20261228.htm",
+     "p": "城大強調無授權中介招生，若由中介代交申請將被取消資格。"
+    }
+   ],
+   "pub": "2026-12-27T18:14-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "City University of Hong Kong",
+    "Hong Kong University"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227h08",
+   "sid": "261227-H08",
+   "tab": "hk",
+   "title": "白居二2025發出批准信　約八成申請者參加青年計劃",
+   "summary": "房委會今日向白表居屋第二市場計劃2025成功申請者發出批准信及確認書。",
+   "why": "",
+   "impact": "m",
+   "detail": "所有申請中大約八成選擇參與青年計劃。成功申請者會獲發批准信及兩封確認書，可在發出日期起計六星期內遞交以申領購買資格證明書。",
+   "analysis": "白居二加碼有助推動青年置業階梯，但實際能否上車仍取決於二手居屋市場嘅供應與樓價走勢。",
+   "src": [
+    {
+     "n": "香港政府新聞公報",
+     "g": "infogov",
+     "o": 1,
+     "u": "https://www.info.gov.hk/gia/general/202612/28/P2026122400457.htm",
+     "p": "房委會今日向白居二2025成功申請者發出批准信及確認書，約八成申請者選擇青年計劃。"
+    }
+   ],
+   "pub": "2026-12-27T18:30-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261227-H08.jpg",
+    "cap": "香港房屋委員會展覽中心",
+    "by": "Tksteven",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Housing_Authority_Exhibition_Centre_06.JPG",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Hong Kong Housing Authority",
+    "Public housing estate Hong Kong"
+   ],
+   "rel": null,
+   "check": "官方公布",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261227h09",
+   "sid": "261227-H09",
+   "tab": "hk",
+   "title": "高才通名單年度更新公布　明年生效納入部分內地名校",
+   "summary": "政府今日公布高端人才通行證計劃經年度更新嘅合資格大學綜合名單，將於2027年1月1日生效。落實將與香港建立高層次合作平台嘅內地省市頂尖大學適度納入名單。",
+   "why": "",
+   "impact": "m",
+   "detail": "高才通計劃旨在吸引三類人才，包括全年收入達250萬港元或以上嘅A類人士，以及持有合資格大學學士學位嘅B類同C類人士。現時綜合名單涵蓋多個世界大學排行榜百強，今次更新更配合行政長官施政報告，將與香港建立高層次合作平台嘅內地頂尖大學納入其中。",
+   "analysis": "高才通名單持續擴闊至內地合作院校，預料將吸引更多內地高學歷人才申請來港。",
+   "src": [
+    {
+     "n": "香港政府新聞公報",
+     "g": "infogov",
+     "o": 1,
+     "u": "https://www.info.gov.hk/gia/general/202612/28/P2026122400235.htm",
+     "p": "高才通計劃更新合資格大學綜合名單，將於2027年1月1日起正式生效。"
+    }
+   ],
+   "pub": "2026-12-27T18:00-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Hong Kong Government Headquarters",
+    "Immigration Department Hong Kong"
+   ],
+   "rel": null,
+   "check": "官方公布",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261227w13",
+   "sid": "261227-W13",
+   "tab": "world",
+   "title": "特朗普改口拒簽晶片管制法案　稱會讓其自動生效",
+   "summary": "美國總統特朗普喺社交平台發文，改口表明唔會簽署日前獲眾議院全票通過嘅先進人工智能晶片出口管制法案。不過佢指出法案會自動生效，毋須總統簽署。",
+   "why": "",
+   "impact": "m",
+   "detail": "美國國會眾議院早前全票通過晶片出口管制法案。特朗普發文批評法案具敵意且具侮辱性，會損害美中關係及對美國農民造成傷害。根據美國法律，若總統喺收到法案後不包括星期日嘅10日內既唔簽署亦唔否決，法案將喺冇總統簽署下自動成為法律，預計於2027年1月2日生效。",
+   "analysis": "特朗普對華晶片政策態度反覆，雖然拒絕親自簽署以示不滿，但最終仍讓法案自動生效，顯示內部政治角力嘅妥協。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883042-20261228.htm",
+     "p": "特朗普指不會簽署先進AI晶片出口管制法案，但會容許法案自動生效。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+     "p": "特朗普指法案會損害美中關係。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612280012.aspx",
+     "p": "法案預計於2027年1月2日生效。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612280009.aspx",
+     "p": "特朗普稱法案會對美國農民帶來空前傷害。"
+    }
+   ],
+   "pub": "2026-12-27T15:12-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Donald Trump",
+    "White House Washington DC"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261227w14",
+   "sid": "261227-W14",
+   "tab": "world",
+   "title": "化學教授代表學生運動　宣布勝出塞爾維亞總統選舉",
+   "summary": "塞爾維亞總統選舉由學生主導嘅運動所推舉嘅貝爾格勒大學化學教授薩伊契奇宣布勝出。佢承諾會致力改變國家嘅價值觀。",
+   "why": "",
+   "impact": "l",
+   "detail": "今次塞爾維亞總統選舉共有3名候選人參與，包括薩伊契奇、塞爾維亞社會黨主席達契奇及塞爾維亞力量運動領導人卡里奇。代表學生運動嘅薩伊契奇最終宣告勝出，並矢言要帶來國家價值觀嘅改變。",
+   "analysis": "學生運動推舉嘅候選人勝出，反映當地政壇或會出現新氣象，受到外界關注。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883032-20261228.htm",
+     "p": "公民團體宣布貝爾格勒大學教授薩伊契奇勝出塞爾維亞總統選舉。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+     "p": "學生主導運動推舉嘅薩伊契奇宣告當選。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612280024.aspx",
+     "p": "化學教授薩伊契奇承諾會改變國家價值觀。"
+    }
+   ],
+   "pub": "2026-12-27T15:12-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Belgrade University",
+    "Serbia flag"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261227w15",
+   "sid": "261227-W15",
+   "tab": "world",
+   "title": "伊朗稱核活動比以前更強大　美伊開戰將近十個月",
+   "summary": "美國主導對伊朗嘅戰爭持續將近十個月。伊朗原子能組織主席表示，儘管遭到攻擊，國內核活動仍持續進行，並形容比以前更強大。",
+   "why": "",
+   "impact": "m",
+   "detail": "美國今年2月以阻止伊朗擁有核武為由開戰，衝突至今仍然未落幕。伊朗原子能組織主席今日公開表示，面對攻擊核活動未有中斷，反而比以往更具規模。",
+   "analysis": "美伊衝突持續多月未平息，伊朗官方高調表態顯示其核計劃未有因打擊而屈服，中東局勢依舊緊張。",
+   "src": [
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612280021.aspx",
+     "p": "伊朗原子能組織主席指核活動在戰爭中持續且比以前更強大。"
+    }
+   ],
+   "pub": "2026-12-27T18:10-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Iran Atomic Energy Organization",
+    "Tehran"
+   ],
+   "rel": null,
+   "check": "單一來源（中央社）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227w16",
+   "sid": "261227-W16",
+   "tab": "world",
+   "title": "特朗普稱聯準會是美國頭號敵人　敦促聯儲局調降利率",
+   "summary": "美國總統特朗普在社群平台發文，直指美國聯邦準備理事會係美國最危險嘅敵人，更甚於中俄等國家，並再次施壓要求聯儲局調降利率。",
+   "why": "",
+   "impact": "m",
+   "detail": "美國總統特朗普透過社群帳號發表言論，將美國中央銀行聯儲局形容為頭號危險敵人，超越中俄等國，同時再度公開催促聯儲局盡快減息。",
+   "analysis": "總統公開抨擊獨立嘅中央銀行，反映白宮與貨幣政策制定機構之間嘅摩擦持續白熱化。",
+   "src": [
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612280019.aspx",
+     "p": "特朗普在社群平台稱聯準會是美國頭號敵人，並敦促調降利率。"
+    }
+   ],
+   "pub": "2026-12-27T18:06-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261227-W16.jpg",
+    "cap": "聯儲局總部大樓工程",
+    "by": "G. Edward Johnson",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2026_construction_Eccles_Federal_Reserve_Building_Washington_DC_2026-06-08_13-38-48_1.jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "Federal Reserve Building Washington DC",
+    "Donald Trump"
+   ],
+   "rel": null,
+   "check": "單一來源（中央社）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227b03",
+   "sid": "261227-B03",
+   "tab": "bc",
+   "title": "Haida Gwaii 地標 Balance Rock　風暴強風下倒塌",
+   "summary": "週末風暴同強風吹襲卑詩省海岸期間，Haida Gwaii 社區 Skidegate 嘅著名地標 Balance Rock 終告倒塌。當地居民表示，呢塊原本以完美平衡聞名嘅巨石喺惡劣天氣下塌下。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "呢塊天然平衡巨石一直係當地極具代表性嘅自然景觀，今次喺風暴期間倒塌令唔少居民同旅客感到可惜。事件亦再次顯示冬季強風同沿岸風暴對卑詩沿海地貌嘅衝擊。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/bc-news/balance-rock-a-beloved-haida-gwaii-landmark-topples-amid-bc-storm-13173768",
+     "p": "Skidegate 居民指卑詩海岸週末刮起強風暴雨，Haida Gwaii 地標 Balance Rock 已經倒塌。"
+    }
+   ],
+   "pub": "2026-12-27T17:03-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261227-B03.jpg",
+    "cap": "海達蓋伊斯基德蓋特海濱",
+    "by": "Karen Neoh",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Skidegate-Waterfront2.jpg",
+    "w": 640,
+    "h": 429
+   },
+   "q": [
+    "Balance Rock Haida Gwaii",
+    "Skidegate Haida Gwaii"
+   ],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227c08",
+   "sid": "261227-C08",
+   "tab": "canada",
+   "title": "前駐聯合國大使 Bob Rae 促渥京　加強反對美國干預古巴",
+   "summary": "加拿大前駐聯合國大使 Bob Rae 表示，總理 Mark Carney 政府應該同盟友合作，說服美國結束對古巴嘅封鎖，並避免採取軍事干預行動。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "Bob Rae 嘅公開發言，反映外交界有人希望聯邦政府喺古巴問題上採取更鮮明立場，亦突顯加拿大喺對美關係同外交立場之間點樣取得平衡。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-news/bob-rae-urges-ottawa-to-take-stronger-stance-against-us-intervention-in-cuba-13173725",
+     "p": "前駐聯合國大使 Bob Rae 呼籲 Mark Carney 政府聯同盟友，促使美國停止封鎖同軍事干預古巴。"
+    }
+   ],
+   "pub": "2026-12-27T17:25-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261227-C08.jpg",
+    "cap": "國會山莊建築群",
+    "by": "Louie Luo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parliament_Hill_Ottawa_by_Louie_Luo.jpg",
+    "w": 640,
+    "h": 432
+   },
+   "q": [
+    "Bob Rae",
+    "Parliament Hill Ottawa"
+   ],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227c09",
+   "sid": "261227-C09",
+   "tab": "canada",
+   "title": "亞省 Strathmore 籲遠離臨時水管　雪地電單車撞擊後仍有人闖封鎖區",
+   "summary": "Alberta 城鎮 Strathmore 發出警告，呼籲公眾遠離當地一條臨時輸水管，事因該水管喺聖誕日被雪地電單車撞擊。鎮政府喺 Facebook 帖文指出，週六仍有幾個人進入已圍封嘅區域。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "臨時輸水管道一旦受損，可能影響當地供水甚至構成安全風險，當局因此急需阻止民眾靠近。事件亦反映節日期間戶外活動增加，圍封設施嘅現場安全管理仍需加強。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-business/alberta-town-warns-public-to-stay-away-from-water-line-after-snowmobiles-hit-it-13173803",
+     "p": "Strathmore 鎮政府指臨時水管聖誕日遭雪地電單車撞到，週六仍有人闖入圍封範圍，呼籲公眾遠離。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/the-mix/alberta-town-warns-public-to-stay-away-from-water-line-after-snowmobiles-hit-it-13173801",
+     "p": "同一報道重申 Strathmore 鎮政府喺社交平台發出嘅臨時水管安全警告。"
+    }
+   ],
+   "pub": "2026-12-27T18:04-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261227-C09.jpg",
+    "cap": "亞伯達省斯特拉斯莫爾的穀倉",
+    "by": "Provincial Archives of Alberta",
+    "lic": "No restrictions",
+    "page": "https://commons.wikimedia.org/wiki/File:Alberta_Wheat_Pool_grain_elevators_in_Strathmore,_Alberta.jpg",
+    "w": 640,
+    "h": 637
+   },
+   "q": [
+    "Strathmore Alberta",
+    "Water pipeline"
+   ],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227f05",
+   "sid": "261227-F05",
+   "tab": "finance",
+   "title": "日央行意見摘要：有委員指日圓波動或推高物價　早前加息並暗示或再加",
+   "summary": "日本央行公布 12 月貨幣政策會議嘅意見摘要，委員討論過日圓貶值對通脹嘅影響。有委員話日圓匯率波動係影響日本國內物價最重要嘅因素之一，亦有人指匯率波動可能令物價進一步偏向上行。央行喺今個月 18 日已經加息 0.25 厘至 1.5 厘，係 31 年嚟最高水平。",
+   "why": "",
+   "impact": "m",
+   "detail": "一位委員喺摘要入面提到，隨住匯率波動對物價嘅影響愈來愈大，物價可能會進一步偏向上行。另一名委員就指，日圓一直受到美國同歐洲加息帶嚟嘅下行壓力。日本央行今個月 18 日結束兩日會議之後決定加息 0.25 厘，並暗示未來可能進一步加息去應對日益加劇嘅通脹壓力。",
+   "analysis": "雖然呢份只係 12 月會議嘅意見摘要，但反映日本央行內部已經高度警惕輸入性通脹嘅風險。只要日圓持續受壓或者物價表現強勁，市場對日本未來再加息嘅預期恐怕唔會咁快降溫。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883049-20261228.htm",
+     "p": "香港電台報道日本央行公布 12 月會議意見摘要，委員關注日圓波動對通脹嘅影響，並重申加息至 1.5 厘後可能進一步收緊政策。"
+    }
+   ],
+   "pub": "2026-12-27T18:37-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Bank of Japan head office Tokyo",
+    "Japanese yen banknotes",
+    "Tokyo financial district"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227f06",
+   "sid": "261227-F06",
+   "tab": "finance",
+   "title": "日本11月工業產出按月僅升0.2%　大幅低過市場預期",
+   "summary": "日本政府公布最新數據，11 月工業產出按月只係增長 0.2%，遠低過市場預期嘅 1.2%。不過官方調查顯示，當地製造商對未來兩個月嘅生產前景相對樂觀，預計會明顯回升。",
+   "why": "",
+   "impact": "l",
+   "detail": "根據日本經濟產業省對製造商做嘅調查，經季節性因素調整之後，業界預計 12 月工業生產會增長 2.4%。去到明年 1 月，製造商更預測工業生產會急升 13.6%。",
+   "analysis": "11 月表現唔及預期，顯示日本製造業短期內嘅復蘇力度仲係比較弱。雖然業界對明年初嘅預測好進取，但呢類展望成日受訂單同外圍需求波動影響，實際表現仲有待觀察。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883044-20261228.htm",
+     "p": "香港電台引述日本政府數據指 11 月工業產出按月升 0.2% 遜預期，但製造商料 12 月同明年 1 月產出反彈。"
+    }
+   ],
+   "pub": "2026-12-27T18:23-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261227-F06.jpg",
+    "cap": "經濟產業省主樓",
+    "by": "Maryland GovPics",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Economy,_Trade_and_Industry_(54475902003).jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "Ministry of Economy Trade and Industry Japan",
+    "Japanese factory manufacturing",
+    "Tokyo industrial port"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227f07",
+   "sid": "261227-F07",
+   "tab": "finance",
+   "title": "香港聖誕長周末二手成交偏軟　代理料假期後交投回升",
+   "summary": "香港地產代理話，受市民外遊同氣溫急降影響，剛過去嘅聖誕長周末十大二手屋苑成交繼續喺低位徘徊。中原同美聯分別錄得 5 宗同約 6 宗長周末成交，整體交投偏靜。",
+   "why": "",
+   "impact": "l",
+   "detail": "中原表示，剛過去嘅星期六、日十大屋苑錄得 5 宗成交，按星期無升跌，3 日假期總共亦係 5 宗。美聯物業就指，上周末維持約 5 宗成交，長周末就錄得約 6 宗。兩間代理行都預計，聖誕新年假期過後，買家憧憬明年首季樓市出現小陽春並出動搵盤，或會帶動下個月整體一二手交投回升。",
+   "analysis": "節日假期加埋凍天，向來都係香港二手樓市嘅傳統淡季，單靠一個長周末好難反映真實樓價走勢。真正嘅試金石會係下個月假期完結之後，睇下買家嘅信心同購買力能唔能夠轉化成實際成交。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883034-20261228.htm",
+     "p": "香港電台報道中原同美聯數據顯示聖誕長周末十大二手屋苑僅錄 5 至 6 宗成交，兩行均料節後交投或回暖。"
+    }
+   ],
+   "pub": "2026-12-27T16:28-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261227-F07.jpg",
+    "cap": "太古城鳥瞰圖",
+    "by": "Baycrest",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Taikoo_Shing_2008.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Hong Kong residential buildings",
+    "Taikoo Shing Hong Kong",
+    "Sha Tin residential estate Hong Kong"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261227t09",
+   "sid": "261227-T09",
+   "tab": "tech",
+   "title": "Trump話唔會簽AI晶片出口管制法案　但准自動生效",
+   "summary": "美國總統 Donald Trump 最新表態，話唔會簽署收緊 AI 晶片出口管制嘅法案，指法案會損害中美關係。不過佢亦表明唔會阻攔，即係會容許法案喺 10 日期限過後冇佢簽名嘅情況下自動成為法律。",
+   "why": "",
+   "impact": "m",
+   "detail": "CNBC 報道指，如果 Donald Trump 喺收到法案之後 10 日內既唔簽署又唔否決，法案就會自動生效。TechCrunch 亦引述報道指，一封代表 Donald Trump 嘅訊息曾警告國會共和黨議員，新嘅晶片出口管制會令台灣受襲變得「無可避免」，甚至字面上可能演變成第三次世界大戰。",
+   "analysis": "唔簽但又唔否決，喺政治操作上既可以顯示對法案有保留，又唔使親自同國會喺國家安全議題上正面衝突。對全球科技供應鏈同晶片業嚟講，只要法案最終自動生效，出口限制嘅不確定性將會變成既定規則。",
+   "src": [
+    {
+     "n": "BBC",
+     "g": "bbc",
+     "o": 0,
+     "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "p": "BBC 報道 Donald Trump 話新法案損害中美關係而唔會簽署，但會讓佢喺冇簽名嘅情況下推進。"
+    },
+    {
+     "n": "CNBC",
+     "g": "cnbc",
+     "o": 0,
+     "u": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+     "p": "CNBC 指出若 Donald Trump 收法案後 10 日內唔簽亦唔否決，法案會自動成為法律。"
+    },
+    {
+     "n": "TechCrunch",
+     "g": "techcrunch",
+     "o": 0,
+     "u": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "p": "TechCrunch 報道代表 Donald Trump 嘅訊息曾警告共和黨議員，新出口管制會令台灣受襲難以避免並可能引發第三次世界大戰。"
+    }
+   ],
+   "pub": "2026-12-27T15:15-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261227-T09.jpg",
+    "cap": "白宮南面外觀",
+    "by": "This image or media was taken or created by Matt H. Wade . T",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:WhiteHouseSouthFacade.JPG",
+    "w": 640,
+    "h": 474
+   },
+   "q": [
+    "White House Washington DC",
+    "Donald Trump",
+    "United States Capitol"
+   ],
+   "rel": {
+    "d": "2026-12-26",
+    "id": "s-261226t01",
+    "title": "特朗普改口稱將簽署晶片出口法案　Blackwell禁售華H200設限"
+   },
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261227t10",
+   "sid": "261227-T10",
+   "tab": "tech",
+   "title": "韓國「全民AI」頻答錯常識題　三大電訊科技商急補救",
+   "summary": "韓國政府嘅「全民 AI」（모두의 AI）服務喺 12 月 15 日推出後，接連出現答錯常識題嘅個案，例如建議用戶行路去 50 米外洗車，同埋答 9.11 大過 9.9。韓國科學技術信息通信部話，SKT、KT 同 Kakao 三個聯合體正補救，並追加訓練 102 組同類問答。",
+   "why": "",
+   "impact": "l",
+   "detail": "「全民 AI」由三個聯合體各自提供服務，包括 SKT 可代打電話嘅 A. All、Kakao 可搜尋公共交通路線嘅 Toktok Doctor，同埋 KT 連接房地產、金融、教育、福利同公共行政等 7 大生活範疇專門 AI 嘅 IeumCube。服務頭 3 日平均每日有 203.3 萬人使用，下載量達 120 萬次。不過有用戶發現 AI 未能準確掌握提問語境，例如忽略要把車送去洗嘅前提而建議步行。三個聯合體除咗追加訓練，亦要求 AI 作答前重新核對提問條件。",
+   "analysis": "呢件事亦反映 AI 真正走入公共服務之前，除咗鬥功能多，基礎邏輯核對同穩定性同樣關鍵。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/28/korea-everyones-ai-errors/ai/?utm_source=rss&utm_medium=rss&utm_campaign=korea-everyones-ai-errors",
+     "p": "unwire.hk 報道韓國「全民 AI」上線後答錯洗車距離同小數大小問題，政府指 SKT、KT 同 Kakao 已追加訓練 102 組問答改善。"
+    }
+   ],
+   "pub": "2026-12-27T18:03-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Seoul skyline South Korea",
+    "SK Telecom headquarters Seoul",
+    "Kakao headquarters"
+   ],
+   "rel": null,
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
   }
  ],
  "history": [
@@ -6843,7 +7444,82 @@
   "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories": "2026-12-27",
   "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/": "2026-12-27",
   "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/": "2026-12-27",
-  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": "2026-12-27"
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883058-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883057-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883054-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883050-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883047-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883041-20261228.htm": "2026-12-27",
+  "https://www.info.gov.hk/gia/general/202612/28/P2026122800173.htm": "2026-12-27",
+  "https://www.info.gov.hk/gia/general/202612/28/P2026122400457.htm": "2026-12-27",
+  "https://www.info.gov.hk/gia/general/202612/28/P2026122400235.htm": "2026-12-27",
+  "https://www.info.gov.hk/gia/general/202612/28/P2026122700674.htm": "2026-12-27",
+  "https://hongkongfp.com/2026/12/28/penny-for-your-future-why-young-hongkongers-are-seeking-answers-in-fortune-telling/": "2026-12-27",
+  "https://www.scmp.com/news/hong-kong/society/article/3379443/choi-murder-trial-scams-and-space-first-who-and-what-shaped-hong-kong-2026": "2026-12-27",
+  "https://www.scmp.com/opinion/hong-kong-opinion/article/3379159/hong-kong-must-fix-its-culture-complacency-cheating-and-cutting-corners": "2026-12-27",
+  "https://www.scmp.com/business/article/3379455/hong-kong-offices-certified-digital-connectivity-command-49-rental-premium-colliers": "2026-12-27",
+  "https://www.scmp.com/news/hong-kong/education/article/3378999/hong-kong-student-enrolment-harvard-jumps-23-despite-us-visa-crackdown": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883046-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883042-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883053-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883032-20261228.htm": "2026-12-27",
+  "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss": "2026-12-27",
+  "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss": "2026-12-27",
+  "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad?at_medium=RSS&at_campaign=rss": "2026-12-27",
+  "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia": "2026-12-27",
+  "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights": "2026-12-27",
+  "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather": "2026-12-27",
+  "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts": "2026-12-27",
+  "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal": "2026-12-27",
+  "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor": "2026-12-27",
+  "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail": "2026-12-27",
+  "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss": "2026-12-27",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss": "2026-12-27",
+  "https://www.cna.com.tw/news/aopl/202612280024.aspx": "2026-12-27",
+  "https://www.cna.com.tw/news/aipl/202612280023.aspx": "2026-12-27",
+  "https://www.cna.com.tw/news/aopl/202612280021.aspx": "2026-12-27",
+  "https://www.cna.com.tw/news/aopl/202612280019.aspx": "2026-12-27",
+  "https://www.cna.com.tw/news/aopl/202612280012.aspx": "2026-12-27",
+  "https://www.cna.com.tw/news/aopl/202612280009.aspx": "2026-12-27",
+  "https://www.vancouverisawesome.com/national-sports/mcdavid-scores-in-ot-oilers-beat-blue-jackets-4-3-for-fourth-straight-win-13173818": "2026-12-27",
+  "https://www.vancouverisawesome.com/national-sports/sweden-rebounds-from-opening-loss-to-beat-slovakia-5-2-in-world-junior-hockey-13173805": "2026-12-27",
+  "https://www.vancouverisawesome.com/world-news/japan-executes-2-death-row-inmates-including-2016-care-home-killer-13173811": "2026-12-27",
+  "https://www.vancouverisawesome.com/national-business/alberta-town-warns-public-to-stay-away-from-water-line-after-snowmobiles-hit-it-13173803": "2026-12-27",
+  "https://www.vancouverisawesome.com/the-mix/alberta-town-warns-public-to-stay-away-from-water-line-after-snowmobiles-hit-it-13173801": "2026-12-27",
+  "https://www.vancouverisawesome.com/national-sports/you-dont-quit-malhotras-meteoric-rise-continuing-with-canada-at-world-juniors-13173753": "2026-12-27",
+  "https://www.vancouverisawesome.com/national-news/bob-rae-urges-ottawa-to-take-stronger-stance-against-us-intervention-in-cuba-13173725": "2026-12-27",
+  "https://www.vancouverisawesome.com/bc-news/balance-rock-a-beloved-haida-gwaii-landmark-topples-amid-bc-storm-13173768": "2026-12-27",
+  "https://www.vancouverisawesome.com/national-sports/habs-forwards-larkin-slafkovsky-out-4-6-weeks-with-lower-body-injuries-13173422": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883056-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883055-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883049-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883052-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883044-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883051-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883045-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883043-20261228.htm": "2026-12-27",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883034-20261228.htm": "2026-12-27",
+  "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss": "2026-12-27",
+  "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss": "2026-12-27",
+  "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html": "2026-12-27",
+  "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html": "2026-12-27",
+  "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html": "2026-12-27",
+  "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html": "2026-12-27",
+  "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories": "2026-12-27",
+  "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories": "2026-12-27",
+  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": "2026-12-27",
+  "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss": "2026-12-27",
+  "https://unwire.hk/2026/12/28/korea-everyones-ai-errors/ai/?utm_source=rss&utm_medium=rss&utm_campaign=korea-everyones-ai-errors": "2026-12-27"
  },
  "incidents": [
   {
@@ -9645,6 +10321,11 @@
    "t": "2026-12-27 15:10",
    "v": 166.9,
    "chg": 0
+  },
+  {
+   "t": "2026-12-27 19:09",
+   "v": 166.9,
+   "chg": 0
   }
  ],
  "hsi": [
@@ -9658,26 +10339,26 @@
   }
  ],
  "comments": {
-  "hk": "本港氣溫急降至8.8度創入冬新低，寒潮襲港之餘流感亦未見頂，市民要注意保暖同個人衛生。",
-  "world": "今日國際焦點係美國對華晶片法案出現變數、內地工業盈利明顯放緩，同時塞爾維亞大選同美古關係亦有新發展。",
-  "richmond": "今日大溫焦點係 Richmond 九記將結業同溫哥華警方尋失蹤男子，亦有本地濕地除草保育消息。",
-  "bc": "省內方面，Comox Valley 一個慈善團體喺聖誕日因冷房故障，令數百份火雞聖誕餐變壞。",
-  "canada": "全國重點有古巴非必要旅遊呼籲、紐賓士域尚餘約二千人停電，同食檢局撤銷四個家禽場地隔離令。",
-  "finance": "年結前夕市場氣氛審慎，投資者觀望聖誕升市與晶片政策走向。",
-  "tech": "Google為Gemini增設防護機制防止破壞密碼學，顯示AI安全監管延伸至核心加密技術。",
-  "cyber": "法國Mistral證實曾遭網攻但數小時內受控，凸顯新興AI企業正面臨嚴峻保安考驗。"
+  "hk": "寒潮過後天文台取消霜凍警告，白居二2025正式發信，市民需慎防留學中介騙局。",
+  "world": "特朗普拒簽晶片法案但任其自動生效，塞爾維亞總統由化學教授勝出。",
+  "richmond": "溫哥華今日發出沿岸水浸警告，高潮位淹過碼頭海傍，市民前往海邊應加倍留意安全。",
+  "bc": "卑詩繼續清理風暴善後之際，Haida Gwaii 著名天然地標 Balance Rock 證實喺強風暴雨下倒塌。",
+  "canada": "加拿大前駐聯合國大使 Bob Rae 促請聯邦政府加強表態，聯同盟友反對美國封鎖同軍事干預古巴。",
+  "finance": "日央行意見摘要同偏軟工業數據反映日本政策兩難，香港長周末二手樓交投繼續受節日影響偏靜。",
+  "tech": "AI 晶片出口法案出現轉折但仍料自動生效，同時韓國全民 AI 答錯常識題提醒業界邏輯核對仲唔夠穩。",
+  "cyber": "呢轉未有新嘅具名機構受襲，但 BBC 中文引述專家警告，未來或會出現針對金融機構嘅第二波攻勢。"
  },
  "cache": {
   "wx": {
    "now": {
-    "t": 8,
-    "f": 4,
-    "h": 84,
-    "w": 14,
-    "g": 32,
+    "t": 6,
+    "f": 2,
+    "h": 82,
+    "w": 16,
+    "g": 33,
     "i": "☁️",
     "s": "多雲",
-    "at": "15:15"
+    "at": "19:15"
    },
    "days": [
     {
@@ -9692,30 +10373,30 @@
     },
     {
      "d": "2026-12-28",
-     "i": "🌧️",
-     "s": "密毛毛雨",
-     "hi": 8,
+     "i": "🌦️",
+     "s": "毛毛雨",
+     "hi": 9,
      "lo": 5,
-     "p": 58,
+     "p": 60,
      "sr": "09:07",
      "ss": "17:21"
     },
     {
      "d": "2026-12-29",
      "i": "🌦️",
-     "s": "毛毛雨",
+     "s": "細雨",
      "hi": 8,
-     "lo": 3,
+     "lo": 5,
      "p": 71,
      "sr": "09:07",
      "ss": "17:22"
     },
     {
      "d": "2026-12-30",
-     "i": "🌦️",
-     "s": "細雨",
-     "hi": 8,
-     "lo": 4,
+     "i": "🌧️",
+     "s": "驟雨",
+     "hi": 7,
+     "lo": 5,
      "p": 74,
      "sr": "09:07",
      "ss": "17:23"
@@ -9723,19 +10404,19 @@
     {
      "d": "2026-12-31",
      "i": "🌧️",
-     "s": "密毛毛雨",
-     "hi": 8,
-     "lo": 2,
+     "s": "有雨",
+     "hi": 6,
+     "lo": 3,
      "p": 61,
      "sr": "09:07",
      "ss": "17:24"
     },
     {
      "d": "2027-01-01",
-     "i": "🌨️",
-     "s": "有雪",
+     "i": "🌦️",
+     "s": "微雨",
      "hi": 5,
-     "lo": 0,
+     "lo": 1,
      "p": 31,
      "sr": "09:07",
      "ss": "17:25"
@@ -9743,19 +10424,19 @@
     {
      "d": "2027-01-02",
      "i": "🌦️",
-     "s": "細雨",
+     "s": "微雨",
      "hi": 4,
-     "lo": -1,
+     "lo": 0,
      "p": 28,
      "sr": "09:07",
      "ss": "17:26"
     },
     {
      "d": "2027-01-03",
-     "i": "🌦️",
-     "s": "細雨",
-     "hi": 6,
-     "lo": 3,
+     "i": "🌧️",
+     "s": "有雨",
+     "hi": 5,
+     "lo": 2,
      "p": 70,
      "sr": "09:06",
      "ss": "17:27"
@@ -9765,7 +10446,7 @@
      "i": "🌧️",
      "s": "密毛毛雨",
      "hi": 6,
-     "lo": 5,
+     "lo": 4,
      "p": 63,
      "sr": "09:06",
      "ss": "17:28"
@@ -9773,8 +10454,8 @@
     {
      "d": "2027-01-05",
      "i": "🌦️",
-     "s": "微雨",
-     "hi": 6,
+     "s": "驟雨",
+     "hi": 7,
      "lo": 5,
      "p": 49,
      "sr": "09:06",
@@ -9782,31 +10463,31 @@
     },
     {
      "d": "2027-01-06",
-     "i": "☁️",
-     "s": "多雲",
-     "hi": 6,
-     "lo": 0,
+     "i": "🌦️",
+     "s": "毛毛雨",
+     "hi": 9,
+     "lo": 5,
      "p": 52,
      "sr": "09:06",
      "ss": "17:30"
     },
     {
      "d": "2027-01-07",
-     "i": "☀️",
-     "s": "天晴",
-     "hi": 4,
-     "lo": -1,
+     "i": "☁️",
+     "s": "多雲",
+     "hi": 6,
+     "lo": 2,
      "p": 42,
      "sr": "09:06",
      "ss": "17:32"
     },
     {
      "d": "2027-01-08",
-     "i": "🌤️",
-     "s": "大致天晴",
-     "hi": 3,
-     "lo": -2,
-     "p": 29,
+     "i": "☁️",
+     "s": "多雲",
+     "hi": 5,
+     "lo": 1,
+     "p": 38,
      "sr": "09:05",
      "ss": "17:33"
     },
@@ -9814,9 +10495,9 @@
      "d": "2027-01-09",
      "i": "☁️",
      "s": "多雲",
-     "hi": 3,
-     "lo": -3,
-     "p": 35,
+     "hi": 8,
+     "lo": 4,
+     "p": 42,
      "sr": "09:05",
      "ss": "17:34"
     }
@@ -9830,14 +10511,13 @@
    }
   ],
   "hk": {
-   "t": 13,
-   "h": 47,
+   "t": 14,
+   "h": 45,
    "i": "🌤️",
-   "at": "2026-12-28 06:00",
+   "at": "2026-12-28 10:00",
    "sr": "07:01",
    "ss": "17:48",
    "warn": [
-    "霜凍警告",
     "寒冷天氣警告",
     "火災危險警告（紅色）"
    ],
@@ -9848,8 +10528,8 @@
      "wk": "星期一",
      "i": "❄️",
      "hi": 17,
-     "lo": 11,
-     "s": "早上寒冷。初時非常乾燥。大致多雲。日間部分時間有陽光",
+     "lo": 12,
+     "s": "早上寒冷。大致多雲。日間短暫時間有陽光及非常乾燥",
      "p": "低"
     },
     {
@@ -10845,10 +11525,6 @@
   ],
   "btc": [
    [
-    "2026-12-17 17:00",
-    44773.932433549475
-   ],
-   [
     "2026-12-18 17:00",
     45715.36258002627
    ],
@@ -10885,8 +11561,12 @@
     49303.161768484984
    ],
    [
-    "2026-12-27 15:19",
-    49869.68510596358
+    "2026-12-27 17:00",
+    49237.51602701338
+   ],
+   [
+    "2026-12-27 19:21",
+    48642.3687425018
    ]
   ],
   "boc": [
@@ -13708,7 +14388,7 @@
     "n": "香港政府新聞公報",
     "t": "hk"
    },
-   87,
+   91,
    ""
   ],
   [
@@ -14089,7 +14769,7 @@
   ]
  ],
  "built": {
-  "data": "2026-12-27T15:10-07:00",
-  "full": "2026-12-27T15:10-07:00"
+  "data": "2026-12-27T19:09-07:00",
+  "full": "2026-12-27T19:09-07:00"
  }
 }

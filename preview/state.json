@@ -202,7 +202,8 @@
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261228w01",
@@ -246,26 +247,63 @@
    ],
    "pub": "2026-12-27T23:27-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261228-W01.jpg",
+    "cap": "孟加拉與印度邊界標誌",
+    "by": "Nahid Sultan",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Burimari_Bangladesh-India_Border_sign,_taken_from_Bangladeshi_side_(02).jpg",
+    "w": 640,
+    "h": 480
+   },
    "q": [
     "Sheikh Hasina",
     "India Bangladesh border"
    ],
    "rel": null,
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261228w02",
    "sid": "261228-W02",
    "tab": "world",
-   "title": "美軍空襲古巴軍事設施　古巴宣佈與美斷交",
-   "summary": "美國總統特朗普表示已下令美軍對古巴首都哈瓦那港發動精確打擊，並聲稱摧毀咗多處軍事設施及無人機與導彈項目。古巴政府強烈譴責並宣佈與美國斷絕外交關係，聯合國及多國表示關注或譴責。",
+   "title": "美軍空襲古巴哈瓦那軍事設施　古巴宣布斷交並批評美方侵略",
+   "summary": "美軍向古巴首都哈瓦那港的軍事設施與海軍造船廠發動精準軍事打擊，總統特朗普指行動旨在消除無人機與導彈威脅。古巴隨即宣布與美國斷絕外交關係，並要求美方外交人員撤離。",
    "why": "地緣政治緊張升溫同軍事衝突可能進一步影響環球金融市場及國際航運安全。",
    "impact": "m",
-   "detail": "美軍指行動由F-35戰機執行，特朗普稱戰機投下32枚精確制導炸彈，又指古巴構成直接威脅；古巴政府則反駁指美方行徑違反國際法，並否認研發針對美國嘅進攻性武器。歐美多家航空公司取消往返古巴航班或避開古巴領空。",
-   "analysis": "美國對古巴採取直接軍事行動係近年拉丁美洲局勢嘅重大突變，恐引發長期地緣政治對抗。",
+   "detail": "古巴國家主席迪亞斯卡內爾到場視察並強調絕不屈服，批評美方所謂威脅純屬捏造，意在控制古巴經濟。",
+   "analysis": "事件令拉美地緣政治局勢急劇升溫，引發國際社會對區域衝突擴大的憂慮。",
    "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883228-20261229.htm",
+     "p": "古巴總統迪亞斯卡內爾批評美軍襲擊旨在控制古巴，宣佈與美國斷交。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883204-20261229.htm",
+     "p": "美國總統特朗普指行動摧毀哈瓦那港軍事設施與造船廠，消除攻擊性無人機項目。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612290041.aspx",
+     "p": "川普將過去一年的施壓行動升級為軍事打擊，下令空襲哈瓦那港。"
+    },
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261228-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4%E5%BE%8C%E5%A8%81%E8%84%85%E6%8E%A1%E5%8F%96%E9%80%B2%E4%B8%80%E6%AD%A5%E8%BB%8D%E4%BA%8B%E8%A1%8C%E5%8B%95-%E5%93%88%E7%93%A6%E9%82%A3%E5%AE%A3%E5%B8%83%E8%88%87%E7%BE%8E%E5%9C%8B%E6%96%B7%E4%BA%A4",
+     "p": "特朗普稱古巴構成直接威脅並警告可能再採取軍事行動，古巴宣佈斷交並限期驅逐美外交人員。"
+    },
     {
      "n": "香港電台",
      "g": "rthk",
@@ -807,7 +845,7 @@
     }
    ],
    "pub": "2026-12-27T23:25-07:00",
-   "updated": "",
+   "updated": "2026-12-28T20:39-07:00",
    "photo": null,
    "q": [
     "Havana",
@@ -908,7 +946,15 @@
    ],
    "pub": "2026-12-27T16:05-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261228-W04.jpg",
+    "cap": "海王星巡航導彈",
+    "by": "Адміністрація Президента України.",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Neptune_cruise_missile_05.jpg",
+    "w": 640,
+    "h": 431
+   },
    "q": [
     "Volodymyr Zelenskyy",
     "Ukrainian missile",
@@ -916,7 +962,8 @@
    ],
    "rel": null,
    "check": "單一來源（BBC）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261228w05",
@@ -1112,7 +1159,15 @@
    ],
    "pub": "2026-12-28T01:40-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261228-B02.jpg",
+    "cap": "維多利亞的卑詩省議會大樓",
+    "by": "Joe Mabel (on Flickr as Joe Mabel from Seattle, US)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Victoria,_BC_-_British_Columbia_Legislature_01_(19796408784).jpg",
+    "w": 640,
+    "h": 425
+   },
    "q": [
     "British Columbia Parliament Buildings",
     "Victoria BC legislature",
@@ -1124,7 +1179,8 @@
     "title": "卑詩新省長 Doerkson　面臨財產申報不一致質疑"
    },
    "check": "單一來源（The Tyee）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261228c01",
@@ -1260,13 +1316,27 @@
    "id": "s-261228c04",
    "sid": "261228-C04",
    "tab": "canada",
-   "title": "加東海洋省份再遇強風暴雨警告　陣風或達時速 90 公里",
-   "summary": "加拿大海洋省份喺聖誕風暴後幾日再面臨強風同暴雨警告，加拿大環境部預測星期一晚間陣風可達每小時 70 至 90 公里。當局提醒強風可能會整爛屋頂、圍欄同吹斷樹枝。",
+   "title": "加東天氣警告擴大　兩省逾 3,200 戶停電",
+   "summary": "加東海洋省份嘅強風同暴雨警告範圍擴大，星期一傍晚 Nova Scotia 同 New Brunswick 有超過 3,200 個電力客戶停電。大部分地區嘅強風同暴雨警告仍然生效。",
    "why": "",
    "impact": "l",
    "detail": "Nova Scotia 同 New Brunswick 兩省嘅電力供應商表示，工程隊伍已經準備就緒，隨時應對新一輪暴雨可能引起嘅停電事故。對當地居民嚟講，啱啱先從聖誕風暴恢復，又要再迎接惡劣天氣。",
-   "analysis": "加東今年冬天連續遭風暴輪番吹襲，對電網同搶修人員都係好大考驗。睇返兩星期內幾次斷電，當地應變基建嘅韌性勢必再惹起討論。",
+   "analysis": "持續惡劣天氣令加東電網修復面對困難，停電範圍亦隨警告擴大而增加。喺風勢同雨勢未明顯減弱前，電力公司嘅搶修進度可能仲會受到影響。",
    "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-business/more-than-3200-without-power-as-weather-warnings-expand-across-the-maritimes-13175194",
+     "p": "Nova Scotia 同 New Brunswick 星期一傍晚有超過 3,200 戶停電，天氣警告覆蓋加東大部分地區。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/the-mix/more-than-3200-without-power-as-weather-warnings-expand-across-the-maritimes-13175191",
+     "p": "同一報道指加東強風暴雨警告持續並擴大，兩省電力客戶停電數目超過 3,200 戶。"
+    },
     {
      "n": "Vancouver Is Awesome",
      "g": "glacier",
@@ -1290,7 +1360,7 @@
     }
    ],
    "pub": "2026-12-28T11:17-07:00",
-   "updated": "",
+   "updated": "2026-12-28T20:39-07:00",
    "photo": {
     "f": "img/news/261228-C04.jpg",
     "cap": "加拿大哈利法克斯雪暴期間的街景",
@@ -1565,7 +1635,8 @@
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261228f04",
@@ -1729,14 +1800,23 @@
    ],
    "pub": "2026-12-28T03:22-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261228-F07.jpg",
+    "cap": "中國建設銀行歐洲總部",
+    "by": "Jwh",
+    "lic": "CC BY-SA 3.0 lu",
+    "page": "https://commons.wikimedia.org/wiki/File:China_Construction_Bank,_European_headquarters,_1,_bd_Royal-101.jpg",
+    "w": 640,
+    "h": 427
+   },
    "q": [
     "Industrial and Commercial Bank of China Beijing",
     "China Construction Bank headquarters"
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261228f08",
@@ -1773,7 +1853,8 @@
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261228f09",
@@ -1817,14 +1898,23 @@
    ],
    "pub": "2026-12-27T23:15-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261228-F09.jpg",
+    "cap": "東京證券交易所外",
+    "by": "Syced",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Outside_Tokyo_Stock_Exchange_(59463).jpg",
+    "w": 640,
+    "h": 480
+   },
    "q": [
     "Tokyo Stock Exchange",
     "Korea Exchange Seoul"
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261228t01",
@@ -1885,14 +1975,23 @@
    ],
    "pub": "2026-12-27T23:58-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261228-T02.jpg",
+    "cap": "珠海情侶南路眺望港珠澳大橋",
+    "by": "JULIANISME",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Hong_Kong-Zhuhai-Macau_Bridge_Zhuhai_Port_from_Zhuhai_Qingl%C3%BC_South_Road_20250130.jpg",
+    "w": 640,
+    "h": 480
+   },
    "q": [
     "Hong Kong-Zhuhai-Macau Bridge",
     "HZMB Hong Kong Port"
    ],
    "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261228t03",
@@ -1926,7 +2025,8 @@
     "title": "內地播客平台與AI團隊反制Anthropic　聲湃限爬蟲、螞蟻改授權"
    },
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261228t04",
@@ -1949,14 +2049,23 @@
    ],
    "pub": "2026-12-28T01:55-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261228-T04.jpg",
+    "cap": "微軟雷德蒙德總部園區鳥瞰圖",
+    "by": "Atomic Taco",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Microsoft_Redmond_Campus_redevelopment_aerial_view,_Sept._2021.jpg",
+    "w": 640,
+    "h": 427
+   },
    "q": [
     "Satya Nadella",
     "Microsoft Redmond campus"
    ],
    "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261228t05",
@@ -1979,14 +2088,23 @@
    ],
    "pub": "2026-12-28T04:42-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261228-T05.jpg",
+    "cap": "漢莎航空的空中巴士",
+    "by": "u278",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941_D-AIXV_Lufthansa_from_Toulouse_(6000_ft.).jpg",
+    "w": 640,
+    "h": 360
+   },
    "q": [
     "Airbus Toulouse factory",
     "SAP SE headquarters Walldorf"
    ],
    "rel": null,
    "check": "單一來源（The Register）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261228t06",
@@ -2047,7 +2165,8 @@
    ],
    "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261228t08",
@@ -2108,7 +2227,8 @@
    ],
    "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261228t10",
@@ -2323,7 +2443,15 @@
    ],
    "pub": "2026-12-27T21:34-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261228-X05.jpg",
+    "cap": "布加迪 Mistral 跑車",
+    "by": "Charles",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bugatti_Mistral_La_Perle_Rare_(2025)_(55682364988).jpg",
+    "w": 640,
+    "h": 427
+   },
    "q": [
     "Paris business district La Defense",
     "Mistral AI logo"
@@ -2334,7 +2462,8 @@
     "title": "法國AI企業Mistral證實曾遭網攻　數小時內受控已強化安全"
    },
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261228x06",
@@ -2371,7 +2500,8 @@
    ],
    "rel": null,
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261228x07",
@@ -2472,6 +2602,557 @@
    "rel": null,
    "check": "單一來源（The Hacker News）",
    "single": 1
+  },
+  {
+   "id": "s-261228h06",
+   "sid": "261228-H06",
+   "tab": "hk",
+   "title": "本港11月私人住宅樓價指數按月跌逾0.7%　租金指數連升13個月",
+   "summary": "差餉物業估價署公布，11月私人住宅售價指數報315.9，按月跌逾0.7%，連跌兩個月。不過，租金指數持續創新高，11月報213.8，按月再升0.09%，連續13個月上升。",
+   "why": "",
+   "impact": "m",
+   "detail": "今年首11個月，私人住宅樓價累計上升5.4%。中小型住宅上月樓價按月跌近0.8%，大型單位按月跌約0.2%。至於租金指數在首11個月累計升6.6%。",
+   "analysis": "樓價持續回軟反映市場觀望情緒，但租金高企顯示住屋剛性需求仍然強烈。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883218-20261229.htm",
+     "p": "11月私人住宅售價指數按月跌逾0.7%，租金指數則連升13個月創歷史新高。"
+    }
+   ],
+   "pub": "2026-12-28T19:20-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261228-H06.jpg",
+    "cap": "華山公共房屋發展項目",
+    "by": "Knowledge Era",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wa_Shan_Public_Housing_Estate_-_February_2026.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Hong Kong housing estate",
+    "Hong Kong residential buildings",
+    "property market Hong Kong"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261228h07",
+   "sid": "261228-H07",
+   "tab": "hk",
+   "title": "本港今年錄得33宗兒童嚴重流感個案　專家指因流感期延長",
+   "summary": "本港今年已錄得33宗兒童嚴重流感個案，比去年多出8宗，其中5人死亡。中大呼吸系統科講座教授許樹昌指出，個案增加是由於流感季節延長所致。",
+   "why": "",
+   "impact": "m",
+   "detail": "在33宗兒童嚴重流感個案中，除了5人死亡外，有24人已經出院，1人情況穩定，另外3人情況嚴重。",
+   "analysis": "流感高峰持續對公立醫療系統構成壓力，家長需加強防範學童感染。",
+   "src": [
+    {
+     "n": "Hong Kong Free Press",
+     "g": "hkfp",
+     "o": 0,
+     "u": "https://hongkongfp.com/2026/12/29/hong-kong-sees-rise-in-severe-paediatric-flu-cases-due-to-prolonged-outbreak-expert-says/",
+     "p": "今年錄得33宗兒童嚴重流感個案，比去年多8宗，專家指因爆發期延長。"
+    }
+   ],
+   "pub": "2026-12-28T19:30-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261228-H07.jpg",
+    "cap": "香港兒童醫院",
+    "by": "AromaticWaffle",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Children%27s_Hospital_202610.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Hong Kong hospital",
+    "influenza prevention Hong Kong",
+    "paediatric ward Hong Kong"
+   ],
+   "rel": null,
+   "check": "單一來源（Hong Kong Free Press）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261228w07",
+   "sid": "261228-W07",
+   "tab": "world",
+   "title": "俄羅斯總統普京證實導彈誤入芬蘭　因技術故障致歉並承諾調查",
+   "summary": "俄羅斯總統普京公開證實，本月23日有一枚俄製巡航導彈因技術故障偏離預定路線，誤入芬蘭領空並落入境內。普京就事件向芬蘭致歉，強調並非蓄意，俄方將展開調查。",
+   "why": "",
+   "impact": "m",
+   "detail": "普京透露俄軍曾嘗試下令攔截，但因導彈已靠近邊界而來不及行動。他日前已與芬蘭總統斯圖布通話，承諾擔負責任並防止同類事件再次發生。",
+   "analysis": "事件雖屬技術故障，但在歐俄關係緊張之際仍觸動各界神經。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883217-20261229.htm",
+     "p": "普京證實俄軍KH-101導彈因技術故障誤入芬蘭，強調非蓄意並會徹查。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612290018.aspx",
+     "p": "普丁罕見就飛彈侵犯芬蘭領空一事認責並致歉，芬蘭將與盟友研議後續措施。"
+    },
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261228-%E4%BF%84%E5%B0%8E%E5%BD%88%E8%A2%AB%E8%8A%AC%E8%98%AD%E6%93%8A%E8%90%BD-%E6%99%AE%E4%BA%AC%E6%89%BF%E8%AA%8D%E6%9C%89%E8%B2%AC%EF%BC%8C%E4%B8%A6%E7%A8%B1%E6%98%AF-%E6%8A%80%E8%A1%93%E6%95%85%E9%9A%9C",
+     "p": "普京承認俄羅斯對12月23日導彈被芬蘭擊落事件負有責任。"
+    }
+   ],
+   "pub": "2026-12-28T13:49-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Vladimir Putin",
+    "Alexander Stubb",
+    "Finnish Air Force"
+   ],
+   "rel": {
+    "d": "2026-12-25",
+    "id": "s-261225w03",
+    "title": "芬蘭指擊落物極可能為俄製巡弋飛彈　北約稱將繼續加強東翼防禦"
+   },
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261228w08",
+   "sid": "261228-W08",
+   "tab": "world",
+   "title": "塞爾維亞大選初步結果出爐　化學教授薩伊契奇勝出當選總統",
+   "summary": "塞爾維亞選舉委員會公布大選初步點票結果，公民團體「學生再次獲勝」推舉的貝爾格萊德大學化學教授薩伊契奇，在首輪投票中獲得84.82%得票率勝出，當選新任總統。",
+   "why": "",
+   "impact": "l",
+   "detail": "薩伊契奇同時身為塞爾維亞科學與藝術院院士，他承諾上任後將同等重視每一名公民訴求，依法履行總統職責並尊重議會職權。",
+   "analysis": "塞爾維亞政權順利過渡，新總統具學術背景備受本土社會關注。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883206-20261229.htm",
+     "p": "塞爾維亞公民團體候選人薩伊契奇以84.82%得票率在首輪勝出當選總統。"
+    }
+   ],
+   "pub": "2026-12-28T17:32-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261228-W08.jpg",
+    "cap": "倫敦的塞爾維亞大使館",
+    "by": "Michael",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Serbian_Embassy,_London.jpg",
+    "w": 640,
+    "h": 360
+   },
+   "q": [
+    "Belgrade University",
+    "Serbian flag",
+    "CXMT memory chip"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261228b03",
+   "sid": "261228-B03",
+   "tab": "bc",
+   "title": "太平洋強風暴迫近 Haida Gwaii　料明晚掠過以西",
+   "summary": "加拿大環境部預測，一股強勁嘅太平洋風暴會喺星期二傍晚掠過 Haida Gwaii 以西。目前卑詩省多區仍然受多項天氣警告影響。",
+   "why": "",
+   "impact": "m",
+   "detail": "",
+   "analysis": "今次風暴雖然暫時唔係直接吹襲大溫，但卑詩省近期天氣持續唔穩，沿海地區嘅電力同海上交通仍有機會受到影響。計劃假期前往北部或者離島嘅市民，出發前記得睇實最新天氣消息。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-news/environment-canada-says-an-intense-pacific-storm-is-tracking-toward-haida-gwaii-13174815",
+     "p": "加拿大環境部話強勁太平洋風暴會喺星期二傍晚掠過 Haida Gwaii 以西，全省多區仍有天氣警告。"
+    }
+   ],
+   "pub": "2026-12-28T17:56-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Haida Gwaii coast storm",
+    "Haida Gwaii British Columbia",
+    "Pacific storm waves Canada"
+   ],
+   "rel": {
+    "d": "2026-12-27",
+    "id": "s-261227b01",
+    "title": "假期風暴過後　卑詩全省繼續清理善後"
+   },
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261228b04",
+   "sid": "261228-B04",
+   "tab": "bc",
+   "title": "卑詩內陸及亞省西部　特別雪崩警告延長",
+   "summary": "Avalanche Canada 延長卑詩省內陸同亞省西部郊區嘅特別公眾雪崩警告，指雪崩風險依然高企。警告範圍包括 Kananaskis Country，以及 Waterton、Banff 同 Jasper 等所有亞省國家山區公園。",
+   "why": "如果打算趁假期揸車去卑詩內陸或者洛磯山區進行戶外活動，出發前必須查清楚最新雪崩風險並帶齊安全裝備。",
+   "impact": "m",
+   "detail": "卑詩省政府亦轉發咗 Avalanche Canada 嘅最新通告，提醒民眾留意內陸同亞省西部郊區嘅特別公眾雪崩警告已經延長。",
+   "analysis": "假期唔少人會去山區滑雪或者遠足，雪崩風險高企加上郊區地形未受管制，容易增加意外機會。當局延長警告反映積雪仲未穩定，戶外活動者應該避開高風險斜坡。",
+   "src": [
+    {
+     "n": "Global News BC",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12208556/alberta-bc-special-avalanche-warning/",
+     "p": "Avalanche Canada 延長卑詩內陸及亞省警告，涵蓋 Kananaskis Country 同 Banff、Jasper 等國家山區公園。"
+    },
+    {
+     "n": "BC 省政府",
+     "g": "bcgov",
+     "o": 1,
+     "u": "https://news.gov.bc.ca/stories/special-public-avalanche-warning-extended-for-bc-interior-and-western-alberta-backcountry",
+     "p": "卑詩省政府轉發通知，確認卑詩內陸及亞省西部郊區嘅特別公眾雪崩警告延長。"
+    }
+   ],
+   "pub": "2026-12-28T15:25-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261228-B04.jpg",
+    "cap": "加拿大卑詩省落磯山脈",
+    "by": "Janusz Sobolewski from Mississauga, Ontario, Canada",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Canadian_Rocky_Mountains_at_winter_evening,_British_Columbia,_Canada,_2024.jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "Banff National Park winter mountains",
+    "Jasper National Park snow",
+    "British Columbia mountain winter"
+   ],
+   "rel": {
+    "d": "2026-12-24",
+    "id": "s-261224b03",
+    "title": "加拿大雪崩協調局發特別警告　卑詩內陸面臨雪崩威脅"
+   },
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261228b05",
+   "sid": "261228-B05",
+   "tab": "bc",
+   "title": "Balance Rock 風暴下倒塌　Haida Gwaii 社區哀悼",
+   "summary": "Haida Gwaii 標誌性嘅 Balance Rock 喺風暴周末期間倒塌後，一名卑詩省議員表示，佢同唔少當地居民都對失去呢個特別地點感到哀痛。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "Balance Rock 多年嚟係 Haida Gwaii 嘅代表地標，佢倒塌唔單止令當地少咗一個自然景點，亦凸顯惡劣風暴對卑詩海岸地貌嘅衝擊。社區短期內會更關注點樣記錄同保留當地嘅自然記憶。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/bc-news/haida-gwaii-mourns-loss-of-iconic-balance-rock-after-stormy-weekend-bc-mla-13175667",
+     "p": "一名卑詩省議員話當地人正哀悼風暴周末後倒塌嘅 Balance Rock，Skidegate 居民感到不捨。"
+    }
+   ],
+   "pub": "2026-12-28T15:48-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261228-B05.jpg",
+    "cap": "海達格韋群島格雷厄姆島的平衡石",
+    "by": "Murray Foubister",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Haida_Gwaii_(Queen_Charlotte_Islands)_-_Graham_Island_-_interesting_rocks_on_the_Hecate_Strait_shoreline_near_Balance_Rock_-_(21560229585).jpg",
+    "w": 640,
+    "h": 537
+   },
+   "q": [
+    "Balance Rock Haida Gwaii",
+    "Skidegate Haida Gwaii",
+    "Haida Gwaii shoreline"
+   ],
+   "rel": {
+    "d": "2026-12-27",
+    "id": "s-261227b03",
+    "title": "Haida Gwaii 地標 Balance Rock　風暴強風下倒塌"
+   },
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261228b06",
+   "sid": "261228-B06",
+   "tab": "bc",
+   "title": "Nanaimo 路邊棄置車輛起火　RCMP 列可疑案件調查",
+   "summary": "溫哥華島 Nanaimo 嘅 RCMP 表示，正調查一宗發生喺主要公路旁、涉及一架無人看管車輛嘅火警。警方目前將呢宗火警列作可疑案件處理。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "主要公路旁出現可疑車輛火警，警方通常需要封鎖部分現場搜證，亦可能短暫影響交通。由於事件仲喺初步調查階段，起因同動機有待警方進一步交代。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-news/nanaimo-rcmp-investigate-suspicious-fire-in-vehicle-left-unattended-on-roadside-13175746",
+     "p": "Nanaimo RCMP 正調查主要公路旁一架無人看管車輛嘅可疑火警。"
+    }
+   ],
+   "pub": "2026-12-28T16:27-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1
+  },
+  {
+   "id": "s-261228c09",
+   "sid": "261228-C09",
+   "tab": "canada",
+   "title": "通脹降溫對現時息率感安心　Macklem 似排除從政",
+   "summary": "加拿大央行行長 Tiff Macklem 話，隨住通脹降溫，佢對目前嘅利率水平感到「更安心」。另外佢冇講未來去向，但似乎排除咗會好似前行長、現任總理 Mark Carney 咁加入政壇。",
+   "why": "央行對現時息率水平感到安心，意味短期內再加息嘅壓力可能緩和，對供樓按揭同借貸開支係值得留意嘅訊號。",
+   "impact": "m",
+   "detail": "",
+   "analysis": "Macklem 嘅講法顯示央行正審慎觀察現有利率對經濟同通脹嘅影響，暫時傾向保持耐性。佢淡化從政嘅猜測，亦有助減低外界對央行獨立性嘅政治聯想。",
+   "src": [
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12208495/bank-of-canada-no-more-interest-hikes-tiff-macklem/",
+     "p": "Tiff Macklem 話隨住通脹降溫對現時息率更安心，並似乎排除轉戰政壇。"
+    }
+   ],
+   "pub": "2026-12-28T16:12-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261228-C09.jpg",
+    "cap": "渥太華加拿大銀行大樓",
+    "by": "Colin Rose from Montreal, Canada",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Canada_Building_Ottawa_(1).jpg",
+    "w": 640,
+    "h": 479
+   },
+   "q": [
+    "Tiff Macklem",
+    "Bank of Canada Ottawa",
+    "Bank of Canada building"
+   ],
+   "rel": {
+    "d": "2026-12-23",
+    "id": "s-261223c09",
+    "title": "加拿大央行指 12 月加息具明確共識　董事會亦討論 AI 對招聘影響"
+   },
+   "check": "單一來源（Global News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261228c10",
+   "sid": "261228-C10",
+   "tab": "canada",
+   "title": "網約系統仍受網絡攻擊影響　血庫籲今個星期親身捐血",
+   "summary": "Canadian Blood Services 星期一表示，受到網絡攻擊影響，網上預約系統仍然暫時離線。機構呼籲合資格嘅捐血人士喺今個星期直接親身前往捐血。",
+   "why": "如果原本打算網上預約捐血嘅大溫居民，今個星期可以直接 walk-in 去捐血站，協助維持醫院血庫供應。",
+   "impact": "m",
+   "detail": "",
+   "analysis": "系統停擺撞正年底假期，本身捐血人流可能會減少，令血液供應面對額外壓力。機構主動呼籲 walk-in 捐血，反映維持穩定庫存係目前最急切嘅任務。",
+   "src": [
+    {
+     "n": "Global News BC",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/",
+     "p": "Canadian Blood Services 確認預約系統仍暫時離線，呼籲合資格人士今個星期直接親身捐血。"
+    }
+   ],
+   "pub": "2026-12-28T13:51-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261228-C10.jpg",
+    "cap": "安大略省賓頓的加拿大血液服務中心",
+    "by": "Kazuha1029",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Canadian_Blood_Services_Brampton.jpg",
+    "w": 640,
+    "h": 413
+   },
+   "q": [
+    "Canadian Blood Services",
+    "blood donation clinic Canada"
+   ],
+   "rel": null,
+   "check": "單一來源（Global News BC）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261228f10",
+   "sid": "261228-F10",
+   "tab": "finance",
+   "title": "港股競價時段升168點　兩隻新股首日掛牌高開",
+   "summary": "港股競價時段上升，恒生指數報22552點，升168點，升幅0.75%，科技指數報3531點，升36點，升幅1.03%。兩隻新股首日掛牌，昆侖新材開市報9.2元，較招股價高約2%，瑤芯微則報52.8元，較招股價高1倍。",
+   "why": "",
+   "impact": "l",
+   "detail": "恒生指數競價時段報22552點，升168點。科技指數報3531點，升36點。昆侖新材開市報9.2元，比招股價高約2%。瑤芯微開市報52.8元，比招股價高1倍。",
+   "analysis": "新股市場表現搶鏡，反映資金對特定新股追捧力度依然強勁。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883213-20261229.htm",
+     "p": "港股競價時段恒指報22552點升168點，昆侖新材與瑤芯微兩隻新股首日掛牌高開。"
+    }
+   ],
+   "pub": "2026-12-28T18:28-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Hong Kong Stock Exchange",
+    "financial district"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261228t11",
+   "sid": "261228-T11",
+   "tab": "tech",
+   "title": "IATA尿袋上機新規定　明年元旦起逾100Wh禁帶",
+   "summary": "國際航空運輸協會（IATA）新版《危險品規例》將於2027年1月1日起生效，乘客同機組人員唔可以帶超過100Wh嘅尿袋上機，每人最多帶兩個。以往100至160Wh尿袋可經航空公司批准攜帶嘅安排亦會取消。",
+   "why": "準備搭飛機外遊嘅本地居民，要注意手提行李入面嘅尿袋容量，避免違反規定帶唔到上機。",
+   "impact": "m",
+   "detail": "新版規例把IATA今年3月31日修訂嘅乘客指引寫入正式規則，取消以往100至160Wh尿袋經航空公司批准攜帶嘅安排，100Wh或以下備用電池一般上限亦由每人20枚減至18枚。以常見3.7V計算，100Wh約等於27,000mAh，20,000mAh尿袋約74Wh仍在上限內，而30,000mAh約111Wh則超出上限，實際以標示嘅Wh為準。尿袋只可放喺手提行李，亦唔可以喺機上為尿袋充電。",
+   "analysis": "新規例將原有指引正式納入規例，全面收緊外置電源攜帶限制，經常搭飛機嘅旅客需要提早檢查裝備。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/29/iata-power-bank-limit/life-tech/travel/?utm_source=rss&utm_medium=rss&utm_campaign=iata-power-bank-limit",
+     "p": "IATA新例規定2027年1月1日起禁帶超過100Wh尿袋上機，每人最多帶兩個。"
+    }
+   ],
+   "pub": "2026-12-28T20:05-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261228-T11.jpg",
+    "cap": "三星流動電池",
+    "by": "Dinkun Chen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SAMSUNG_BATTERY_PACK_(POWER_BANK)_EB-P4520.jpg",
+    "w": 640,
+    "h": 359
+   },
+   "q": [
+    "power bank",
+    "airport security"
+   ],
+   "rel": null,
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261228x10",
+   "sid": "261228-X10",
+   "tab": "cyber",
+   "title": "香港都會大學資料疑遭兜售　賣家稱涉65.6萬人兼有銀行資料",
+   "summary": "香港都會大學11月遭入侵，據資安情報帳戶The Darkweb News喺12月28日凌晨披露，地下論壇有賣家兜售聲稱屬於都大約65.6萬人嘅資料，並附上1,000筆樣本。賣家聲稱資料包括銀行戶口資料、登入名稱及密碼，相關說法仍待核實。",
+   "why": "",
+   "impact": "m",
+   "detail": "校方早前確認逾5,000人受影響，私隱專員公署公布嘅潛在受影響人數為670,852人，兩者口徑唔同。The Darkweb News將資料庫標為未核實，兜售帖聲稱涉及銀行戶口資料嘅說法，亦同校方早前指事件唔涉及銀行戶口號碼嘅說法有出入。私隱專員公署已展開調查。",
+   "analysis": "數據外洩後嘅黑產兜售活動持續，曾在都大就讀、任職或申請嘅人士可透過校方官方渠道查詢。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/29/hkmu-data-breach-dark-web-sale/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hkmu-data-breach-dark-web-sale",
+     "p": "地下論壇有賣家兜售聲稱屬於都大約65.6萬人的資料，聲稱包含銀行戶口資料。"
+    }
+   ],
+   "pub": "2026-12-28T18:19-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261228-X10.jpg",
+    "cap": "香港都會大學主校園",
+    "by": "LN9267",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Metropolitan_University_Main_Campus_20-09-2021(2).jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Hong Kong Metropolitan University",
+    "cyber security"
+   ],
+   "rel": null,
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261228x11",
+   "sid": "261228-X11",
+   "tab": "cyber",
+   "title": "開源電郵伺服器 mailcow 警告 SOGo 漏洞　恐致伺服器信箱外洩",
+   "summary": "開源電郵伺服器套件 mailcow 喺收到攻擊報告後發出警告，指其預設開啟嘅網郵及日曆服務 SOGo 存在漏洞。黑客正利用該漏洞喺唔需要登入嘅情況下讀取容器內嘅檔案，入面嘅資料有機會令人取得伺服器內所有信箱嘅存取權限。",
+   "why": "",
+   "impact": "m",
+   "detail": "該漏洞允許任何人無需登入即可讀取 SOGo 容器內嘅檔案，項目組指相關檔案嘅資料有機會令人存取伺服器上所有信箱，並已喺收到攻擊報告後發出警告。",
+   "analysis": "開源套件預設元件漏洞一旦遭到積極利用，會對企業郵件系統構成重大安全隱患。",
+   "src": [
+    {
+     "n": "The Hacker News",
+     "g": "thn",
+     "o": 0,
+     "u": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+     "p": "mailcow 警告 SOGo 存在無需登入即可讀取檔案及取得所有信箱權限的漏洞。"
+    }
+   ],
+   "pub": "2026-12-28T20:01-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "mail server",
+    "cyber security"
+   ],
+   "rel": null,
+   "check": "單一來源（The Hacker News）",
+   "single": 1,
+   "tried": 1
   }
  ],
  "history": [
@@ -8012,7 +8693,145 @@
   "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html": "2026-12-28",
   "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html": "2026-12-28",
   "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html": "2026-12-28",
-  "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/": "2026-12-28"
+  "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883226-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883219-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883218-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883216-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883208-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883207-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883211-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883210-20261229.htm": "2026-12-28",
+  "https://www.info.gov.hk/gia/general/202612/29/P2026122900209.htm": "2026-12-28",
+  "https://www.info.gov.hk/gia/general/202612/29/P2026122800399.htm": "2026-12-28",
+  "https://www.info.gov.hk/gia/general/202612/29/P2026122900180.htm": "2026-12-28",
+  "https://www.info.gov.hk/gia/general/202612/29/P2026122900174.htm": "2026-12-28",
+  "https://hongkongfp.com/2026/12/29/hong-kong-sees-rise-in-severe-paediatric-flu-cases-due-to-prolonged-outbreak-expert-says/": "2026-12-28",
+  "https://hongkongfp.com/2026/12/29/two-men-plead-guilty-to-conspiring-to-incite-others-to-riot-during-2019-hong-kong-protests/": "2026-12-28",
+  "https://www.scmp.com/news/hong-kong/society/article/3379613/chomping-charity-medical-group-ends-fundraising-drive-games-eating-contest": "2026-12-28",
+  "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379582/hong-kong-silver-seizures-jump-sevenfold-chip-demand-fuels-smuggling": "2026-12-28",
+  "https://www.scmp.com/news/hong-kong/society/article/3379593/mum-needs-heal-why-expat-families-are-turning-hong-kong-confinement-nannies": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883220-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883228-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883217-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883206-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883204-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883194-20261229.htm": "2026-12-28",
+  "https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity": "2026-12-28",
+  "https://www.scmp.com/news/china/military/article/3379527/why-china-still-uses-wwii-t-34/85-tanks-and-cold-war-j-8-jets-training-drills": "2026-12-28",
+  "https://www.scmp.com/news/china/science/article/3379586/china-boosts-pakistans-satellite-positioning-accuracy-04-metres-amid-indian-rivalry": "2026-12-28",
+  "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows": "2026-12-28",
+  "https://www.scmp.com/news/us/article/3379604/did-chinas-mineral-dominance-play-role-trumps-cuba-strikes": "2026-12-28",
+  "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss": "2026-12-28",
+  "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss": "2026-12-28",
+  "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss": "2026-12-28",
+  "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad?at_medium=RSS&at_campaign=rss": "2026-12-28",
+  "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says": "2026-12-28",
+  "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb": "2026-12-28",
+  "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb": "2026-12-28",
+  "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb": "2026-12-28",
+  "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions": "2026-12-28",
+  "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california": "2026-12-28",
+  "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law": "2026-12-28",
+  "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss": "2026-12-28",
+  "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss": "2026-12-28",
+  "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents": "2026-12-28",
+  "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike": "2026-12-28",
+  "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290044.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290043.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290041.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290038.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290037.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290035.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290032.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290027.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290026.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290022.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290021.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290020.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290018.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290017.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290015.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290014.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290011.aspx": "2026-12-28",
+  "https://www.cna.com.tw/news/aopl/202612290010.aspx": "2026-12-28",
+  "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261228-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4%E5%BE%8C%E5%A8%81%E8%84%85%E6%8E%A1%E5%8F%96%E9%80%B2%E4%B8%80%E6%AD%A5%E8%BB%8D%E4%BA%8B%E8%A1%8C%E5%8B%95-%E5%93%88%E7%93%A6%E9%82%A3%E5%AE%A3%E5%B8%83%E8%88%87%E7%BE%8E%E5%9C%8B%E6%96%B7%E4%BA%A4": "2026-12-28",
+  "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E4%B8%96%E7%95%8C%E5%A0%B1/20261228-%E7%BF%92%E8%BF%91%E5%B9%B3%E8%AE%8A%E4%BA%86-%E8%B6%8A%E4%BE%86%E8%B6%8A%E4%B8%8D%E9%A1%98%E5%AE%B9%E5%BF%8D%E4%B8%8D%E5%90%8C%E7%9A%84%E8%81%B2%E9%9F%B3%EF%BC%8C%E4%B9%9F%E8%B6%8A%E4%BE%86%E8%B6%8A%E8%87%AA%E4%BF%A1": "2026-12-28",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261228-%E7%BE%8E%E5%9C%8B%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9C%8B%E9%9A%9B%E7%A4%BE%E6%9C%83%E5%BB%A3%E6%B3%9B%E8%AD%B4%E8%B2%AC-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E6%9C%83%E5%8F%AC%E9%96%8B%E7%B7%8A%E6%80%A5%E6%9C%83%E8%AD%B0": "2026-12-28",
+  "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261228-%E7%BE%8E%E5%9C%8B%E5%B0%87%E4%B8%AD%E5%9C%8B%E8%8A%AF%E7%89%87%E5%B7%A8%E9%A0%AD%E9%95%B7%E9%91%AB%E5%AD%98%E5%84%B2%E7%A7%BB%E5%87%BA%E6%B6%89%E8%BB%8D%E4%BC%81%E6%A5%AD%E5%90%8D%E5%96%AE": "2026-12-28",
+  "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261228-%E6%AD%90%E6%B4%B2%E5%A4%9A%E5%9C%B0%E7%88%86%E7%99%BC%E8%81%B2%E6%8F%B4%E5%8F%A4%E5%B7%B4%E7%A4%BA%E5%A8%81-%E6%95%B8%E5%8D%83%E4%BA%BA%E6%8A%97%E8%AD%B0%E7%BE%8E%E5%9C%8B%E8%BB%8D%E4%BA%8B%E6%89%93%E6%93%8A": "2026-12-28",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261228-%E4%BF%84%E5%B0%8E%E5%BD%88%E8%A2%AB%E8%8A%AC%E8%98%AD%E6%93%8A%E8%90%BD-%E6%99%AE%E4%BA%AC%E6%89%BF%E8%AA%8D%E6%9C%89%E8%B2%AC%EF%BC%8C%E4%B8%A6%E7%A8%B1%E6%98%AF-%E6%8A%80%E8%A1%93%E6%95%85%E9%9A%9C": "2026-12-28",
+  "https://www.vancouverisawesome.com/food-and-drink/best-bite-theres-more-than-delicious-pizza-cooking-at-north-vancouvers-scratch-kitchen-13174698": "2026-12-28",
+  "https://www.vancouverisawesome.com/highlights/check-out-our-favourite-north-shore-animal-stories-of-2026-13163607": "2026-12-28",
+  "https://www.vancouverisawesome.com/national-sports/markowski-sparks-expansion-clutch-to-4-3-pwhl-victory-over-sceptres-13175980": "2026-12-28",
+  "https://www.vancouverisawesome.com/national-sports/rj-barrett-leads-raptors-past-pelicans-108-95-toronto-snaps-three-game-losing-skid-13175981": "2026-12-28",
+  "https://www.vancouverisawesome.com/national-sports/chychrun-scores-in-return-ovechkin-reaches-1700-points-as-capitals-top-oilers-4-2-13175949": "2026-12-28",
+  "https://www.vancouverisawesome.com/national-sports/celebrini-helps-sharks-sink-jets-5-0-for-seventh-straight-win-13175951": "2026-12-28",
+  "https://www.vancouverisawesome.com/national-sports/cullens-late-power-play-goal-gives-usa-4-3-win-over-slovakia-at-world-junior-hockey-championship-13175866": "2026-12-28",
+  "https://www.vancouverisawesome.com/national-business/more-than-3200-without-power-as-weather-warnings-expand-across-the-maritimes-13175194": "2026-12-28",
+  "https://www.vancouverisawesome.com/the-mix/more-than-3200-without-power-as-weather-warnings-expand-across-the-maritimes-13175191": "2026-12-28",
+  "https://www.vancouverisawesome.com/national-sports/schultz-hamilton-lead-canada-past-latvia-8-1-at-world-junior-hockey-championship-13175907": "2026-12-28",
+  "https://www.vancouverisawesome.com/the-mix/pickleball-surges-in-asia-with-online-cool-personal-connections-and-financial-incentives-13175864": "2026-12-28",
+  "https://www.vancouverisawesome.com/national-news/environment-canada-says-an-intense-pacific-storm-is-tracking-toward-haida-gwaii-13174815": "2026-12-28",
+  "https://www.vancouverisawesome.com/animal-stories/north-shore-dog-of-the-week-willie-the-westie-has-attitude-13163212": "2026-12-28",
+  "https://www.vancouverisawesome.com/national-sports/new-toronto-maple-leafs-coach-gerard-gallant-eager-to-get-started-13175484": "2026-12-28",
+  "https://www.vancouverisawesome.com/world-news/man-dies-after-california-sikh-temple-shooting-police-say-no-evidence-of-faith-based-hate-crime-13175589": "2026-12-28",
+  "https://www.vancouverisawesome.com/national-news/nanaimo-rcmp-investigate-suspicious-fire-in-vehicle-left-unattended-on-roadside-13175746": "2026-12-28",
+  "https://www.vancouverisawesome.com/bc-news/haida-gwaii-mourns-loss-of-iconic-balance-rock-after-stormy-weekend-bc-mla-13175667": "2026-12-28",
+  "https://dailyhive.com/vancouver/blue-jays-pitcher-morejon-wife-hope-for-cuba": "2026-12-28",
+  "https://globalnews.ca/news/12208556/alberta-bc-special-avalanche-warning/": "2026-12-28",
+  "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/": "2026-12-28",
+  "https://news.gov.bc.ca/stories/special-public-avalanche-warning-extended-for-bc-interior-and-western-alberta-backcountry": "2026-12-28",
+  "https://globalnews.ca/news/12208495/bank-of-canada-no-more-interest-hikes-tiff-macklem/": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883222-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883214-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883215-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883213-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883212-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883209-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883205-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883198-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883197-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883196-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883191-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883192-20261229.htm": "2026-12-28",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883190-20261229.htm": "2026-12-28",
+  "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html": "2026-12-28",
+  "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories": "2026-12-28",
+  "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories": "2026-12-28",
+  "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/": "2026-12-28",
+  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/": "2026-12-28",
+  "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": "2026-12-28",
+  "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/": "2026-12-28",
+  "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535": "2026-12-28",
+  "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502": "2026-12-28",
+  "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495": "2026-12-28",
+  "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss": "2026-12-28",
+  "https://unwire.hk/2026/12/29/iata-power-bank-limit/life-tech/travel/?utm_source=rss&utm_medium=rss&utm_campaign=iata-power-bank-limit": "2026-12-28",
+  "https://unwire.hk/2026/12/29/hkmu-data-breach-dark-web-sale/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hkmu-data-breach-dark-web-sale": "2026-12-28",
+  "https://unwire.hk/2026/12/29/bytedance-pinedrama-us-chart/software/?utm_source=rss&utm_medium=rss&utm_campaign=bytedance-pinedrama-us-chart": "2026-12-28",
+  "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/": "2026-12-28",
+  "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/": "2026-12-28",
+  "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html": "2026-12-28"
  },
  "incidents": [
   {
@@ -8950,6 +9769,19 @@
    "x": 210.5,
    "y": 39.5,
    "label": "烏克蘭國家反腐敗局（NABU）（Kyiv）"
+  },
+  {
+   "name": "加拿大血液服務中心",
+   "region": "北美",
+   "what": "網上預約系統因網絡攻擊暫時停擺，呼籲合資格捐血者直接前往捐血。",
+   "u": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/",
+   "n": "Global News BC",
+   "since": "2026-12-28",
+   "last": "2026-12-28",
+   "s": "s-261228c10",
+   "x": 104.3,
+   "y": 44.6,
+   "label": "加拿大血液服務中心（Ottawa）"
   }
  ],
  "food": [
@@ -9600,6 +10432,46 @@
    "title": "港珠澳大橋「智通行」啟用",
    "why": "合資格跨境私家車免下車過關",
    "s": "s-261228t02"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "",
+   "z": true,
+   "title": "《食物內防腐劑規例》更新標準生效",
+   "why": "本港食品防腐劑新標準過渡期結束，將影響食品進口與業界合規。",
+   "s": null
+  },
+  {
+   "d": "2027-01-01",
+   "t": "",
+   "z": true,
+   "title": "食環署展開打擊網購包裹阻街專項執法",
+   "why": "全港18區約200個黑點將不再作警告直接執法，影響物流運作。",
+   "s": null
+  },
+  {
+   "d": "2027-01-01",
+   "t": "",
+   "z": false,
+   "title": "美國EB-5投資移民一般門檻調升",
+   "why": "一般投資門檻將提高至125萬美元，影響有意透過投資移民赴美人士。",
+   "s": null
+  },
+  {
+   "d": "2026-12-29",
+   "t": "",
+   "z": false,
+   "title": "強勁太平洋風暴料掠過 Haida Gwaii 以西",
+   "why": "北部沿海天氣持續不穩，出發或離島交通須留意。",
+   "s": "s-261228b03"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "",
+   "z": false,
+   "title": "IATA 尿袋上機新規定生效",
+   "why": "超過 100Wh 尿袋禁帶上機，留意手提行李合規",
+   "s": "s-261228t11"
   }
  ],
  "hot": [
@@ -11235,6 +12107,11 @@
    "t": "2026-12-28 13:47",
    "v": 166.9,
    "chg": 0
+  },
+  {
+   "t": "2026-12-28 20:39",
+   "v": 166.9,
+   "chg": 0
   }
  ],
  "hsi": [
@@ -11252,65 +12129,65 @@
   }
  ],
  "comments": {
-  "hk": "內地人才簽注擴至全國配合除夕煙花倒展，跨境交通及零售市道備受關注。",
-  "world": "美軍突襲古巴引發全球強烈反彈，地緣政治風險急劇升溫。",
-  "richmond": "YVR 延誤投訴率全加最低，加上 Oakridge 新站走廊開通，大溫市民出行有好消息。",
-  "bc": "溫哥華島同卑詩南部再遇強風水浸警告，新任省長 Doerkson 亦受訪談施政挑戰。",
-  "canada": "美軍空襲古巴觸發渥京發緊急旅遊警示，加上國民憂網絡攻擊紛提取現金，局勢民生均要留意。",
-  "finance": "美軍打擊古巴疊加 AI 晶片管制，環球股市年尾氣氛急轉審慎，加國讀者更要睇實元旦關稅限期。",
-  "tech": "AI 發展由拼能力轉向拼邊界，從 Anthropic 拆書爭議到微軟呼籲設煞車掣，治理問題愈來愈迫切。",
-  "cyber": "假期網攻未停過，出版巨頭、大學同 IT 平台連環中招，就連大多數加拿大人都準備好應急現金。"
+  "hk": "本港樓價跌勢持續但租金創新高，兒童流感個案增加亦值得家長關注。",
+  "world": "美軍空襲古巴引發國際強烈反彈與斷交危機，成為環球局勢焦點。",
+  "richmond": "今日暫冇大溫新增重點新聞，繼續留意機場表現及市政動態。",
+  "bc": "強風暴迫近 Haida Gwaii，內陸同洛磯山雪崩警告延長，出行前留意天氣。",
+  "canada": "央行行長對現時息率感安心，血庫預約停擺籲親身捐血，加東停電逾三千戶。",
+  "finance": "港股競價時段造好但新股表現分化，市場觀望地緣政局及美元走勢。",
+  "tech": "IATA公布明年起收緊尿袋寄艙限制，市民外遊前務必檢查容量。",
+  "cyber": "加拿大血液服務中心遭網攻影響預約，呼籲市民直接前往捐血。"
  },
  "cache": {
   "wx": {
    "now": {
-    "t": 7,
-    "f": 4,
-    "h": 73,
-    "w": 9,
-    "g": 23,
+    "t": 6,
+    "f": 5,
+    "h": 89,
+    "w": 3,
+    "g": 8,
     "i": "☁️",
     "s": "多雲",
-    "at": "14:00"
+    "at": "21:00"
    },
    "days": [
     {
      "d": "2026-12-28",
-     "i": "☁️",
-     "s": "多雲",
+     "i": "🌦️",
+     "s": "微雨",
      "hi": 8,
      "lo": 5,
-     "p": 45,
+     "p": 61,
      "sr": "09:07",
      "ss": "17:21"
     },
     {
      "d": "2026-12-29",
-     "i": "🌧️",
-     "s": "有雨",
+     "i": "🌦️",
+     "s": "細雨",
      "hi": 9,
      "lo": 6,
-     "p": 81,
+     "p": 75,
      "sr": "09:07",
      "ss": "17:22"
     },
     {
      "d": "2026-12-30",
-     "i": "🌧️",
-     "s": "密毛毛雨",
-     "hi": 7,
-     "lo": 3,
-     "p": 64,
+     "i": "🌦️",
+     "s": "驟雨",
+     "hi": 8,
+     "lo": 4,
+     "p": 100,
      "sr": "09:07",
      "ss": "17:23"
     },
     {
      "d": "2026-12-31",
      "i": "🌦️",
-     "s": "驟雨",
-     "hi": 6,
-     "lo": 2,
-     "p": 37,
+     "s": "微雨",
+     "hi": 7,
+     "lo": 3,
+     "p": 40,
      "sr": "09:07",
      "ss": "17:24"
     },
@@ -11318,68 +12195,68 @@
      "d": "2027-01-01",
      "i": "☁️",
      "s": "多雲",
-     "hi": 3,
+     "hi": 4,
      "lo": 0,
-     "p": 15,
+     "p": 13,
      "sr": "09:07",
      "ss": "17:25"
     },
     {
      "d": "2027-01-02",
-     "i": "🌨️",
-     "s": "有雪",
-     "hi": 3,
+     "i": "☁️",
+     "s": "多雲",
+     "hi": 4,
      "lo": 0,
-     "p": 14,
+     "p": 16,
      "sr": "09:07",
      "ss": "17:26"
     },
     {
      "d": "2027-01-03",
-     "i": "🌦️",
-     "s": "細雨",
-     "hi": 6,
-     "lo": 2,
-     "p": 66,
+     "i": "🌨️",
+     "s": "有雪",
+     "hi": 3,
+     "lo": 1,
+     "p": 70,
      "sr": "09:06",
      "ss": "17:27"
     },
     {
      "d": "2027-01-04",
      "i": "🌦️",
-     "s": "毛毛雨",
+     "s": "細雨",
      "hi": 7,
-     "lo": 3,
-     "p": 62,
+     "lo": 2,
+     "p": 69,
      "sr": "09:06",
      "ss": "17:28"
     },
     {
      "d": "2027-01-05",
-     "i": "🌧️",
-     "s": "有雨",
-     "hi": 6,
+     "i": "🌦️",
+     "s": "驟雨",
+     "hi": 7,
      "lo": 4,
-     "p": 59,
+     "p": 57,
      "sr": "09:06",
      "ss": "17:29"
     },
     {
      "d": "2027-01-06",
-     "i": "🌧️",
-     "s": "有雨",
-     "hi": 8,
-     "lo": 5,
-     "p": 74,
+     "i": "🌦️",
+     "s": "細雨",
+     "hi": 6,
+     "lo": 3,
+     "p": 72,
      "sr": "09:06",
      "ss": "17:30"
     },
     {
      "d": "2027-01-07",
      "i": "🌦️",
-     "s": "細雨",
-     "hi": 8,
-     "lo": 5,
+     "s": "毛毛雨",
+     "hi": 9,
+     "lo": 6,
      "p": 57,
      "sr": "09:06",
      "ss": "17:32"
@@ -11387,30 +12264,30 @@
     {
      "d": "2027-01-08",
      "i": "🌦️",
-     "s": "微雨",
-     "hi": 8,
+     "s": "細雨",
+     "hi": 7,
      "lo": 5,
-     "p": 72,
+     "p": 47,
      "sr": "09:05",
      "ss": "17:33"
     },
     {
      "d": "2027-01-09",
      "i": "🌦️",
-     "s": "細雨",
-     "hi": 7,
-     "lo": 5,
-     "p": 65,
+     "s": "驟雨",
+     "hi": 8,
+     "lo": 4,
+     "p": 48,
      "sr": "09:05",
      "ss": "17:34"
     },
     {
      "d": "2027-01-10",
-     "i": "☁️",
-     "s": "多雲",
+     "i": "🌦️",
+     "s": "微雨",
      "hi": 7,
-     "lo": 4,
-     "p": 57,
+     "lo": 2,
+     "p": 58,
      "sr": "09:04",
      "ss": "17:35"
     }
@@ -11424,31 +12301,22 @@
    }
   ],
   "hk": {
-   "t": 16,
-   "h": 58,
-   "i": "☁️",
-   "at": "2026-12-29 05:00",
+   "t": 19,
+   "h": 53,
+   "i": "🌤️",
+   "at": "2026-12-29 11:00",
    "sr": "07:02",
    "ss": "17:49",
    "warn": [],
-   "general": "隨著冬季季候風緩和，未來一兩日廣東沿岸地區氣溫回升。預料一道冷鋒會在除夕至元旦晚間橫過華南沿岸地區，該區氣溫再度下降。受隨後的季候風及其補充持續影響，週末至下週中期廣東沿岸早晚相當清涼，內陸地區寒冷。",
+   "general": "現時影響廣東沿岸的冬季季候風會逐漸被一股偏東氣流取代，未來一兩日該區氣溫進一步回升。預料一道冷鋒會在除夕夜至元旦早上橫過華南沿岸，該區氣溫再度下降。受隨後的季候風影響，週末至下週初廣東沿岸早晚相當清涼，內陸地區寒冷。預料一股季候風補充會在下週中期影響華南，該區氣溫持續偏低。",
    "days": [
-    {
-     "d": "20261229",
-     "wk": "星期二",
-     "i": "🌤️",
-     "hi": 21,
-     "lo": 14,
-     "s": "短暫時間有陽光",
-     "p": "低"
-    },
     {
      "d": "20261230",
      "wk": "星期三",
      "i": "🌤️",
      "hi": 22,
-     "lo": 19,
-     "s": "大致多雲。早晚有一兩陣微雨，日間短暫時間有陽光",
+     "lo": 18,
+     "s": "部分時間有陽光",
      "p": "低"
     },
     {
@@ -11457,7 +12325,7 @@
      "i": "🌤️",
      "hi": 24,
      "lo": 20,
-     "s": "部分時間有陽光。初時有一兩陣微雨，能見度較低。日間溫暖",
+     "s": "部分時間有陽光。初時能見度較低。早晚有一兩陣微雨。日間溫暖",
      "p": "低"
     },
     {
@@ -11466,7 +12334,7 @@
      "i": "❄️",
      "hi": 21,
      "lo": 16,
-     "s": "大致多雲。日間短暫時間有陽光。天氣轉涼",
+     "s": "大致多雲。初時有一兩陣微雨。日間短暫時間有陽光及乾燥。天氣轉涼",
      "p": "低"
     },
     {
@@ -11475,14 +12343,14 @@
      "i": "❄️",
      "hi": 19,
      "lo": 14,
-     "s": "大致多雲。早晚有一兩陣微雨，天氣清涼。日間部分時間天色明朗",
+     "s": "短暫時間有陽光。早晚清涼。日間乾燥",
      "p": "低"
     },
     {
      "d": "20270103",
      "wk": "星期日",
      "i": "🌤️",
-     "hi": 18,
+     "hi": 17,
      "lo": 13,
      "s": "短暫時間有陽光。早上相當清涼。日間乾燥",
      "p": "低"
@@ -11491,18 +12359,18 @@
      "d": "20270104",
      "wk": "星期一",
      "i": "🌤️",
-     "hi": 19,
+     "hi": 20,
      "lo": 15,
-     "s": "短暫時間有陽光。早上清涼",
+     "s": "部分時間有陽光。早上清涼",
      "p": "低"
     },
     {
      "d": "20270105",
      "wk": "星期二",
      "i": "🌤️",
-     "hi": 19,
-     "lo": 14,
-     "s": "大致多雲及有一兩陣微雨。日間短暫時間有陽光。晚上氣溫下降",
+     "hi": 20,
+     "lo": 15,
+     "s": "短暫時間有陽光。晚上有一兩陣微雨，氣溫下降",
      "p": "低"
     },
     {
@@ -11511,7 +12379,16 @@
      "i": "❄️",
      "hi": 17,
      "lo": 13,
-     "s": "大致多雲。初時有一兩陣微雨。日間短暫時間有陽光及乾燥。早上相當清涼",
+     "s": "大致多雲。初時有一兩陣微雨。日間短暫時間有陽光。早晚相當清涼",
+     "p": "低"
+    },
+    {
+     "d": "20270107",
+     "wk": "星期四",
+     "i": "❄️",
+     "hi": 17,
+     "lo": 12,
+     "s": "大致天晴及乾燥。早上寒冷",
      "p": "低"
     }
    ]
@@ -12351,10 +13228,6 @@
   ],
   "spx": [
    [
-    "2026-12-10",
-    7046.57
-   ],
-   [
     "2026-12-11",
     7066.17
    ],
@@ -12389,6 +13262,10 @@
    [
     "2026-12-23",
     7378.44
+   ],
+   [
+    "2026-12-24",
+    7430.93
    ]
   ],
   "ndq": [
@@ -12435,10 +13312,6 @@
   ],
   "btc": [
    [
-    "2026-12-18 17:00",
-    45715.36258002627
-   ],
-   [
     "2026-12-19 17:00",
     47042.90176835236
    ],
@@ -12475,8 +13348,12 @@
     49237.51602701338
    ],
    [
-    "2026-12-28 14:06",
-    48691.667557720335
+    "2026-12-28 17:00",
+    48988.812189241035
+   ],
+   [
+    "2026-12-28 20:59",
+    49093.99254552036
    ]
   ],
   "boc": [
@@ -15298,7 +16175,7 @@
     "n": "香港政府新聞公報",
     "t": "hk"
    },
-   95,
+   99,
    ""
   ],
   [
@@ -15679,7 +16556,7 @@
   ]
  ],
  "built": {
-  "data": "2026-12-28T13:47-07:00",
-  "full": "2026-12-28T13:47-07:00"
+  "data": "2026-12-28T20:39-07:00",
+  "full": "2026-12-28T20:39-07:00"
  }
 }

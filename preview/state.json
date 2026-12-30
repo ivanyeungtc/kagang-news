@@ -168,13 +168,22 @@
    ],
    "pub": "2026-12-29T04:43-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261229-H03.jpg",
+    "cap": "香港瑪麗醫院",
+    "by": "Plus903",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Queen_Mary_Hospital,_Hong_Kong.jpg",
+    "w": 640,
+    "h": 480
+   },
    "q": [
     "Queen Mary Hospital Hong Kong"
    ],
    "rel": null,
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261229f02",
@@ -197,14 +206,23 @@
    ],
    "pub": "2026-12-29T02:10-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261229-F02.jpg",
+    "cap": "香港金融管理局總部",
+    "by": "Alan Mak",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Monetary_Authority.jpg",
+    "w": 640,
+    "h": 479
+   },
    "q": [
     "Hong Kong Monetary Authority",
     "Two International Finance Centre"
    ],
    "rel": null,
    "check": "官方公布",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261229t01",
@@ -255,7 +273,8 @@
    ],
    "rel": null,
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261229h04",
@@ -393,14 +412,23 @@
    ],
    "pub": "2026-12-28T21:52-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261229-H07.jpg",
+    "cap": "食物環境衞生署的標緻牌車輛",
+    "by": "Thehistorianisaac",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peugeot_partner_HKFEHD.jpg",
+    "w": 640,
+    "h": 288
+   },
    "q": [
     "Food and Environmental Hygiene Department Hong Kong",
     "Hong Kong street"
    ],
    "rel": null,
    "check": "單一來源（SCMP）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261229w01",
@@ -653,7 +681,8 @@
     "title": "美軍空襲古巴哈瓦那軍事設施　古巴宣布斷交並批評美方侵略"
    },
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261229w04",
@@ -819,14 +848,23 @@
    ],
    "pub": "2026-12-29T06:45-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261229-T02.jpg",
+    "cap": "特斯拉 Model Y",
+    "by": "Alexander Migl",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_1X7A6211.jpg",
+    "w": 640,
+    "h": 346
+   },
    "q": [
     "Tesla Model 3 door handle",
     "Tesla Model Y"
    ],
    "rel": null,
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261229w06",
@@ -1148,7 +1186,8 @@
    ],
    "rel": null,
    "check": "單一來源（Daily Hive）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261229b01",
@@ -1634,14 +1673,23 @@
    ],
    "pub": "2026-12-29T05:30-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261229-F06.jpg",
+    "cap": "國資委西便門辦公區",
+    "by": "N509FZ",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SASAC_Xibianmen_Office_(20250517182254).jpg",
+    "w": 640,
+    "h": 427
+   },
    "q": [
     "State-owned assets supervision and administration commission",
     "Beijing corporate office"
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261229f07",
@@ -1664,14 +1712,23 @@
    ],
    "pub": "2026-12-29T04:03-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261229-F07.jpg",
+    "cap": "中電位於香港沙田石門的辦公地點",
+    "by": "Singhuikui3loung",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_Shek_Mun_6_On_Lai_Street_CLP_Power_Hong_Kong_Shatin_Centre_New_Commerce_Centre_Sept-2012.JPG",
+    "w": 640,
+    "h": 480
+   },
    "q": [
     "CLP Power Hong Kong",
     "Power station China"
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261229f08",
@@ -1701,7 +1758,8 @@
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261229f09",
@@ -1724,14 +1782,23 @@
    ],
    "pub": "2026-12-29T02:23-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261229-F09.jpg",
+    "cap": "中國人民銀行總部",
+    "by": "Max12Max",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:People%27s_Bank_of_China_Headquarter,_Beijing.jpg",
+    "w": 640,
+    "h": 480
+   },
    "q": [
     "People's Bank of China",
     "Chinese currency and finance"
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261229f10",
@@ -1761,7 +1828,8 @@
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261229f11",
@@ -1791,7 +1859,8 @@
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261229t03",
@@ -1821,7 +1890,8 @@
    ],
    "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261229t04",
@@ -2750,6 +2820,991 @@
    "check": "單一來源（DataBreaches.net）",
    "single": 1,
    "tried": 1
+  },
+  {
+   "id": "s-261229h09",
+   "sid": "261229-H09",
+   "tab": "hk",
+   "title": "香港意大利工作假期計劃明年初實施　每年設500名額可逗留一年",
+   "summary": "香港同意大利嘅雙邊工作假期計劃將於2027年1月1日起接受申請，每年名額500個。18至30歲嘅香港同意大利青年可以前往對方地區旅遊同逗留最多12個月，期間可從事短暫工作或修讀短期課程。",
+   "why": "",
+   "impact": "m",
+   "detail": "成功申請者喺12個月嘅逗留期間，可以喺當地從事短暫工作以賺取旅費，或者修讀短期課程。喺意大利工作嘅上限為總共六個月，並受限於同一僱主工作不得超過三個月。香港申請人可透過意大利駐香港總領事館網站了解簽證詳情。",
+   "analysis": "工作假期計劃涵蓋至意大利，為香港年輕人提供更多多元國際交流選項，預計申請反應會相當踴躍。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883372-20261230.htm",
+     "p": "港意工作假期計劃本周五起接受申請，青年可赴當地逗留最長12個月。"
+    },
+    {
+     "n": "香港政府新聞公報",
+     "g": "infogov",
+     "o": 1,
+     "u": "https://www.info.gov.hk/gia/general/202612/30/P2026122900251.htm",
+     "p": "勞工處公布計劃於2027年1月1日開始接受申請，每年名額各500個。"
+    },
+    {
+     "n": "SCMP",
+     "g": "scmp",
+     "o": 0,
+     "u": "https://www.scmp.com/news/hong-kong/society/article/3379800/working-holiday-visas-italy-open-young-hongkongers-january-1",
+     "p": "香港青年喺意大利工作總計不可超過六個月，同一僱主限制最長三個月。"
+    }
+   ],
+   "pub": "2026-12-29T20:00-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Consulate General of Italy Hong Kong",
+    "Rome Italy",
+    "Hong Kong Immigration Department"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261229h10",
+   "sid": "261229-H10",
+   "tab": "hk",
+   "title": "啟德郵輪碼頭批出十年新租約　2028年生效設四項營運指標",
+   "summary": "文化體育及旅遊局宣布，將啟德郵輪碼頭未來十年的營運及管理租約批予「香港郵輪碼頭管理有限公司」，由2028年6月1日起生效。新租約引入四項關鍵績效指標（KPI），加強監察營運商表現。",
+   "why": "",
+   "impact": "l",
+   "detail": "新租約固定租金每月約為41.7萬港元，浮動租金按年度總收入8%計算。若未達標，相關補償條款將喺租約第三年起生效。",
+   "analysis": "新租約引入具體KPI同懲罰機制，有助推動營運商改善經營策略，提升香港作為母港嘅吸引力。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883374-20261230.htm",
+     "p": "政府批出啟德郵輪碼頭十年租約予港郵，2028年6月生效並引入四項KPI。"
+    },
+    {
+     "n": "香港政府新聞公報",
+     "g": "infogov",
+     "o": 1,
+     "u": "https://www.info.gov.hk/gia/general/202612/30/P2026123000175.htm",
+     "p": "招標採用雙信封制，新租約設月租41.7萬港元及8%收入浮動租金。"
+    },
+    {
+     "n": "SCMP",
+     "g": "scmp",
+     "o": 0,
+     "u": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379769/new-consortium-awarded-10-year-contract-run-hong-kongs-kai-tak-cruise-terminal",
+     "p": "當局提高營運績效要求，要求營運商在郵輪停泊同商業區租用率上達到目標。"
+    }
+   ],
+   "pub": "2026-12-29T20:00-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261229-H10.jpg",
+    "cap": "啟德郵輪碼頭公園",
+    "by": "Dltl2010",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kai_Tak_Cruise_Terminal_Park.JPG",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Kai Tak Cruise Terminal Hong Kong",
+    "Victoria Harbour Hong Kong"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261229h11",
+   "sid": "261229-H11",
+   "tab": "hk",
+   "title": "社區藥物名冊即日起推出　涵蓋151項藥物基層醫療病人受惠",
+   "summary": "醫務衞生局即日起推出社區藥物名冊，涵蓋151項藥物，較原有多出38項，加入泌尿科、眼科同皮膚科等疾病用藥。參與基層醫療共治網絡嘅病人均可受惠。",
+   "why": "",
+   "impact": "m",
+   "detail": "收費方面，第一層非專利藥物每項每星期2港元；第二層專利藥物每項每星期30港元，約為市價一成至三分之一。家庭醫生指出，名冊擴充後能讓醫生有更多調校高血壓同膽固醇藥物嘅選項。",
+   "analysis": "擴大社區藥物名冊有助將慢性病患者留在基層醫療體系管理，紓緩公立醫院門診負擔。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883389-20261230.htm",
+     "p": "社區藥物名冊即日實施，家庭醫生指可提供更多非他丁類等精準藥物選擇。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883380-20261230.htm",
+     "p": "名冊涵蓋151項藥物，專利藥物收費每項每星期30港元。"
+    }
+   ],
+   "pub": "2026-12-29T21:36-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Hong Kong doctor medicine pharmacy",
+    "Hong Kong General Outpatient Clinic"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261229h12",
+   "sid": "261229-H12",
+   "tab": "hk",
+   "title": "政府公布指定培訓簽證實施方案　非本地人可來港修讀一年內課程",
+   "summary": "政府公布新增「指定培訓計劃」簽證類別嘅實施方案，容許非本地人士來港修讀獲政府認可、一年或以下嘅指定培訓課程。預計最快喺2027年第一季開放個人申請。",
+   "why": "",
+   "impact": "l",
+   "detail": "政府強調此簽證旨在助力香港發展成為區域培訓中心，並非引入外地人才嘅措施。參與嘅培訓機構同課程須經相關政策局或部門嚴格審批，確保唔會影響本地人士嘅培訓機會。",
+   "analysis": "推出指定培訓簽證有助吸引周邊地區人才來港受訓，鞏固香港喺專業培訓領域嘅區域樞紐地位。",
+   "src": [
+    {
+     "n": "香港政府新聞公報",
+     "g": "infogov",
+     "o": 1,
+     "u": "https://www.info.gov.hk/gia/general/202612/30/P2026123000213.htm",
+     "p": "保安局同入境處新增指定培訓計劃簽證，設有嚴格審批及監察機制。"
+    },
+    {
+     "n": "SCMP",
+     "g": "scmp",
+     "o": 0,
+     "u": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379807/hong-kong-rolls-out-new-visa-non-locals-attend-full-time-training-courses",
+     "p": "新簽證適用於一年或以下嘅認可培訓課程，航空等業界預期受惠。"
+    }
+   ],
+   "pub": "2026-12-30T01:00-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261229-H12.jpg",
+    "cap": "灣仔入境事務大樓",
+    "by": "LN9267",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wan_Chai_Immigration_Tower_26-01-2023.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Hong Kong Immigration Tower Wan Chai",
+    "Hong Kong International Airport Aviation Academy"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261229w09",
+   "sid": "261229-W09",
+   "tab": "world",
+   "title": "內地公布2027以舊換新政策　首購新能源車納補貼剔除電視手機",
+   "summary": "內地多部門公布2027年大規模設備更新同消費品以舊換新政策。新一年政策首度將首次購買新能源汽車納入補貼範圍，但電視、手機、冰箱等傳統家電類別將不再享有國家補貼。",
+   "why": "",
+   "impact": "m",
+   "detail": "家居換新方面，補貼將精準投放喺安全、適老同智能剛需，包括廚房燃氣安防配件、一級能效燃氣灶同熱水器、浴室節水器具，以及加裝長者扶手、淋浴椅同家庭清潔機器人等。北方地區符合八年報廢標準嘅燃氣壁掛爐換新亦可獲國補。",
+   "analysis": "內地國補轉向注重安全防護、適老化改造同智能升級，反映消費刺激政策正朝精準同高質量方向微調。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883347-20261230.htm",
+     "p": "內地2027年以舊換新政策首度納入首購新能源車，但家電補貼剔除電視手機同冰箱。"
+    }
+   ],
+   "pub": "2026-12-29T18:15-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Electric vehicle charging China",
+    "Smart home appliances China"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261229w10",
+   "sid": "261229-W10",
+   "tab": "world",
+   "title": "中國一夜採購逾70萬噸美國大豆　邁向履行2500萬噸採購承諾",
+   "summary": "中國買家喺一夜之間向美國下單採購超過70萬公噸大豆。呢個係中美元首本月早前會面以來，中方首次大規模採購美國大豆，顯著推進完成年度2,500萬公噸嘅採購承諾。",
+   "why": "中美大宗農產品貿易持續履約，顯示兩國經貿關係保持互動，有利全球糧食市場價格穩定。",
+   "impact": "m",
+   "detail": "美國總統特朗普與國家主席習近平日前會晤後，中方承諾擴大農產品採購。今次單日大規模下單，令中國朝向落實全年度2,500萬噸大豆嘅採購目標邁出關鍵一步。",
+   "analysis": "中方履約採購美國大豆有助緩和中美經貿張力，亦為新一年兩國農產品貿易奠定平穩基調。",
+   "src": [
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261229-%E4%B8%AD%E5%9C%8B%E4%B8%80%E5%A4%9C%E8%B2%B7%E5%85%A5%E9%80%BE70%E8%90%AC%E5%99%B8%E7%BE%8E%E5%9C%8B%E5%A4%A7%E8%B1%86-%E8%B7%9D2500%E8%90%AC%E5%99%B8%E6%8E%A1%E8%B3%BC%E6%89%BF%E8%AB%BE%E7%9B%AE%E6%A8%99%E6%9B%B4%E9%80%B2%E4%B8%80%E6%AD%A5",
+     "p": "中國買家單日採購逾70萬噸美國大豆，係中美元首會面後首度大規模下單。"
+    }
+   ],
+   "pub": "2026-12-29T14:34-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Soybean field harvest USA",
+    "Cargo ship bulk carrier portal"
+   ],
+   "rel": null,
+   "check": "單一來源（法國國際廣播電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261229w11",
+   "sid": "261229-W11",
+   "tab": "world",
+   "title": "解放軍南部戰區與海警　喺黃岩島領海周邊展開警巡及執法",
+   "summary": "解放軍南部戰區組織海空兵力，喺黃岩島領海領空同周邊區域展開戰備警巡。同日，中國海警亦喺相關海域進行執法巡查，強調維護國家領土主權。",
+   "why": "南海地緣局勢牽動東亞區域安全同周邊航道穩定，關注亞洲時局嘅讀者值得留心。",
+   "impact": "l",
+   "detail": "央視報道指出，南部戰區同海警本月以來持續加強黃岩島領海同周邊海空域嘅巡邏警戒與執法巡查，依法處置非法侵權船隻，進一步強化管控力度。",
+   "analysis": "中方持續喺黃岩島周邊常態化警巡同執法，旨在凸顯主權主張同對爭議海域嘅實際管控能力。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883394-20261230.htm",
+     "p": "解放軍南部戰區同中國海警同日喺黃岩島領海周邊展開戰備警巡及執法巡查。"
+    }
+   ],
+   "pub": "2026-12-30T00:43-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "China Coast Guard ship",
+    "South China Sea aerial view"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261229w12",
+   "sid": "261229-W12",
+   "tab": "world",
+   "title": "金正恩稱對特朗普仍有好感　指若美撤敵對政策可友好相處",
+   "summary": "朝鮮領導人金正恩發表年終施政演說，表示對美國總統特朗普仍懷有好感，若美方撤銷對平壤嘅敵對政策，朝方願意友好相處。但他對韓國態度強硬，指韓國係最須排斥嘅對象；韓國青瓦台回應稱會全力推動美朝重啟對話。",
+   "why": "朝鮮半島地緣政治發展直接關乎東北亞局勢同國際核安全。",
+   "impact": "m",
+   "detail": "金正恩認同兩個具備強大核能力嘅國家最高領導人維持良好關係並非壞事。另一方面，金正恩重申韓國係最應警戒嘅對象，朝軍單日動員最多7,000名軍人投入邊境要塞化工程。韓國青瓦台則強調，韓國喺半島不生戰同無核化目標下，願意發揮斡旋作用推動朝美對話。",
+   "analysis": "金正恩演說展示對美彈性同對韓強硬嘅雙軌策略，為未來與特朗普政府進行潛在接觸留下契機。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883386-20261230.htm",
+     "p": "韓國青瓦台回應金正恩演說，表示會喺韓美合作基礎上推動重啟朝美對話。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883335-20261230.htm",
+     "p": "金正恩表示對特朗普有好感，若美方撤銷敵對政策，朝鮮冇理由唔同美國友好相處。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612300099.aspx",
+     "p": "金正恩年終演說談及洲際飛彈部署，分析指佢對明年與特朗普會面持開放態度。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202612300092.aspx",
+     "p": "金正恩重申韓國係最應警戒及無條件排斥嘅對象，北韓動員軍人強化邊境。"
+    }
+   ],
+   "pub": "2026-12-29T16:35-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Kim Jong Un North Korea",
+    "Cheong Wa Dae Seoul"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261229v07",
+   "sid": "261229-V07",
+   "tab": "richmond",
+   "title": "美軍空襲古巴波及 YVR　往返當地航班出現延誤取消",
+   "summary": "美軍喺 12 月 29 號空襲古巴引發連鎖反應，溫哥華國際機場（YVR）往返古巴嘅航班開始受到影響。航空公司陸續出現航班延誤同取消情況，打亂部分旅客嘅假期行程。",
+   "why": "如果 Richmond 居民或者親友原本打算趁聖誕新年假期飛去古巴度假，就要即刻向航空公司查清楚最新航班變動。",
+   "impact": "m",
+   "detail": "美古衝突持續多年，但今次空襲直接導致 YVR 嘅航班運作受阻。機場方面提醒受影響乘客喺出發去機場前先核實航班狀況。",
+   "analysis": "加勒比海航線一向係大溫居民避寒熱門選擇，地緣衝突升級勢必令航空公司被逼繞道甚至停飛。預料未來幾日退款同改票求助會激增，旅客應做好行程報銷嘅心理準備。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/travel/cuba-us-vancouver-flights-yvr-dec-2026-13178998",
+     "p": "溫哥華國際機場因美軍空襲古巴，喺 12 月 29 號出現航班延誤同取消"
+    }
+   ],
+   "pub": "2026-12-29T16:30-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261229-V07.jpg",
+    "cap": "溫哥華國際機場航廈",
+    "by": "Weixi Zeng",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Terminal_of_Vancouver_Intl_Airport_-_panoramio.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Vancouver International Airport terminal",
+    "YVR airport tarmac",
+    "commercial airplane gate"
+   ],
+   "rel": {
+    "d": "2026-12-28",
+    "id": "s-261228c01",
+    "title": "美軍空襲古巴海軍船廠　Carney 籲美方尊重古巴主權"
+   },
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261229v08",
+   "sid": "261229-V08",
+   "tab": "richmond",
+   "title": "Steveston 貨車疑扯斷電纜　現場交通一度受阻改道",
+   "summary": "Richmond 嘅 Steveston 社區喺 12 月 29 號發生一宗交通事故，一架貨車懷疑撞斷上空嘅電訊線路。現場路段一度需要封鎖並實施交通改道，其後交通恢復正常。",
+   "why": "Steveston 係華人日常生活同買餸常經之地，電訊線路受損可能短暫波及附近網絡，路面封閉亦會延誤通勤。",
+   "impact": "l",
+   "detail": "事發喺星期二，相關部門喺事發後派員到場處理垂落嘅電纜並疏導車流。",
+   "analysis": "大溫沿海社區部分舊街區嘅架空電纜高度較低，大型工程車出入容易引發意外。市政當局未來可能需要檢視大型車輛進入歷史街區嘅指引。",
+   "src": [
+    {
+     "n": "Richmond News",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.richmond-news.com/local-news/steveston-bc-traffic-briefly-rerouted-after-truck-allegedly-hits-wires-13179022",
+     "p": "一架貨車喺 Steveston 撞倒電訊電纜導致交通短暫改道"
+    }
+   ],
+   "pub": "2026-12-29T14:38-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（Richmond News）",
+   "single": 1
+  },
+  {
+   "id": "s-261229v09",
+   "sid": "261229-V09",
+   "tab": "richmond",
+   "title": "大溫風暴潮水浸警告持續　除夕料轉乾高山有雪",
+   "summary": "大溫哥華地區受特大天文潮（King Tide）同連場風暴夾擊，氣象部門喺 12 月 29 號繼續發出沿岸水浸警告。不過天氣預報顯示，除夕當日將會轉乾，山區則會有降雪。",
+   "why": "居住喺 Richmond 等沿海同低窪地區嘅居民，喺新年除夕前依然要提防海潮水位暴漲倒灌，沿岸漫步要遠離防波堤。",
+   "impact": "m",
+   "detail": "連續兩場風暴帶來強風雨水，加上海洋特大天文潮位，令沿岸低窪地帶面臨較高淹浸風險。好消息係天氣將會喺除夕好轉轉晴，市民外出慶祝唔使冒雨迎新年。",
+   "analysis": "冬季天文大潮加上太平洋風暴頻密，近年對低窪堤壩形成常態化考驗。除夕放晴雖然有利市民出外跨年，但山區降雪會增加滑雪道路嘅防滑要求。",
+   "src": [
+    {
+     "n": "Richmond News",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.richmond-news.com/highlights/vancouver-weather-storms-king-tide-snow-dec-2026-13177729",
+     "p": "大溫受風暴同特大天文潮影響維持水浸警告，除夕預計天氣轉乾"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/local-weather/vancouver-weather-storms-king-tide-snow-dec-2026-13177729",
+     "p": "預報指除夕將轉乾且山上有雪，但 29 號沿岸水浸警報依然生效"
+    }
+   ],
+   "pub": "2026-12-29T14:45-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "king tide flooding Vancouver",
+    "English Bay storm surge seawall",
+    "Metro Vancouver coastal flood"
+   ],
+   "rel": {
+    "d": "2026-12-27",
+    "id": "s-261227v01",
+    "title": "溫哥華發沿岸水浸警告　高潮位淹過碼頭海傍"
+   },
+   "check": "單一來源（Richmond News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261229b06",
+   "sid": "261229-B06",
+   "tab": "bc",
+   "title": "New Westminster 公園雙重刺傷案　傷者送院再爆襲擊",
+   "summary": "New Westminster 警方喺節禮日（Boxing Day）處理一宗暴力案件，當地一個公園先發生雙重刺傷案。事件其後蔓延至 Royal Columbian Hospital，醫院內再次爆發騷亂同襲擊事件，警方隨後拘捕多人。",
+   "why": "Royal Columbian Hospital 係菲沙衛生局主要創傷中心，治安事件直接影響公立醫院急症室運作同大溫就醫患者嘅安全。",
+   "impact": "l",
+   "detail": "警方表示喺公園持刀傷人案發生後，相關涉案人士轉移到急症室附近再起爭執打鬥，現場警員即時採取拘捕行動平息事件。",
+   "analysis": "幫派或街頭仇怨延伸至急症室等公共醫療設施，突顯醫院保安漏洞。前線醫護喺假期面對治安威脅，可能促使衛生當局再度收緊探訪同門禁政策。",
+   "src": [
+    {
+     "n": "Global News BC",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12209521/new-westminster-double-stabbing-hospital-assault/",
+     "p": "New Westminster 一個公園喺節禮日發生雙重刺傷案，隨後喺醫院再爆衝突，警方拘捕多人"
+    }
+   ],
+   "pub": "2026-12-29T16:25-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（Global News BC）",
+   "single": 1
+  },
+  {
+   "id": "s-261229b07",
+   "sid": "261229-B07",
+   "tab": "bc",
+   "title": "卑詩新民主黨過渡黨魁談重組　Whiteside 稱屬馬拉松非短跑",
+   "summary": "卑詩新民主黨（NDP）過渡黨魁 Jennifer Whiteside 接受訪問，講述黨內喺省選後嘅重建方向。佢形容重組政黨係一場馬拉松而唔係短跑，需要時間重新凝聚力量。",
+   "why": "省級主要反對黨嘅政治走向，關係到省議會對新省長執政方針同民生政策嘅監察力度。",
+   "impact": "l",
+   "detail": "Whiteside 表示黨內目前正專注檢討同重整基層架構，為未來嘅議會挑戰做好準備。",
+   "analysis": "新民主黨痛失執政權後元氣大傷，過渡領導層目前策略顯然以穩住陣腳為主。面對省內經濟同治安訴求，在野黨如何挽回溫和選民信任將係關鍵挑戰。",
+   "src": [
+    {
+     "n": "The Tyee",
+     "g": "tyee",
+     "o": 0,
+     "u": "https://thetyee.ca/News/2026/12/30/Jennifer-Whiteside-Marathon-Not-Sprint/",
+     "p": "卑詩新民主黨過渡黨魁 Jennifer Whiteside 接受專訪稱重建政黨係馬拉松唔係短跑"
+    }
+   ],
+   "pub": "2026-12-30T01:40-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261229-B07.jpg",
+    "cap": "加拿大卑詩省議會大廈",
+    "by": "Michal Klajban",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:British_Columbia_Parliament_Building_in_Victoria,_British_Columbia,_Canada_07.jpg",
+    "w": 640,
+    "h": 491
+   },
+   "q": [
+    "BC Legislature Victoria",
+    "British Columbia parliament buildings",
+    "BC NDP podium"
+   ],
+   "rel": null,
+   "check": "單一來源（The Tyee）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261229c06",
+   "sid": "261229-C06",
+   "tab": "canada",
+   "title": "安省癱瘓男子植入腦機晶片　成全加六名受惠者之一",
+   "summary": "安省一名因嚴重車禍導致頸部以下癱瘓嘅男子，成功植入 Elon Musk 旗下 Neuralink 研發嘅腦部晶片。佢而家成為加拿大六名植入呢款晶片嘅病人之一，並藉此重新獲得部分自主生活能力。",
+   "why": "腦機介面臨床應用突破為重度傷殘家庭帶嚟新希望，反映加國醫療監管機構對前沿科技療法態度逐步開放。",
+   "impact": "l",
+   "detail": "該名男子植入嘅晶片大細如同兩毫子硬幣，令佢可以透過大腦訊號直接控制電子設備，大幅減輕對日常護理嘅依賴。",
+   "analysis": "神經科技從純概念走入加國臨床，為截癱患者開拓咗重新溝通同工作嘅可能性。不過高昂成本同長期腦部排斥風險，仍係普及化前必須克服嘅難題。",
+   "src": [
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12204945/paralyzed-ont-man-one-of-6-canadians-with-elon-musks-neuralink-brain-chip/",
+     "p": "安省一名癱瘓男子成為加拿大六名植入 Neuralink 腦部晶片嘅患者之一"
+    }
+   ],
+   "pub": "2026-12-29T15:49-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（Global News）",
+   "single": 1
+  },
+  {
+   "id": "s-261229c07",
+   "sid": "261229-C07",
+   "tab": "canada",
+   "title": "Halifax 機場安全威脅證實虛驚　警方調查後縮減戒備",
+   "summary": "新斯科舍省皇家騎警表示，早前針對 Halifax 機場嘅一宗安全威脅經過深入調查後，證實並冇事實根據（unfounded）。現場戒備嘅警員目前已經陸續撤離，機場運作恢復如常。",
+   "why": "加國主要機場安全警報解除，確保全國年終航班樞紐連接暢通，減低跨省旅客滯留風險。",
+   "impact": "l",
+   "detail": "騎警接報後一度增派人手前往現場封鎖調查，核實冇實質危險之後隨即調低戒備級別。",
+   "analysis": "年底假期屬於機場客流最高峰期，執法部門對任何恐嚇訊息都必須從嚴處理。雖然證實係虛驚，但迅速排查避免咗大規模航班延誤嘅連鎖反應。",
+   "src": [
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12209250/halifax-airport-threat/",
+     "p": "皇家騎警確認針對 Halifax 機場嘅威脅虛驚一場並已縮減警力"
+    }
+   ],
+   "pub": "2026-12-29T13:05-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（Global News）",
+   "single": 1
+  },
+  {
+   "id": "s-261229f12",
+   "sid": "261229-F12",
+   "tab": "finance",
+   "title": "Oracle傳向Broadcom買157億美元晶片　租俾OpenAI減依賴",
+   "summary": "據The Information報道，Oracle安排向Broadcom採購價值高達157億美元嘅客製化AI晶片，並計劃買入後租俾OpenAI使用。報道指呢批專門設計嘅處理器，有望減低OpenAI喺推論運算上對Nvidia嘅依賴。",
+   "why": "",
+   "impact": "m",
+   "detail": "",
+   "analysis": "大型雲端同AI公司轉向客製化晶片，顯示算力供應鏈競爭正由單一龍頭走向多元化。不過交易仲係傳聞階段，對Nvidia同Broadcom實際盈利嘅影響仍有待雙方證實。",
+   "src": [
+    {
+     "n": "CNBC",
+     "g": "cnbc",
+     "o": 0,
+     "u": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+     "p": "CNBC引述The Information指，Oracle擬籌高達157億美元向Broadcom買客製化晶片租予OpenAI，以減少對Nvidia推論晶片嘅依賴。"
+    }
+   ],
+   "pub": "2026-12-29T23:23-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261229-F12.jpg",
+    "cap": "Broadcom總部",
+    "by": "Coolcaesar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Broadcom_Headquarters_San_Jose.jpg",
+    "w": 640,
+    "h": 393
+   },
+   "q": [
+    "Oracle Corporation headquarters",
+    "Broadcom Inc",
+    "data center servers"
+   ],
+   "rel": null,
+   "check": "單一來源（CNBC）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261229f13",
+   "sid": "261229-F13",
+   "tab": "finance",
+   "title": "日股全年升逾21%連升四年　韓股最後交易日跌逾1%",
+   "summary": "日本同韓國股市喺2026年最後一個交易日收市個別發展。內地滬深股市收市變動不大，台股則升0.78%。",
+   "why": "",
+   "impact": "m",
+   "detail": "日股12月累計升1.6%，結束兩個月跌勢，但第4季累計仍跌8.5%。韓股本月跌逾0.8%，第4季更累跌逾24%，連跌兩季。",
+   "analysis": "日韓股市全年表現強勁，但第4季雙雙回調，反映年尾資金轉趨審慎同獲利回吐。亞洲市場喺來年能否維持升勢，將視乎利率同環球科技需求變化。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883391-20261230.htm",
+     "p": "香港電台報上證收升0.59%、深證成指微升0.06%、創業板指微跌0.19%。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883388-20261230.htm",
+     "p": "香港電台報韓國首爾綜合指數收報5,177點跌1.16%，第4季跌逾24%，全年仍累升近23%。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883390-20261230.htm",
+     "p": ""
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883385-20261230.htm",
+     "p": ""
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883373-20261230.htm",
+     "p": ""
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883363-20261230.htm",
+     "p": ""
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883350-20261230.htm",
+     "p": ""
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883346-20261230.htm",
+     "p": ""
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883341-20261230.htm",
+     "p": ""
+    }
+   ],
+   "pub": "2026-12-29T17:17-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261229-F13.jpg",
+    "cap": "位於釜山的韓國交易所",
+    "by": "hyolee2",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Tokyo Stock Exchange",
+    "Korea Exchange",
+    "Shanghai Stock Exchange"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261229f14",
+   "sid": "261229-F14",
+   "tab": "finance",
+   "title": "美債息上升金價跌逾1%　市場靜待聯儲局紀要評估加息",
+   "summary": "投資者等候美國聯儲局12月議息會議紀要，同時評估明年1月加息嘅機會，推動美國國債孳息率星期三上升。受美元同美債息走高影響，金價跌逾1%，現貨金較早時跌穿3,550美元。",
+   "why": "",
+   "impact": "m",
+   "detail": "現貨金喺每盎司3,600美元水平上落，較早時報3,541.19美元，跌幅逾1.4%。紐約2月期金收市報每盎司3,564.2美元，跌幅近1.1%。",
+   "analysis": "市場重新定價1月加息風險，令冇孳息嘅黃金短線承受壓力。會議紀要入面嘅措辭，將會決定美元同美債息短期會唔會繼續偏強。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883329-20261230.htm",
+     "p": "香港電台報受美元同美債息上升影響，金價跌逾1%，現貨金報3,541.19美元。"
+    },
+    {
+     "n": "CNBC",
+     "g": "cnbc",
+     "o": 0,
+     "u": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+     "p": "CNBC報投資者等候聯儲局12月會議紀要並權衡1月加息可能，美債孳息率上升。"
+    }
+   ],
+   "pub": "2026-12-29T16:16-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261229-F14.jpg",
+    "cap": "美國聯準會的埃 Eccles 建築",
+    "by": "Federalreserve",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+    "w": 640,
+    "h": 435
+   },
+   "q": [
+    "Federal Reserve building Washington DC",
+    "gold bullion bars"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261229h13",
+   "sid": "261229-H13",
+   "tab": "hk",
+   "title": "大嶼山封閉道路元旦起24小時查車牌　無違規資料即刪",
+   "summary": "香港警務處、運輸署同土木工程拓展署合建嘅「大嶼山封閉道路通行許可證監察系統」，將於2027年1月1日正式啟用，全天候24小時識別車牌並自動核對通行證。無涉違規嘅車輛影像同資料會即時自動刪除，當局提醒司機事前確認持有有效許可證。",
+   "why": "讀者返香港探親或自駕去南大嶼山遊玩要留意，無證駛入指定封閉道路會被自動偵測，可被罰款或檢控。",
+   "impact": "l",
+   "detail": "監察範圍涵蓋石門甲道以南一段東涌道同南大嶼山所有封閉道路，該帶自上世紀70年代起已實施24小時封閉道路管制。系統會即時對照運輸署「第二代大嶼山許可證資訊系統」紀錄，懷疑違規嘅影像同資料會加密存入警方電子證據儲存系統，並按私隱條例原則處理。據《香港文匯報》報道，新系統旨在打擊無證車輛同協助限制南大嶼山交通流量。",
+   "analysis": "以自動車牌識別取代部分人手截查，可以提升管制效率並減少塞車，不過公眾仍會關注加密執法資料嘅保存期同透明度。系統能否有效壓抑南大嶼山違規車流，要睇元旦後嘅實際執法成效。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/30/lantau-closed-roads-number-plate-permit-checks/life-tech/smartcity/?utm_source=rss&utm_medium=rss&utm_campaign=lantau-closed-roads-number-plate-permit-checks",
+     "p": "unwire.hk報道大嶼山封閉道路監察系統元旦啟用，24小時自動核對車牌許可證並即時刪除無違規資料。"
+    }
+   ],
+   "pub": "2026-12-29T23:18-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261229-H13.jpg",
+    "cap": "大嶼山東涌道",
+    "by": "Mk2010",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tung_Chung_Road,_Lantau_Island_(Hong_Kong).jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "Tung Chung Road Lantau",
+    "Lantau Island Hong Kong road"
+   ],
+   "rel": null,
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261229t06",
+   "sid": "261229-T06",
+   "tab": "tech",
+   "title": "內地大學成功提取高純度鐳-226　為抗癌核藥增原料來源",
+   "summary": "湖南南華大學唐泉教授團隊牽頭嘅鐳-226中試項目通過驗收，成功從鈾礦石提取55.27毫克鐳-226，放射性純度逾99.5%，達到核藥級標準。所得原料可用於生產癌症靶向α療法所需嘅核素錒-225。",
+   "why": "",
+   "impact": "l",
+   "detail": "全球近年喺靶向α療法有技術突破，但錒-225產能依然不足，主因係關鍵原料鐳-226供應短缺。項目獲中國國家原子能機構支持，歷時3年建成中試生產線，單批次可處理5噸鈾礦石，並從礦山同尾渣回收鐳-226。內地以往高純鐳-226多數依賴早期庫存同進口，今次只屬原料中試項目驗收，並未代表錒-225已大規模量產。",
+   "analysis": "將鈾礦尾渣轉化為高純度醫用原料，既減低環境風險又回應到全球抗癌核藥嘅供應瓶頸。但由中試線推進至穩定臨床量產，通常仲要面對法規審批同產能放大嘅考驗。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/30/china-radium-226-cancer-isotope-pilot-production/life-tech/health/?utm_source=rss&utm_medium=rss&utm_campaign=china-radium-226-cancer-isotope-pilot-production",
+     "p": "unwire.hk報道湖南南華大學成功從鈾礦石提取55.27毫克純度逾99.5%嘅鐳-226，通過中試驗收。"
+    }
+   ],
+   "pub": "2026-12-29T18:43-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "nuclear medicine laboratory",
+    "uranium ore"
+   ],
+   "rel": null,
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261229t07",
+   "sid": "261229-T07",
+   "tab": "tech",
+   "title": "Google傳開發Gemini離線聊天　要先下載約2.6GB模型",
+   "summary": "外媒Android Authority拆解Android版Google App程式碼後，發現Gemini選單內藏「Chat offline」選項，用戶預先下載Gemma 4本機模型後，斷網都可以繼續喺手機對話。程式碼估算模型容量約2.6GB，但目前仍未能實測，Google亦未公布推出時間。",
+   "why": "",
+   "impact": "l",
+   "detail": "報道指畫面同字串顯示Gemini或會喺用戶斷網時主動建議切換至本機Gemma 4模型，讓用戶喺同一段對話入面切換雲端同離線模式，例如屋企規劃好行程後，上機繼續修改。程式碼亦加入背景下載、檔案驗證同失敗重試機制。由於現階段只屬程式碼拆解，實際容量、支援手機同會否最終推出都仲有變數。",
+   "analysis": "雲端同本機AI喺同一個對話無縫切換，係解決流動裝置斷網限制嘅務實方向。不過2.6GB嘅壓縮模型喺複雜推理表現上，同雲端旗艦模型始終會有明顯落差。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/30/google-gemini-offline-chat-gemma-4/ai/?utm_source=rss&utm_medium=rss&utm_campaign=google-gemini-offline-chat-gemma-4",
+     "p": "unwire.hk引述Android Authority指Google App程式碼出現Gemini離線聊天介面，估算Gemma 4模型約2.6GB。"
+    }
+   ],
+   "pub": "2026-12-29T23:04-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Google Pixel smartphone",
+    "Google headquarters Mountain View"
+   ],
+   "rel": null,
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261229t08",
+   "sid": "261229-T08",
+   "tab": "tech",
+   "title": "Musk稱有監督FSD安全過人駕7倍　付費客達170萬",
+   "summary": "Tesla行政總裁Elon Musk喺2026年度股東大會上聲稱，已開始推送第15版嘅有監督FSD，安全性至少係純人工駕駛嘅7倍，並透露FSD已有170萬名付費客戶。佢又口頭答應已買斷FSD嘅HW3車主，可以折扣將系統轉移到配備HW4硬件嘅新車。",
+   "why": "溫哥華地區唔少Tesla車主有用FSD，HW3車主可以留意公司日後公布嘅換車轉移折扣同資格細節。",
+   "impact": "l",
+   "detail": "有關「至少7倍安全性」屬於Tesla自家說法，而且只針對仍需司機監察嘅有監督模式，至於Musk提到嘅100倍安全水平，則係預期現有硬件最終可能達到嘅目標。股東大會並冇交代HW3轉移折扣金額、日期或資格細則。另外，Tesla指冇軚盤同腳踏嘅Cybercab遇困時，可由人員遙距接管，相關遙距救援軟件預計再過一至兩星期可用。",
+   "analysis": "Tesla高調強調有監督版安全性同遙距救援，顯示公司想同時回應消費者同監管層對自動駕駛風險嘅疑慮。但喺欠缺獨立第三方驗證同未批出無監督上路許可之前，呢啲數字暫時只可當作公司願景。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2026/12/30/tesla-fsd-supervised-safety-musk-shareholder-meeting/life-tech/auto/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-fsd-supervised-safety-musk-shareholder-meeting",
+     "p": "unwire.hk報道Elon Musk喺年度股東會指有監督FSD第15版已開始推送、有170萬付費客，並稱HW3車主可以折扣轉移。"
+    }
+   ],
+   "pub": "2026-12-29T21:46-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Tesla Cybercab",
+    "Tesla steering wheel FSD"
+   ],
+   "rel": null,
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261229x26",
+   "sid": "261229-X26",
+   "tab": "cyber",
+   "title": "P7木馬感染逾90地區數千部iPhone　盜WeChat同加密錢包",
+   "summary": "安全研究發現一場於2026年12月下旬活躍嘅攻擊，名為「P7」嘅資料竊取軟件已經感染全球超過90個國家同地區嘅數千部iPhone。惡意軟件會偷取受害人嘅密碼、加密貨幣錢包資料同WeChat訊息。",
+   "why": "唔少香港同 Richmond 居民都用iPhone同WeChat，切勿亂裝來歷不明嘅檔案或點擊可疑連結，並留意加密錢包異常活動。",
+   "impact": "m",
+   "detail": "攻擊者採用隱蔽手法，利用偷嚟嘅知名品牌標誌圖片，將幕後控制伺服器（C2）嘅地址隱藏喺圖片入面，再指揮受感染iPhone傳送被盜資料。",
+   "analysis": "攻擊者將C2地址藏喺普通圖片入面，反映針對流動裝置嘅木馬越嚟越擅長避開傳統網絡偵測。同時針對WeChat同加密錢包，顯示黑客明確鎖定亞洲用戶同高價值資產。",
+   "src": [
+    {
+     "n": "The Hacker News",
+     "g": "thn",
+     "o": 0,
+     "u": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+     "p": "The Hacker News報P7惡意軟件於12月下旬感染逾90地區數千部iPhone，並將C2地址藏於品牌標誌圖中。"
+    }
+   ],
+   "pub": "2026-12-30T00:57-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（The Hacker News）",
+   "single": 1
+  },
+  {
+   "id": "s-261229x27",
+   "sid": "261229-X27",
+   "tab": "cyber",
+   "title": "法國稅務房產查詢系統遭攻擊　逾3,500萬業主資料恐被竊",
+   "summary": "法國數據外洩監測網站FrenchBreaches於12月29日披露，法國稅務部門嘅土地同房產信息查詢系統遭到黑客攻擊。報道指超過3,500萬條個人房產業主嘅身份標識資料可能已經被偷。",
+   "why": "",
+   "impact": "m",
+   "detail": "是次網絡攻擊事件於星期一曝光，涉及法國稅務部門管理嘅土地及房產資料查詢平台。報道暫未有進一步交代入侵手法同法國當局嘅應變措施。",
+   "analysis": "超過3,500萬條記錄一旦證實流出，幾乎涵蓋法國大批業主嘅基本身份資料，後續引發針對性釣魚同冒認騙案嘅風險極高。政府跨部門資料庫持續成為高價值目標，顯示公共機構嘅外圍防衛仍面臨嚴峻壓力。",
+   "src": [
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261229-%E6%B3%95%E5%9C%8B%E6%88%BF%E7%94%A2%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E6%94%BB%E6%93%8A-%E9%80%BE3500%E8%90%AC%E6%A2%9D%E6%A5%AD%E4%B8%BB%E8%BA%AB%E4%BB%BD%E4%BF%A1%E6%81%AF%E6%88%96%E9%81%AD%E7%AB%8A",
+     "p": "法國國際廣播電台引述FrenchBreaches指，法國稅務房產查詢系統遭入侵，逾3,500萬條業主身份資料或被竊。"
+    }
+   ],
+   "pub": "2026-12-29T14:41-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（法國國際廣播電台）",
+   "single": 1
+  },
+  {
+   "id": "s-261229x28",
+   "sid": "261229-X28",
+   "tab": "cyber",
+   "title": "美國報稅平台ezTaxReturn爆外洩　影響260萬人",
+   "summary": "美國網上報稅服務平台ezTaxReturn發生資料外洩事件，影響人數達260萬人。該平台主要提供美國聯邦同州份嘅報稅表準備及申報服務。",
+   "why": "如曾經喺美國報稅並使用過ezTaxReturn，應提高警覺留意帳戶異常同官方後續通知。",
+   "impact": "m",
+   "detail": "",
+   "analysis": "報稅平台通常持有大量極敏感嘅身份同財務資料，踏入年底報稅季前出事，對受影響用戶構成較大嘅身份盜用風險。呢類事件亦反映第三方金融服務供應商喺資料最小化同監控方面仍須加強。",
+   "src": [
+    {
+     "n": "SecurityWeek",
+     "g": "securityweek",
+     "o": 0,
+     "u": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+     "p": "SecurityWeek報道提供美國聯邦及州份報稅服務嘅ezTaxReturn發生資料外洩，影響260萬人。"
+    }
+   ],
+   "pub": "2026-12-30T00:23-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（SecurityWeek）",
+   "single": 1
+  },
+  {
+   "id": "s-261229x29",
+   "sid": "261229-X29",
+   "tab": "cyber",
+   "title": "Apache軟體基金會被入侵　公開示範系統致備份憑證外洩",
+   "summary": "Apache軟體基金會上周發布安全公告，證實有入侵者經由其公開嘅Apache Syncope示範系統，成功進入部分內部系統。事件令儲存於內部系統嘅備份同憑證面臨外洩風險。",
+   "why": "",
+   "impact": "m",
+   "detail": "基金會於12月8日發現呢次入侵。出事嘅係基金會自家身份管理軟件Apache Syncope嘅公開示範環境，該示範環境會向訪客提供管理員憑證，結果被入侵者用作切入點。",
+   "analysis": "連大型開源基礎設施機構都因為公開示範環境缺乏足夠隔離而失守，可見測試同生產環境混雜係常見但致命嘅漏洞。今次被接觸到憑證，後續必須徹查有冇引發下游開源專案嘅供應鏈風險。",
+   "src": [
+    {
+     "n": "The Hacker News",
+     "g": "thn",
+     "o": 0,
+     "u": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+     "p": "The Hacker News報Apache軟體基金會12月8日發現經公開Syncope示範系統遭入侵，暴露備份同憑證。"
+    }
+   ],
+   "pub": "2026-12-29T19:38-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（The Hacker News）",
+   "single": 1
   }
  ],
  "history": [
@@ -9199,7 +10254,285 @@
   "https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/": "2026-12-29",
   "https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/": "2026-12-29",
   "https://databreaches.net/2026/12/29/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online/": "2026-12-29",
-  "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/": "2026-12-29"
+  "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/": "2026-12-29",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883400-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883399-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883398-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883397-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883392-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883389-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883387-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883383-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883381-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883380-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883377-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883376-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883375-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883374-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883372-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883369-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883371-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883364-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883362-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883360-20261230.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000423.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000307.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000213.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000252.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000419.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000279.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000424.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000399.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000265.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000249.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026122900205.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000255.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000211.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000274.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000251.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026123000175.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026122900572.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026122900414.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026122900251.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026122900539.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026122900525.htm": "2026-12-30",
+  "https://www.info.gov.hk/gia/general/202612/30/P2026122900540.htm": "2026-12-30",
+  "https://hongkongfp.com/2026/12/30/china-told-thailand-to-block-my-exit-says-reporter-facing-extradition/": "2026-12-30",
+  "https://hongkongfp.com/2026/12/30/matilda-international-hospital-hit-by-data-breach-affecting-more-than-1100-people/": "2026-12-30",
+  "https://hongkongfp.com/2026/12/30/around-98-oppose-removing-human-rights-clause-from-hong-kong-social-workers-code-overseas-group-finds/": "2026-12-30",
+  "https://hongkongfp.com/2026/12/30/mongolia-enthrones-boy-recognised-by-dalai-lama-as-buddhist-leader-risking-china-ire/": "2026-12-30",
+  "https://hongkongfp.com/2026/12/30/queen-mary-hospital-to-begin-moving-clinical-services-to-new-block-on-jan-11-after-repairs-to-faulty-lifts/": "2026-12-30",
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379807/hong-kong-rolls-out-new-visa-non-locals-attend-full-time-training-courses": "2026-12-30",
+  "https://www.scmp.com/news/hong-kong/society/article/3379800/working-holiday-visas-italy-open-young-hongkongers-january-1": "2026-12-30",
+  "https://www.scmp.com/news/hong-kong/article/3379777/spanish-tennis-pro-cristina-bucsa-moves-hong-kong-under-talent-scheme": "2026-12-30",
+  "https://www.scmp.com/news/hong-kong/society/article/3379773/lawmaker-distances-himself-fatal-landslide-site-owner-over-shared-firm-address": "2026-12-30",
+  "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379769/new-consortium-awarded-10-year-contract-run-hong-kongs-kai-tak-cruise-terminal": "2026-12-30",
+  "https://www.scmp.com/news/hong-kong/transport/article/3379768/hong-kong-prepares-peak-number-inbound-travellers-sunday": "2026-12-30",
+  "https://www.scmp.com/news/hong-kong/society/article/3379767/kowloon-tong-station-partly-closed-over-suspicious-luggage-bomb-squad-called": "2026-12-30",
+  "https://www.scmp.com/news/hong-kong/society/article/3379762/lives-hong-kong-lost-2026": "2026-12-30",
+  "https://www.scmp.com/news/china/article/3378467/tung-chee-hwa-zhu-rongji-year-losses-hong-kong-mainland-china": "2026-12-30",
+  "https://www.scmp.com/news/hong-kong/education/article/3379744/fake-hong-kong-university-exam-papers-being-sold-online-1500-yuan": "2026-12-30",
+  "https://www.scmp.com/presented/news/hong-kong/topics/future-ecopreneur-programme/article/3379564/hong-kong-youth-turn-technology-climate-solutions-communities-need-them-most": "2026-12-30",
+  "https://www.scmp.com/presented/news/hong-kong/topics/nurturing-next-gen-innovators/article/3379207/meet-hong-kongs-next-gen-green-innovators": "2026-12-30",
+  "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379720/hong-kong-illicit-cigarette-seizures-could-jump-20-haul-nears-700-million": "2026-12-30",
+  "https://www.scmp.com/opinion/hong-kong-opinion/article/3379561/hong-kongs-legal-system-best-response-us-chip-curbs": "2026-12-30",
+  "https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%B6%B2%E7%90%83%E5%A5%B3%E5%B0%87%E5%B8%83%E6%B2%99%E7%8D%B2%E6%89%B9%E3%80%8C%E5%84%AA%E6%89%8D%E3%80%8D-%E6%88%90%E7%82%BA%E9%A6%99%E6%B8%AF%E5%B1%85%E6%B0%91": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883395-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883394-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883356-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883347-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883386-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883382-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883354-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883344-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883342-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883338-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883335-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883321-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883320-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883318-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883317-20261230.htm": "2026-12-30",
+  "https://www.scmp.com/news/china/science/article/3379793/chinas-super-x-ray-machine-experts-combine-10000-laser-beams-7-science-highlights": "2026-12-30",
+  "https://www.scmp.com/plus/economy/china-economy/article/3379787/chinas-cooling-price-wars": "2026-12-30",
+  "https://www.scmp.com/news/china/military/article/3379763/22-months-chinas-shipbuilding-power-fuels-fast-track-type-004-aircraft-carrier": "2026-12-30",
+  "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us": "2026-12-30",
+  "https://www.scmp.com/news/china/science/article/3379741/china-builds-and-tests-maglev-car-designed-reach-200km/h-moons-surface": "2026-12-30",
+  "https://www.scmp.com/news/china/diplomacy/article/3379699/cuba-iran-and-venezuela-3-us-attacks-and-what-it-means-china": "2026-12-30",
+  "https://www.scmp.com/news/us/diplomacy/article/3379738/chinas-military-build-raises-crisis-risk-us-and-allies-pentagon-warns": "2026-12-30",
+  "https://www.scmp.com/news/china/politics/article/3379667/young-chinese-officials-warned-put-party-and-country-ahead-career-ambitions": "2026-12-30",
+  "https://www.scmp.com/news/us/diplomacy/article/3379735/us-congress-talked-tough-china-passed-few-bills": "2026-12-30",
+  "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing": "2026-12-30",
+  "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.com/zhongwen/articles/cmvggezz7wn5o/trad?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.com/zhongwen/articles/c9p88v0k23neo/trad?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.com/zhongwen/articles/ck200jzy0wgno/trad?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.com/zhongwen/articles/cq999npg0558o/trad?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert": "2026-12-30",
+  "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk": "2026-12-30",
+  "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike": "2026-12-30",
+  "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks": "2026-12-30",
+  "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea": "2026-12-30",
+  "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve": "2026-12-30",
+  "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police": "2026-12-30",
+  "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai": "2026-12-30",
+  "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93": "2026-12-30",
+  "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim": "2026-12-30",
+  "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates": "2026-12-30",
+  "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation": "2026-12-30",
+  "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures": "2026-12-30",
+  "https://www.theguardian.com/law/2026/dec/30/chinese-mi6-informant-wang-yam-jailed-uk-murder-could-be-freed": "2026-12-30",
+  "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time": "2026-12-30",
+  "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street": "2026-12-30",
+  "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss": "2026-12-30",
+  "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss": "2026-12-30",
+  "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-world-4025-rdf": "2026-12-30",
+  "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf": "2026-12-30",
+  "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-world-4025-rdf": "2026-12-30",
+  "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers": "2026-12-30",
+  "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes": "2026-12-30",
+  "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300179.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300176.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300173.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300165.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300146.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300129.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300128.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300123.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300108.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300102.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300099.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300097.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300092.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300072.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300053.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300046.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300045.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300042.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300038.aspx": "2026-12-30",
+  "https://www.cna.com.tw/news/aopl/202612300037.aspx": "2026-12-30",
+  "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261230-%E7%BE%8E%E5%9C%8B%E9%98%B2%E9%83%A8%E7%99%BC%E5%B8%83-2026%E4%B8%AD%E5%9C%8B%E8%BB%8D%E5%8A%9B%E5%A0%B1%E5%91%8A-%E5%8C%97%E4%BA%AC%E6%8C%81%E7%BA%8C%E5%A2%9E%E5%BC%B7%E8%BB%8D%E6%AD%A6%E4%B8%94%E6%9C%AA%E6%94%B9%E8%AE%8A%E5%B0%8D%E5%8F%B0%E5%8B%95%E6%AD%A6%E6%96%B9%E9%87%9D": "2026-12-30",
+  "https://www.rfi.fr/tw/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261230-%E9%A6%99%E6%B8%AF%E7%A4%BE%E5%B7%A5%E5%AE%88%E5%89%87%E6%93%AC%E5%88%AA%E8%AD%B7%E4%BA%BA%E6%AC%8A%E6%A2%9D%E6%96%87%E5%A2%9E%E5%9C%8B%E5%AE%89%E8%A6%81%E6%B1%82-%E8%A8%BB%E5%86%8A%E5%B1%80%E4%B8%8D%E7%90%86%E5%8F%8D%E5%B0%8D-%E6%8B%92%E5%BB%B6%E9%95%B7%E8%AB%AE%E8%A9%A2": "2026-12-30",
+  "https://www.rfi.fr/tw/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261230-%E6%B6%89%E9%A3%9B%E9%B5%9D%E5%B1%B1-%E9%BB%91%E5%B7%A5-%E5%91%BD%E6%A1%88%E5%85%AC%E5%8F%B8%E7%96%91%E8%88%87%E9%9B%BB%E9%A8%99%E9%9B%86%E5%9C%98%E6%9C%89%E9%97%9C-%E5%9C%B0%E5%9D%80%E4%BA%A6%E8%88%87%E8%AD%B0%E5%93%A1%E5%85%AC%E5%8F%B8%E7%9B%B8%E5%90%8C": "2026-12-30",
+  "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E8%A6%81%E8%81%9E%E5%88%86%E6%9E%90/20261229-%E7%99%BD%E5%AE%AE%E9%9D%A2%E8%87%A8%E6%96%B0%E7%9A%84%E5%A3%93%E5%8A%9B%EF%BC%8C%E8%A2%AB%E8%A6%81%E6%B1%82%E6%8F%90%E4%BE%9B%E5%8F%A4%E5%B7%B4%E6%A7%8B%E6%88%90%E5%9A%B4%E9%87%8D%E7%9A%84%E5%A8%81%E8%84%85%E8%AD%89%E6%93%9A": "2026-12-30",
+  "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261229-%E7%B6%AD%E4%B9%9F%E7%B4%8D%E6%84%9B%E6%A8%82%E6%A8%82%E5%9C%98%E6%8C%BA%E4%BF%84%E7%BE%85%E6%96%AF%E9%9F%B3%E6%A8%82%E5%AE%B6%E7%B4%A2%E5%B8%8C%E8%80%B6%E5%A4%AB%E6%8C%87%E6%8F%AE%E6%96%B0%E5%B9%B4%E9%9F%B3%E6%A8%82%E6%9C%83%EF%BC%8C-%E7%83%8F%E5%85%8B%E8%98%AD%E5%8F%8D%E5%B0%8D": "2026-12-30",
+  "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E4%B8%96%E7%95%8C%E5%A0%B1/20261229-%E5%8F%B0%E7%81%A3%E5%95%8F%E9%A1%8C-%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8D%E6%96%B7%E5%90%91%E4%B8%AD%E5%9C%8B%E8%AE%93%E6%AD%A5%EF%BC%8C%E7%BF%92%E8%BF%91%E5%B9%B3%E5%8F%96%E5%BE%97%E9%87%8D%E8%A6%81%E5%A4%96%E4%BA%A4%E5%8B%9D%E5%88%A9": "2026-12-30",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261229-%E4%BF%84%E7%BE%85%E6%96%AF%E8%88%87%E7%83%8F%E5%85%8B%E8%98%AD%E8%A8%88%E7%95%AB%E6%96%BC12%E6%9C%8830%E6%97%A5%E5%92%8C31%E6%97%A5%E5%86%8D%E6%AC%A1%E4%BA%A4%E6%8F%9B%E6%88%B0%E4%BF%98": "2026-12-30",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261229-%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E7%BE%8E%E5%9C%8B%E5%9C%A8%E5%AE%89%E7%90%86%E6%9C%83%E9%99%B7%E5%85%A5%E5%AD%A4%E7%AB%8B-%E6%8F%90%E5%87%BA%E8%A7%A3%E9%99%A4%E7%A6%81%E9%81%8B%E5%9B%9B%E9%A0%85%E6%A2%9D%E4%BB%B6": "2026-12-30",
+  "https://www.rfi.fr/tw/%E6%AD%90%E6%B4%B2/20261229-%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E5%86%8D%E6%AC%A1%E8%AD%A6%E5%91%8A%E4%BF%84%E7%BE%85%E6%96%AF%E6%88%96%E5%9C%A8%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%89%8D%E7%99%BC%E5%8B%95%E5%A4%A7%E8%A6%8F%E6%A8%A1%E7%A9%BA%E8%A5%B2": "2026-12-30",
+  "https://www.rfi.fr/tw/%E7%BE%8E%E6%B4%B2/20261229-%E7%BE%8E%E5%9C%8B%E6%B0%91%E4%B8%BB%E9%BB%A8%E6%93%AC%E5%8A%A0%E5%BC%B7ai%E7%9B%A3%E7%AE%A1-%E9%A6%AC%E6%96%AF%E5%85%8B%E7%AD%89%E4%BA%94%E5%A4%A7%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E6%8E%8C%E9%96%80%E4%BA%BA%E5%B0%87%E5%87%BA%E5%B8%AD%E5%9C%8B%E6%9C%83%E8%81%BD%E8%AD%89%E6%9C%83": "2026-12-30",
+  "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261229-%E4%B8%AD%E5%9C%8B2026%E5%B9%B4%E8%88%AA%E5%A4%A9%E7%99%BC%E5%B0%8499%E6%AC%A1%E5%89%B5%E7%B4%80%E9%8C%84-%E5%8F%AF%E9%87%8D%E8%A4%87%E4%BD%BF%E7%94%A8%E7%81%AB%E7%AE%AD%E6%8A%80%E8%A1%93%E7%B8%AE%E5%B0%8F%E8%88%87%E7%BE%8E%E5%9C%8B%E5%B7%AE%E8%B7%9D": "2026-12-30",
+  "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261229-%E6%B3%95%E5%9C%8B%E6%88%BF%E7%94%A2%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E6%94%BB%E6%93%8A-%E9%80%BE3500%E8%90%AC%E6%A2%9D%E6%A5%AD%E4%B8%BB%E8%BA%AB%E4%BB%BD%E4%BF%A1%E6%81%AF%E6%88%96%E9%81%AD%E7%AB%8A": "2026-12-30",
+  "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261229-%E4%B8%AD%E5%9C%8B%E4%B8%80%E5%A4%9C%E8%B2%B7%E5%85%A5%E9%80%BE70%E8%90%AC%E5%99%B8%E7%BE%8E%E5%9C%8B%E5%A4%A7%E8%B1%86-%E8%B7%9D2500%E8%90%AC%E5%99%B8%E6%8E%A1%E8%B3%BC%E6%89%BF%E8%AB%BE%E7%9B%AE%E6%A8%99%E6%9B%B4%E9%80%B2%E4%B8%80%E6%AD%A5": "2026-12-30",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20261229-%E5%BE%B7%E5%9C%8B%E6%94%BF%E7%95%8C%E5%92%8C%E5%AA%92%E9%AB%94%E7%9C%8B%E7%BE%8E%E5%9C%8B%E8%A5%B2%E6%93%8A%E5%8F%A4%E5%B7%B4": "2026-12-30",
+  "https://www.richmond-news.com/highlights/vancouver-weather-storms-king-tide-snow-dec-2026-13177729": "2026-12-30",
+  "https://www.richmond-news.com/local-news/steveston-bc-traffic-briefly-rerouted-after-truck-allegedly-hits-wires-13179022": "2026-12-30",
+  "https://www.vancouverisawesome.com/local-news/into-the-woodchipper-heres-how-vancouverites-can-get-rid-of-their-christmas-trees-13178302": "2026-12-30",
+  "https://www.vancouverisawesome.com/events-and-entertainment/will-ferrell-elf-movie-vancouver-2026-13179313": "2026-12-30",
+  "https://www.vancouverisawesome.com/travel/cuba-us-vancouver-flights-yvr-dec-2026-13178998": "2026-12-30",
+  "https://www.vancouverisawesome.com/food-and-drink/popular-bakery-closes-its-doors-in-vancouvers-olympic-village-13178626": "2026-12-30",
+  "https://www.vancouverisawesome.com/local-weather/vancouver-weather-storms-king-tide-snow-dec-2026-13177729": "2026-12-30",
+  "https://www.vancouverisawesome.com/travel/deals/air-canada-flair-porter-vancouver-flights-dec-2026-13177452": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/nhl-roundup-blue-jackets-use-fast-start-solid-finish-to-hold-off-canadiens-13179821": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/sports-scores-and-schedule-for-tuesday-dec-29-2026-13179822": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/cowan-scores-twice-as-leafs-beat-ducks-5-2-in-gerard-gallants-debut-as-toronto-coach-13179823": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/calgary-flames-down-san-jose-sharks-5-1-to-set-obscure-nhl-record-13179792": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/struggling-victoire-say-its-too-early-to-panic-after-four-straight-losses-13179769": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/kvasnicka-scores-in-ot-us-beats-finland-2-1-in-world-junior-hockey-13179520": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/reschnys-four-point-night-helps-canada-cruise-past-norway-7-1-at-world-juniors-13179623": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/giroux-records-800th-assist-as-senators-beat-stars-5-2-13179752": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/canadiens-unable-to-overcome-brutal-first-period-in-loss-to-blue-jackets-13179753": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/defenseman-josh-manson-and-forward-logan-oconnor-return-to-lineup-for-rapidly-healing-avalanche-13178693": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/calgary-flames-beat-san-jose-sharks-5-1-set-obscure-nhl-record-13179722": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-business/pal-airlines-pilots-ratify-collective-agreement-reached-with-airline-this-month-13179721": "2026-12-30",
+  "https://www.vancouverisawesome.com/the-mix/pal-airlines-pilots-ratify-collective-agreement-reached-with-airline-this-month-13179719": "2026-12-30",
+  "https://www.vancouverisawesome.com/the-mix/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor-says-13179262": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/havoc-beat-victoire-3-1-for-first-ever-pwhl-regulation-win-13179681": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/columbus-blue-jackets-hold-off-late-push-to-defeat-montreal-canadiens-4-3-13179660": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/senators-jump-on-stars-with-three-early-goals-en-route-to-5-2-win-13179661": "2026-12-30",
+  "https://www.vancouverisawesome.com/national-sports/trump-will-sign-the-college-sports-bill-into-law-at-the-white-house-on-monday-13178859": "2026-12-30",
+  "https://globalnews.ca/news/12209521/new-westminster-double-stabbing-hospital-assault/": "2026-12-30",
+  "https://globalnews.ca/news/12209513/vancouver-pokemon-card-theft/": "2026-12-30",
+  "https://thetyee.ca/News/2026/12/30/Jennifer-Whiteside-Marathon-Not-Sprint/": "2026-12-30",
+  "https://thetyee.ca/Opinion/2026/12/30/Steve-Burgess-Guide-2026-I-to-M/": "2026-12-30",
+  "https://thetyee.ca/News/2026/12/30/Tyee-Most-Read-Stories-2026/": "2026-12-30",
+  "https://globalnews.ca/news/12204945/paralyzed-ont-man-one-of-6-canadians-with-elon-musks-neuralink-brain-chip/": "2026-12-30",
+  "https://globalnews.ca/news/12209216/world-leaders-skeptical-of-trumps-justifications-for-attacking-cuba/": "2026-12-30",
+  "https://globalnews.ca/news/12209250/halifax-airport-threat/": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883391-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883388-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883390-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883385-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883379-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883373-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883366-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883363-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883351-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883350-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883349-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883348-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883345-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883346-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883337-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883341-20261230.htm": "2026-12-30",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883329-20261230.htm": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html": "2026-12-30",
+  "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html": "2026-12-30",
+  "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html": "2026-12-30",
+  "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html": "2026-12-30",
+  "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html": "2026-12-30",
+  "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html": "2026-12-30",
+  "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html": "2026-12-30",
+  "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html": "2026-12-30",
+  "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories": "2026-12-30",
+  "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories": "2026-12-30",
+  "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/": "2026-12-30",
+  "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs": "2026-12-30",
+  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": "2026-12-30",
+  "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/": "2026-12-30",
+  "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/": "2026-12-30",
+  "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/": "2026-12-30",
+  "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581": "2026-12-30",
+  "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553": "2026-12-30",
+  "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss": "2026-12-30",
+  "https://unwire.hk/2026/12/30/lantau-closed-roads-number-plate-permit-checks/life-tech/smartcity/?utm_source=rss&utm_medium=rss&utm_campaign=lantau-closed-roads-number-plate-permit-checks": "2026-12-30",
+  "https://unwire.hk/2026/12/30/google-gemini-offline-chat-gemma-4/ai/?utm_source=rss&utm_medium=rss&utm_campaign=google-gemini-offline-chat-gemma-4": "2026-12-30",
+  "https://unwire.hk/2026/12/30/apple-iphone-second-generation-under-display-camera/mobile-phone/?utm_source=rss&utm_medium=rss&utm_campaign=apple-iphone-second-generation-under-display-camera": "2026-12-30",
+  "https://unwire.hk/2026/12/30/mtr-kowloon-tong-suspicious-luggage-exits-reopen/hottopic/spotlight/?utm_source=rss&utm_medium=rss&utm_campaign=mtr-kowloon-tong-suspicious-luggage-exits-reopen": "2026-12-30",
+  "https://unwire.hk/2026/12/30/tesla-fsd-supervised-safety-musk-shareholder-meeting/life-tech/auto/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-fsd-supervised-safety-musk-shareholder-meeting": "2026-12-30",
+  "https://unwire.hk/2026/12/30/gemini-carbon-code-leak/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=gemini-carbon-code-leak": "2026-12-30",
+  "https://unwire.hk/2026/12/30/tcl-x11m-115-inch-tv/wireless-home/audio-visual/?utm_source=rss&utm_medium=rss&utm_campaign=tcl-x11m-115-inch-tv": "2026-12-30",
+  "https://unwire.hk/2026/12/30/glorify-ring-ces-2027-prayer-reminder/life-tech/?utm_source=rss&utm_medium=rss&utm_campaign=glorify-ring-ces-2027-prayer-reminder": "2026-12-30",
+  "https://unwire.hk/2026/12/30/china-radium-226-cancer-isotope-pilot-production/life-tech/health/?utm_source=rss&utm_medium=rss&utm_campaign=china-radium-226-cancer-isotope-pilot-production": "2026-12-30",
+  "https://unwire.hk/2026/12/30/sam-altman-napa-estate-building-permits/ai/?utm_source=rss&utm_medium=rss&utm_campaign=sam-altman-napa-estate-building-permits": "2026-12-30",
+  "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/": "2026-12-30",
+  "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/": "2026-12-30",
+  "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/": "2026-12-30",
+  "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/": "2026-12-30",
+  "https://therecord.media/wyoming-state-government-cyberattacks": "2026-12-30",
+  "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/": "2026-12-30",
+  "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html": "2026-12-30",
+  "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html": "2026-12-30",
+  "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html": "2026-12-30"
  },
  "incidents": [
   {
@@ -10365,6 +11698,36 @@
    "x": 283.9,
    "y": 88.7,
    "label": "Action for AIDS Singapore（Singapore）"
+  },
+  {
+   "name": "法國稅務部門土地及房產信息查詢系統",
+   "region": "歐洲",
+   "what": "遭黑客攻擊，逾3,500萬條個人房產業主身份標識資料恐遭竊，星期一曝光。",
+   "u": "https://www.rfi.fr/tw/%E6%B3%95%E5%9C%8B/20261229-%E6%B3%95%E5%9C%8B%E6%88%BF%E7%94%A2%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E6%94%BB%E6%93%8A-%E9%80%BE3500%E8%90%AC%E6%A2%9D%E6%A5%AD%E4%B8%BB%E8%BA%AB%E4%BB%BD%E4%BF%A1%E6%81%AF%E6%88%96%E9%81%AD%E7%AB%8A",
+   "n": "法國國際廣播電台",
+   "since": "2026-12-30",
+   "last": "2026-12-30",
+   "s": "s-261229x27"
+  },
+  {
+   "name": "ezTaxReturn",
+   "region": "北美",
+   "what": "美國網上報稅服務平台發生資料外洩事件，影響260萬人。",
+   "u": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "n": "SecurityWeek",
+   "since": "2026-12-30",
+   "last": "2026-12-30",
+   "s": "s-261229x28"
+  },
+  {
+   "name": "Apache Software Foundation",
+   "region": "北美",
+   "what": "12月8日發現經公開Syncope示範系統遭入侵，暴露部分內部系統、備份同憑證。",
+   "u": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "n": "The Hacker News",
+   "since": "2026-12-30",
+   "last": "2026-12-30",
+   "s": "s-261229x29"
   }
  ],
  "food": [
@@ -10596,13 +11959,6 @@
  ],
  "watch": [
   {
-   "d": "2026-12-24",
-   "t": "",
-   "z": false,
-   "title": "美股平安夜提早收市",
-   "why": "假期前成交通常偏低。"
-  },
-  {
    "d": "2026-12-25",
    "t": "",
    "z": true,
@@ -10696,38 +12052,6 @@
    "z": true,
    "title": "外匯基金票據投標",
    "why": "市場資金流向及利率走勢的指標。",
-   "s": null
-  },
-  {
-   "d": "2026-12-24",
-   "t": "",
-   "z": true,
-   "title": "入境處擴展自助申領證件服務",
-   "why": "合資格人士申領身份證及護照更方便",
-   "s": "s-261223h06"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "14:00",
-   "z": true,
-   "title": "平安夜港島蘭桂坊分階段封路",
-   "why": "受聖誕活動影響，親友出行須預留時間",
-   "s": null
-  },
-  {
-   "d": "2026-12-24",
-   "t": "",
-   "z": true,
-   "title": "規管夾公仔機條例草案刊憲",
-   "why": "為下月立法會首讀作準備",
-   "s": null
-  },
-  {
-   "d": "2026-12-24",
-   "t": "",
-   "z": true,
-   "title": "機場檢獲大麻花案西九龍提堂",
-   "why": "涉案旅客被控販運危險藥物罪",
    "s": null
   },
   {
@@ -10825,22 +12149,6 @@
    "title": "俄烏48小時聖誕停火期屆滿",
    "why": "關注雙方會否重啟軍事攻勢",
    "s": "s-261224w02"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "",
-   "z": false,
-   "title": "大溫沿岸水浸警報生效",
-   "why": "大潮配合風暴，市民應避開沿岸地帶",
-   "s": "s-261224v07"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "",
-   "z": false,
-   "title": "卑詩內陸公路橙色降雪警告",
-   "why": "Coquihalla 及三號公路平安夜受大雪影響",
-   "s": "s-261224b01"
   },
   {
    "d": "2026-12-27",
@@ -11089,6 +12397,54 @@
    "title": "Steveston 舉行年度聖誕樹回收碎樹活動",
    "why": "方便 Richmond 居民喺假期後處置退役聖誕樹",
    "s": "s-261229v01"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "19:00",
+   "z": false,
+   "title": "國家主席習近平發表新年賀詞",
+   "why": "預計闡述新一年政策方向與重點",
+   "s": null
+  },
+  {
+   "d": "2027-01-01",
+   "t": "",
+   "z": true,
+   "title": "香港意大利工作假期計劃開放申請",
+   "why": "18至30歲香港青年可申請赴意停留最多12個月",
+   "s": "s-261229h09"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "",
+   "z": true,
+   "title": "醫管局元旦門診服務",
+   "why": "15間家庭醫學診所在元旦公眾假期提供服務",
+   "s": null
+  },
+  {
+   "d": "2027-01-03",
+   "t": "",
+   "z": true,
+   "title": "除夕元旦假期返港過關高峰期",
+   "why": "口岸人流車流顯著增加需預留交通時間",
+   "s": null
+  },
+  {
+   "d": "2026-12-30",
+   "t": "",
+   "z": false,
+   "title": "美國聯儲局公布12月議息會議紀要",
+   "why": "市場關注1月加息機會同美債息走勢",
+   "s": "s-261229f14"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "",
+   "z": true,
+   "title": "大嶼山封閉道路啟用24小時車牌識別",
+   "why": "無證駛入南大嶼山等路段可被罰款檢控",
+   "s": "s-261229h13"
   }
  ],
  "hot": [
@@ -13030,6 +14386,11 @@
    "t": "2026-12-29 12:53",
    "v": 166.9,
    "chg": 0
+  },
+  {
+   "t": "2026-12-30 01:38",
+   "v": 166.9,
+   "chg": 0
   }
  ],
  "hsi": [
@@ -13047,104 +14408,95 @@
   }
  ],
  "comments": {
-  "world": "美軍空襲古巴引發聯合國安理會及盟友譴責與內幕交易疑雲，同時俄烏停火前戰事及換俘動向備受關注。",
-  "richmond": "大溫市民關注東區奪命車禍及南溫哥華高價卡牌爆竊案，Steveston 週末辦聖誕樹回收。",
-  "bc": "卑詩沿岸迎強風浪潮警報，省府應對私立學院貸款詐騙案，E-Comm 公布年度奇葩 911 求助。",
-  "canada": "聯邦對古巴發出最高級別旅遊警示，加國太空人再完成太空漫步，市民需留意年底稅務帳戶限期。",
+  "world": "國際焦點集中喺內地調整以舊換新補貼政策，以及金正恩釋出願同特朗普對話嘅訊息。",
+  "richmond": "美軍空襲古巴波及 YVR 班次，除夕前潮水警報未退低窪地區居民要留神。",
+  "bc": "New Westminster 公園打鬥蔓延至急症室，政壇新民主黨啟動漫長重整。",
+  "canada": "加國批准植入腦機晶片展現醫療新曙光，加東機場虛驚一場治安回穩。",
   "finance": "港元拆息高企兼金管局透過貼現窗大額借出資金，市場流動性因年結及結算延誤受壓，投資者需留意資金成本波動。",
-  "tech": "本港積極推動低空經濟與量子加密基建，同時的士強制裝片規定落實，科技應用與日常出行緊密結合。",
-  "cyber": "明德醫院及新加坡多個機構爆出嚴重資料外洩，加上科技巨頭AI模型代碼被盜，資安防線面臨嚴峻考驗。"
+  "tech": "科技版今日焦點從大嶼山車牌監察、抗癌核藥原料突破到Gemini離線AI功能，顯示科技應用續向日常同醫療延伸。",
+  "cyber": "網絡攻擊規模驚人，法國稅務房產系統恐洩3,500萬人資料，針對iPhone同WeChat嘅P7木馬亦肆虐全球。",
+  "hk": "今日重點關注港意工作假期明年初接受申請，以及社區藥物名冊正式上路惠及基層市民。"
  },
  "cache": {
   "wx": {
    "now": {
-    "t": 9,
-    "f": 5,
-    "h": 78,
-    "w": 18,
-    "g": 40,
+    "t": 6,
+    "f": 4,
+    "h": 90,
+    "w": 11,
+    "g": 18,
     "i": "☁️",
     "s": "多雲",
-    "at": "13:00"
+    "at": "01:45"
    },
    "days": [
     {
-     "d": "2026-12-29",
-     "i": "🌦️",
-     "s": "毛毛雨",
-     "hi": 9,
-     "lo": 6,
-     "p": 73,
-     "sr": "09:07",
-     "ss": "17:22"
-    },
-    {
      "d": "2026-12-30",
-     "i": "🌧️",
-     "s": "有雨",
+     "i": "🌦️",
+     "s": "細雨",
      "hi": 9,
      "lo": 4,
-     "p": 59,
+     "p": 68,
      "sr": "09:07",
      "ss": "17:23"
     },
     {
      "d": "2026-12-31",
      "i": "🌦️",
-     "s": "微雨",
-     "hi": 8,
+     "s": "細雨",
+     "hi": 6,
      "lo": 3,
-     "p": 53,
+     "p": 56,
      "sr": "09:07",
      "ss": "17:24"
     },
     {
      "d": "2027-01-01",
-     "i": "🌦️",
-     "s": "微雨",
-     "hi": 6,
-     "lo": 2,
-     "p": 22,
+     "i": "☁️",
+     "s": "多雲",
+     "hi": 5,
+     "lo": 1,
+     "p": 23,
      "sr": "09:07",
      "ss": "17:25"
     },
     {
      "d": "2027-01-02",
-     "i": "🌨️",
-     "s": "細雪",
-     "hi": 4,
-     "lo": 1,
+     "i": "🌦️",
+     "s": "微雨",
+     "hi": 5,
+     "lo": 2,
      "p": 9,
      "sr": "09:07",
      "ss": "17:26"
     },
     {
      "d": "2027-01-03",
-     "i": "🌦️",
-     "s": "微雨",
+     "i": "🌨️",
+     "s": "驟雪",
      "hi": 5,
-     "lo": 0,
-     "p": 78,
+     "lo": 1,
+     "p": 70,
      "sr": "09:06",
      "ss": "17:27"
     },
     {
      "d": "2027-01-04",
-     "i": "🌨️",
-     "s": "細雪",
-     "hi": 5,
-     "lo": 0,
-     "p": 60,
+     "i": "🌦️",
+     "s": "細雨",
+     "hi": 4,
+     "lo": 1,
+     "p": 59,
      "sr": "09:06",
      "ss": "17:28"
     },
     {
      "d": "2027-01-05",
      "i": "🌦️",
-     "s": "微雨",
-     "hi": 6,
+     "s": "毛毛雨",
+     "hi": 7,
      "lo": 2,
-     "p": 56,
+     "p": 75,
      "sr": "09:06",
      "ss": "17:29"
     },
@@ -13153,26 +14505,26 @@
      "i": "🌦️",
      "s": "細雨",
      "hi": 6,
-     "lo": 3,
-     "p": 82,
+     "lo": 4,
+     "p": 92,
      "sr": "09:06",
      "ss": "17:30"
     },
     {
      "d": "2027-01-07",
      "i": "🌦️",
-     "s": "微雨",
-     "hi": 7,
-     "lo": 3,
-     "p": 60,
+     "s": "細雨",
+     "hi": 8,
+     "lo": 6,
+     "p": 63,
      "sr": "09:06",
      "ss": "17:32"
     },
     {
      "d": "2027-01-08",
      "i": "🌦️",
-     "s": "細雨",
-     "hi": 6,
+     "s": "微雨",
+     "hi": 8,
      "lo": 3,
      "p": 67,
      "sr": "09:05",
@@ -13180,33 +14532,43 @@
     },
     {
      "d": "2027-01-09",
-     "i": "🌦️",
-     "s": "細雨",
-     "hi": 5,
+     "i": "☁️",
+     "s": "多雲",
+     "hi": 6,
      "lo": 2,
-     "p": 65,
+     "p": 60,
      "sr": "09:05",
      "ss": "17:34"
     },
     {
      "d": "2027-01-10",
-     "i": "🌦️",
-     "s": "細雨",
+     "i": "☁️",
+     "s": "多雲",
      "hi": 4,
-     "lo": 3,
-     "p": 48,
+     "lo": 0,
+     "p": 56,
      "sr": "09:04",
      "ss": "17:35"
     },
     {
      "d": "2027-01-11",
-     "i": "🌧️",
-     "s": "密毛毛雨",
-     "hi": 7,
-     "lo": 4,
-     "p": 55,
+     "i": "☁️",
+     "s": "多雲",
+     "hi": 4,
+     "lo": -1,
+     "p": 39,
      "sr": "09:04",
      "ss": "17:37"
+    },
+    {
+     "d": "2027-01-12",
+     "i": "🌦️",
+     "s": "微雨",
+     "hi": 4,
+     "lo": 1,
+     "p": 29,
+     "sr": "09:03",
+     "ss": "17:38"
     }
    ]
   },
@@ -13218,31 +14580,22 @@
    }
   ],
   "hk": {
-   "t": 18,
-   "h": 73,
-   "i": "☁️",
-   "at": "2026-12-30 04:00",
+   "t": 20,
+   "h": 81,
+   "i": "🌤️",
+   "at": "2026-12-30 16:00",
    "sr": "07:02",
    "ss": "17:49",
    "warn": [],
-   "general": "受偏東氣流影響，今日廣東沿岸氣溫進一步回升。預料一道冷鋒會在除夕夜至元旦早上橫過華南沿岸，該區氣溫再度下降。受隨後的冬季季候風影響，週末至下週初廣東沿岸早晚相當清涼，內陸地區寒冷。預料一股季候風補充會在下週中期影響華南，該區氣溫持續偏低。",
+   "general": "一道冷鋒會在除夕夜至元旦初時橫過華南沿岸，該區氣溫顯著下降。受隨後的冬季季候風影響，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。隨著季候風稍為緩和，下週初廣東早晚清涼，日間氣溫略為回升。預料一股季候風補充會在下週中後期影響華南，該區天氣轉冷。",
    "days": [
-    {
-     "d": "20261230",
-     "wk": "星期三",
-     "i": "🌤️",
-     "hi": 22,
-     "lo": 18,
-     "s": "部分時間有陽光",
-     "p": "低"
-    },
     {
      "d": "20261231",
      "wk": "星期四",
-     "i": "🌤️",
+     "i": "🌦️",
      "hi": 24,
-     "lo": 20,
-     "s": "部分時間有陽光，局部地區能見度較低。早晚有一兩陣微雨。日間溫暖",
+     "lo": 19,
+     "s": "短暫時間有陽光，有一兩陣雨，部分地區能見度較低。日間溫暖",
      "p": "低"
     },
     {
@@ -13251,7 +14604,7 @@
      "i": "❄️",
      "hi": 21,
      "lo": 16,
-     "s": "大致多雲。初時有一兩陣微雨。日間短暫時間有陽光及乾燥。天氣轉涼",
+     "s": "天氣顯著轉涼。大致多雲。初時有一兩陣微雨。日間短暫時間有陽光及乾燥",
      "p": "低"
     },
     {
@@ -13278,7 +14631,7 @@
      "i": "🌤️",
      "hi": 20,
      "lo": 15,
-     "s": "部分時間有陽光。早上清涼",
+     "s": "部分時間有陽光。早晚清涼",
      "p": "低"
     },
     {
@@ -13287,7 +14640,7 @@
      "i": "🌤️",
      "hi": 20,
      "lo": 15,
-     "s": "短暫時間有陽光。晚上有一兩陣微雨，氣溫下降",
+     "s": "大致多雲。日間短暫時間有陽光。晚上有一兩陣微雨，氣溫下降",
      "p": "低"
     },
     {
@@ -13304,6 +14657,15 @@
      "wk": "星期四",
      "i": "❄️",
      "hi": 17,
+     "lo": 11,
+     "s": "大致天晴。早晚寒冷。日間非常乾燥",
+     "p": "低"
+    },
+    {
+     "d": "20270108",
+     "wk": "星期五",
+     "i": "❄️",
+     "hi": 18,
      "lo": 12,
      "s": "大致天晴及乾燥。早上寒冷",
      "p": "低"
@@ -13311,793 +14673,793 @@
    ]
   },
   "tide": {
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "curve": [
     [
      0.0,
-     2.254
-    ],
-    [
-     0.041666666666666664,
-     1.832
-    ],
-    [
-     0.08333333333333333,
-     1.399
-    ],
-    [
-     0.125,
-     1.024
-    ],
-    [
-     0.16666666666666666,
-     0.82
-    ],
-    [
-     0.20833333333333334,
-     0.91
-    ],
-    [
-     0.25,
-     1.324
-    ],
-    [
-     0.2916666666666667,
-     1.978
-    ],
-    [
-     0.3333333333333333,
-     2.744
-    ],
-    [
-     0.375,
-     3.465
-    ],
-    [
-     0.4166666666666667,
-     3.973
-    ],
-    [
-     0.4583333333333333,
-     4.175
-    ],
-    [
-     0.5,
-     4.081
-    ],
-    [
-     0.5416666666666666,
-     3.756
-    ],
-    [
-     0.5833333333333334,
-     3.282
-    ],
-    [
-     0.625,
-     2.744
-    ],
-    [
-     0.6666666666666666,
-     2.229
-    ],
-    [
-     0.7083333333333334,
-     1.855
-    ],
-    [
-     0.75,
-     1.713
-    ],
-    [
-     0.7916666666666666,
-     1.794
-    ],
-    [
-     0.8333333333333334,
-     2.018
-    ],
-    [
-     0.875,
-     2.297
-    ],
-    [
-     0.9166666666666666,
-     2.523
-    ],
-    [
-     0.9583333333333334,
-     2.604
-    ],
-    [
-     1.0,
      2.518
     ],
     [
-     1.0416666666666667,
+     0.041666666666666664,
      2.302
     ],
     [
-     1.0833333333333333,
+     0.08333333333333333,
      2.013
     ],
     [
-     1.125,
+     0.125,
      1.707
     ],
     [
-     1.1666666666666667,
+     0.16666666666666666,
      1.454
     ],
     [
-     1.2083333333333333,
+     0.20833333333333334,
      1.358
     ],
     [
-     1.25,
+     0.25,
      1.511
     ],
     [
-     1.2916666666666667,
+     0.2916666666666667,
      1.914
     ],
     [
-     1.3333333333333333,
+     0.3333333333333333,
      2.483
     ],
     [
-     1.375,
+     0.375,
      3.107
     ],
     [
-     1.4166666666666667,
+     0.4166666666666667,
      3.653
     ],
     [
-     1.4583333333333333,
+     0.4583333333333333,
      3.989
     ],
     [
-     1.5,
+     0.5,
      4.052
     ],
     [
-     1.5416666666666667,
+     0.5416666666666666,
      3.855
     ],
     [
-     1.5833333333333333,
+     0.5833333333333334,
      3.456
     ],
     [
-     1.625,
+     0.625,
      2.934
     ],
     [
-     1.6666666666666667,
+     0.6666666666666666,
      2.368
     ],
     [
-     1.7083333333333333,
+     0.7083333333333334,
      1.843
     ],
     [
-     1.75,
+     0.75,
      1.473
     ],
     [
-     1.7916666666666667,
+     0.7916666666666666,
      1.339
     ],
     [
-     1.8333333333333333,
+     0.8333333333333334,
      1.428
     ],
     [
-     1.875,
+     0.875,
      1.673
     ],
     [
-     1.9166666666666667,
+     0.9166666666666666,
      2.0
     ],
     [
-     1.9583333333333333,
+     0.9583333333333334,
      2.308
     ],
     [
-     2.0,
+     1.0,
      2.506
     ],
     [
-     2.0416666666666665,
+     1.0416666666666667,
      2.558
     ],
     [
-     2.0833333333333335,
+     1.0833333333333333,
      2.483
     ],
     [
-     2.125,
+     1.125,
      2.324
     ],
     [
-     2.1666666666666665,
+     1.1666666666666667,
      2.134
     ],
     [
-     2.2083333333333335,
+     1.2083333333333333,
      1.98
     ],
     [
-     2.25,
+     1.25,
      1.946
     ],
     [
-     2.2916666666666665,
+     1.2916666666666667,
      2.101
     ],
     [
-     2.3333333333333335,
+     1.3333333333333333,
      2.436
     ],
     [
-     2.375,
+     1.375,
      2.878
     ],
     [
-     2.4166666666666665,
+     1.4166666666666667,
      3.34
     ],
     [
-     2.4583333333333335,
+     1.4583333333333333,
      3.712
     ],
     [
-     2.5,
+     1.5,
      3.893
     ],
     [
-     2.5416666666666665,
+     1.5416666666666667,
      3.837
     ],
     [
-     2.5833333333333335,
+     1.5833333333333333,
      3.557
     ],
     [
-     2.625,
+     1.625,
      3.104
     ],
     [
-     2.6666666666666665,
+     1.6666666666666667,
      2.557
     ],
     [
-     2.7083333333333335,
+     1.7083333333333333,
      1.987
     ],
     [
-     2.75,
+     1.75,
      1.474
     ],
     [
-     2.7916666666666665,
+     1.7916666666666667,
      1.126
     ],
     [
-     2.8333333333333335,
+     1.8333333333333333,
      1.014
     ],
     [
-     2.875,
+     1.875,
      1.127
     ],
     [
-     2.9166666666666665,
+     1.9166666666666667,
      1.416
     ],
     [
-     2.9583333333333335,
+     1.9583333333333333,
      1.815
     ],
     [
-     3.0,
+     2.0,
      2.225
     ],
     [
-     3.0416666666666665,
+     2.0416666666666665,
      2.546
     ],
     [
-     3.0833333333333335,
+     2.0833333333333335,
      2.729
     ],
     [
-     3.125,
+     2.125,
      2.775
     ],
     [
-     3.1666666666666665,
+     2.1666666666666665,
      2.719
     ],
     [
-     3.2083333333333335,
+     2.2083333333333335,
      2.61
     ],
     [
-     3.25,
+     2.25,
      2.506
     ],
     [
-     3.2916666666666665,
+     2.2916666666666665,
      2.479
     ],
     [
-     3.3333333333333335,
+     2.3333333333333335,
      2.587
     ],
     [
-     3.375,
+     2.375,
      2.822
     ],
     [
-     3.4166666666666665,
+     2.4166666666666665,
      3.129
     ],
     [
-     3.4583333333333335,
+     2.4583333333333335,
      3.439
     ],
     [
-     3.5,
+     2.5,
      3.663
     ],
     [
-     3.5416666666666665,
+     2.5416666666666665,
      3.721
     ],
     [
-     3.5833333333333335,
+     2.5833333333333335,
      3.575
     ],
     [
-     3.625,
+     2.625,
      3.234
     ],
     [
-     3.6666666666666665,
+     2.6666666666666665,
      2.751
     ],
     [
-     3.7083333333333335,
+     2.7083333333333335,
      2.201
     ],
     [
-     3.75,
+     2.75,
      1.647
     ],
     [
-     3.7916666666666665,
+     2.7916666666666665,
      1.161
     ],
     [
-     3.8333333333333335,
+     2.8333333333333335,
      0.847
     ],
     [
-     3.875,
+     2.875,
      0.77
     ],
     [
-     3.9166666666666665,
+     2.9166666666666665,
      0.925
     ],
     [
-     3.9583333333333335,
+     2.9583333333333335,
      1.276
     ],
     [
-     4.0,
+     3.0,
      1.762
     ],
     [
-     4.041666666666667,
+     3.0416666666666665,
      2.275
     ],
     [
-     4.083333333333333,
+     3.0833333333333335,
      2.707
     ],
     [
-     4.125,
+     3.125,
      2.993
     ],
     [
-     4.166666666666667,
+     3.1666666666666665,
      3.12
     ],
     [
-     4.208333333333333,
+     3.2083333333333335,
      3.12
     ],
     [
-     4.25,
+     3.25,
      3.041
     ],
     [
-     4.291666666666667,
+     3.2916666666666665,
      2.935
     ],
     [
-     4.333333333333333,
+     3.3333333333333335,
      2.873
     ],
     [
-     4.375,
+     3.375,
      2.912
     ],
     [
-     4.416666666666667,
+     3.4166666666666665,
      3.051
     ],
     [
-     4.458333333333333,
+     3.4583333333333335,
      3.246
     ],
     [
-     4.5,
+     3.5,
      3.439
     ],
     [
-     4.541666666666667,
+     3.5416666666666665,
      3.556
     ],
     [
-     4.583333333333333,
+     3.5833333333333335,
      3.528
     ],
     [
-     4.625,
+     3.625,
      3.319
     ],
     [
-     4.666666666666667,
+     3.6666666666666665,
      2.939
     ],
     [
-     4.708333333333333,
+     3.7083333333333335,
      2.442
     ],
     [
-     4.75,
+     3.75,
      1.903
     ],
     [
-     4.791666666666667,
+     3.7916666666666665,
      1.374
     ],
     [
-     4.833333333333333,
+     3.8333333333333335,
      0.921
     ],
     [
-     4.875,
+     3.875,
      0.646
     ],
     [
-     4.916666666666667,
+     3.9166666666666665,
      0.615
     ],
     [
-     4.958333333333333,
+     3.9583333333333335,
      0.827
     ],
     [
-     5.0,
+     4.0,
      1.255
     ],
     [
-     5.041666666666667,
+     4.041666666666667,
      1.833
     ],
     [
-     5.083333333333333,
+     4.083333333333333,
      2.438
     ],
     [
-     5.125,
+     4.125,
      2.951
     ],
     [
-     5.166666666666667,
+     4.166666666666667,
      3.294
     ],
     [
-     5.208333333333333,
+     4.208333333333333,
      3.448
     ],
     [
-     5.25,
+     4.25,
      3.449
     ],
     [
-     5.291666666666667,
+     4.291666666666667,
      3.349
     ],
     [
-     5.333333333333333,
+     4.333333333333333,
      3.205
     ],
     [
-     5.375,
+     4.375,
      3.094
     ],
     [
-     5.416666666666667,
+     4.416666666666667,
      3.075
     ],
     [
-     5.458333333333333,
+     4.458333333333333,
      3.147
     ],
     [
-     5.5,
+     4.5,
      3.272
     ],
     [
-     5.541666666666667,
+     4.541666666666667,
      3.396
     ],
     [
-     5.583333333333333,
+     4.583333333333333,
      3.448
     ],
     [
-     5.625,
+     4.625,
      3.363
     ],
     [
-     5.666666666666667,
+     4.666666666666667,
      3.109
     ],
     [
-     5.708333333333333,
+     4.708333333333333,
      2.698
     ],
     [
-     5.75,
+     4.75,
      2.196
     ],
     [
-     5.791666666666667,
+     4.791666666666667,
      1.67
     ],
     [
-     5.833333333333333,
+     4.833333333333333,
      1.163
     ],
     [
-     5.875,
+     4.875,
      0.743
     ],
     [
-     5.916666666666667,
+     4.916666666666667,
      0.514
     ],
     [
-     5.958333333333333,
+     4.958333333333333,
      0.54
     ],
     [
-     6.0,
+     5.0,
      0.825
     ],
     [
-     6.041666666666667,
+     5.041666666666667,
      1.341
     ],
     [
-     6.083333333333333,
+     5.083333333333333,
      2.005
     ],
     [
-     6.125,
+     5.125,
      2.679
     ],
     [
-     6.166666666666667,
+     5.166666666666667,
      3.23
     ],
     [
-     6.208333333333333,
+     5.208333333333333,
      3.574
     ],
     [
-     6.25,
+     5.25,
      3.699
     ],
     [
-     6.291666666666667,
+     5.291666666666667,
      3.654
     ],
     [
-     6.333333333333333,
+     5.333333333333333,
      3.502
     ],
     [
-     6.375,
+     5.375,
      3.311
     ],
     [
-     6.416666666666667,
+     5.416666666666667,
      3.163
     ],
     [
-     6.458333333333333,
+     5.458333333333333,
      3.117
     ],
     [
-     6.5,
+     5.5,
      3.165
     ],
     [
-     6.541666666666667,
+     5.541666666666667,
      3.265
     ],
     [
-     6.583333333333333,
+     5.583333333333333,
      3.359
     ],
     [
-     6.625,
+     5.625,
      3.373
     ],
     [
-     6.666666666666667,
+     5.666666666666667,
      3.245
     ],
     [
-     6.708333333333333,
+     5.708333333333333,
      2.947
     ],
     [
-     6.75,
+     5.75,
      2.507
     ],
     [
-     6.791666666666667,
+     5.791666666666667,
      1.997
     ],
     [
-     6.833333333333333,
+     5.833333333333333,
      1.478
     ],
     [
-     6.875,
+     5.875,
      0.987
     ],
     [
-     6.916666666666667,
+     5.916666666666667,
      0.601
     ],
     [
-     6.958333333333333,
+     5.958333333333333,
      0.43
     ],
     [
-     7.0,
+     6.0,
      0.531
+    ],
+    [
+     6.041666666666667,
+     0.906
+    ],
+    [
+     6.083333333333333,
+     1.515
+    ],
+    [
+     6.125,
+     2.253
+    ],
+    [
+     6.166666666666667,
+     2.962
+    ],
+    [
+     6.208333333333333,
+     3.501
+    ],
+    [
+     6.25,
+     3.791
+    ],
+    [
+     6.291666666666667,
+     3.842
+    ],
+    [
+     6.333333333333333,
+     3.725
+    ],
+    [
+     6.375,
+     3.515
+    ],
+    [
+     6.416666666666667,
+     3.289
+    ],
+    [
+     6.458333333333333,
+     3.133
+    ],
+    [
+     6.5,
+     3.096
+    ],
+    [
+     6.541666666666667,
+     3.158
+    ],
+    [
+     6.583333333333333,
+     3.266
+    ],
+    [
+     6.625,
+     3.351
+    ],
+    [
+     6.666666666666667,
+     3.335
+    ],
+    [
+     6.708333333333333,
+     3.159
+    ],
+    [
+     6.75,
+     2.81
+    ],
+    [
+     6.791666666666667,
+     2.335
+    ],
+    [
+     6.833333333333333,
+     1.811
+    ],
+    [
+     6.875,
+     1.292
+    ],
+    [
+     6.916666666666667,
+     0.817
+    ],
+    [
+     6.958333333333333,
+     0.477
+    ],
+    [
+     7.0,
+     0.384
     ]
    ],
    "hilo": [
     [
-     0.1763888888888889,
-     0.812
-    ],
-    [
-     0.46458333333333335,
-     4.178
-    ],
-    [
-     0.7534722222222222,
-     1.713
-    ],
-    [
-     0.9569444444444445,
-     2.604
-    ],
-    [
-     1.2055555555555555,
+     0.20555555555555555,
      1.357
     ],
     [
-     1.4881944444444444,
+     0.48819444444444443,
      4.062
     ],
     [
-     1.7944444444444445,
+     0.7944444444444444,
      1.339
     ],
     [
-     2.036111111111111,
+     1.0361111111111112,
      2.559
     ],
     [
-     2.2381944444444444,
+     1.2381944444444444,
      1.938
     ],
     [
-     2.511111111111111,
+     1.511111111111111,
      3.902
     ],
     [
-     2.8319444444444444,
+     1.8319444444444444,
      1.014
     ],
     [
-     3.120138888888889,
+     2.120138888888889,
      2.775
     ],
     [
-     3.2805555555555554,
+     2.2805555555555554,
      2.474
     ],
     [
-     3.533333333333333,
+     2.533333333333333,
      3.725
     ],
     [
-     3.8673611111111112,
+     2.8673611111111112,
      0.766
     ],
     [
-     4.186805555555556,
+     3.1868055555555554,
      3.133
     ],
     [
-     4.339583333333334,
+     3.339583333333333,
      2.871
     ],
     [
-     4.555555555555555,
+     3.5555555555555554,
      3.565
     ],
     [
-     4.9006944444444445,
+     3.9006944444444445,
      0.597
     ],
     [
-     5.228472222222222,
+     4.228472222222222,
      3.465
     ],
     [
-     5.403472222222222,
+     4.403472222222222,
      3.07
     ],
     [
-     5.580555555555556,
+     4.580555555555556,
      3.448
     ],
     [
-     5.933333333333334,
+     4.933333333333334,
      0.493
     ],
     [
-     6.256944444444445,
+     5.256944444444445,
      3.702
     ],
     [
-     6.455555555555556,
+     5.455555555555556,
      3.116
     ],
     [
-     6.6097222222222225,
+     5.6097222222222225,
      3.381
     ],
     [
-     6.963888888888889,
+     5.963888888888889,
      0.427
+    ],
+    [
+     6.280555555555556,
+     3.849
+    ],
+    [
+     6.492361111111111,
+     3.094
+    ],
+    [
+     6.641666666666667,
+     3.361
+    ],
+    [
+     6.993055555555555,
+     0.379
     ]
    ]
   },
@@ -14145,10 +15507,6 @@
   ],
   "spx": [
    [
-    "2026-12-14",
-    6984.58
-   ],
-   [
     "2026-12-15",
     6893.46
    ],
@@ -14183,13 +15541,13 @@
    [
     "2026-12-28",
     7418.97
+   ],
+   [
+    "2026-12-29",
+    7393.4
    ]
   ],
   "ndq": [
-   [
-    "2026-12-14",
-    23308.75
-   ],
    [
     "2026-12-15",
     23106.43
@@ -14225,13 +15583,13 @@
    [
     "2026-12-28",
     25090.63
+   ],
+   [
+    "2026-12-29",
+    24936.33
    ]
   ],
   "btc": [
-   [
-    "2026-12-19 17:00",
-    47042.90176835236
-   ],
    [
     "2026-12-20 17:00",
     46416.4399577675
@@ -14269,8 +15627,12 @@
     48988.812189241035
    ],
    [
-    "2026-12-29 13:08",
-    47905.3443417973
+    "2026-12-29 17:00",
+    48039.53012901402
+   ],
+   [
+    "2026-12-30 01:52",
+    48735.32800290497
    ]
   ],
   "boc": [
@@ -17092,7 +18454,7 @@
     "n": "香港政府新聞公報",
     "t": "hk"
    },
-   87,
+   100,
    ""
   ],
   [
@@ -17156,7 +18518,7 @@
     "n": "BBC",
     "t": "world"
    },
-   27,
+   31,
    ""
   ],
   [
@@ -17188,7 +18550,7 @@
     "n": "DW",
     "t": "world"
    },
-   11,
+   12,
    ""
   ],
   [
@@ -17324,7 +18686,7 @@
     "n": "BBC",
     "t": "finance"
    },
-   50,
+   49,
    ""
   ],
   [
@@ -17473,7 +18835,7 @@
   ]
  ],
  "built": {
-  "data": "2026-12-29T12:53-07:00",
-  "full": "2026-12-29T12:53-07:00"
+  "data": "2026-12-30T01:38-07:00",
+  "full": "2026-12-30T01:38-07:00"
  }
 }

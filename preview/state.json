@@ -374,13 +374,69 @@
    "id": "s-270101w03",
    "sid": "270101-W03",
    "tab": "world",
-   "title": "美軍空襲後Raúl Castro首發聲　古巴促平等對話中國續供能援",
-   "summary": "喺美軍空襲 Havana 後，古巴革命領袖兼前總統 Raúl Castro 首次公開發聲，呼籲國民團結克服一切障礙，迎接更好嘅2027年。另一方面，中國駐古巴大使華昕批評美方襲擊，同時承諾中方會繼續向古巴提供能源及電力支援。",
+   "title": "據報美軍準備次輪打擊古巴　古方首開設施證產防衛無人機",
+   "summary": "美媒透露美軍正部署進攻性裝備，準備因應特朗普指令對古巴展開第二輪打擊。古巴當局帶傳媒視察被炸嘅軍事設施，首度證實被毀廠房曾生產無人機，但強調全部純屬自衛防禦，並非攻擊性質。美國情報機關指古巴高度依靠中國研發無人機系統，北京就反駁中古合作唔威脅任何人。",
    "why": "",
    "impact": "m",
-   "detail": "適逢古巴革命勝利68周年，古巴共產黨機關報刊出 Raúl Castro 嘅新年簽名信，而 Donald Trump 日前則曾預言 Castro 家族將會離開古巴。",
-   "analysis": "Havana 選擇由老一代領袖發信穩定軍心，同時由現任政府釋出不設先決條件對話訊號，明顯想喺軍事壓力下尋求降溫。中國趁美古衝突加碼電力基建援助，進一步鞏固北京喺加勒比海嘅戰略存在感。",
+   "detail": "古巴軍工複合體負責人證實，園區早前遭到16枚炸彈擊中，兩座建築完全被毀、兩座局部被毀，整個設施內曾放置多達30架無人機同50艘無人艇，但無進攻意圖。美國情報部門向國會指出，古巴過去一年加緊研製無人機防禦美國，並尋求中俄技術及零件支援，惟未有證據顯示古巴正計劃發動即時攻擊。美媒引述中情局評估亦認為，古巴嘅無人機無能力飛抵美國本土。",
+   "analysis": "美軍透過持續施加軍事威懾，試圖迫使古巴徹底放棄發展無人機同海上作戰能力。古巴主動開放受損現場畀外媒拍攝，旨在國際輿論場上爭取同情，將美方行動定性為缺乏理據嘅侵略。",
    "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883727-20270102.htm",
+     "p": "華爾街日報引述消息指美軍正準備次輪打擊，五角大樓正部署進攻裝備等候命令。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883720-20270102.htm",
+     "p": "美情報首長去信國會稱古巴高度依靠中國及俄羅斯協助開發無人機，但無即刻進攻證據。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883719-20270102.htm",
+     "p": "古巴軍方帶記者參觀被炸建築物，證實造無人機嘅設施遭徹底摧毀，但強調純粹防衛。"
+    },
+    {
+     "n": "BBC",
+     "g": "bbc",
+     "o": 0,
+     "u": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+     "p": ""
+    },
+    {
+     "n": "BBC",
+     "g": "bbc",
+     "o": 0,
+     "u": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "p": ""
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020002.aspx",
+     "p": ""
+    },
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20270101-%E5%8F%A4%E5%B7%B4%E6%89%BF%E8%AA%8D%E5%9C%A8%E9%81%AD%E7%BE%8E%E8%BB%8D%E8%BD%9F%E7%82%B8%E8%A8%AD%E6%96%BD%E5%85%A7%E8%A3%BD%E9%80%A0-%E9%98%B2%E7%A6%A6%E6%80%A7-%E7%84%A1%E4%BA%BA%E6%A9%9F",
+     "p": "法廣報道美媒引述中情局評估，認為古巴無人機實際上根本無法飛抵美國本土。"
+    },
     {
      "n": "香港電台",
      "g": "rthk",
@@ -418,7 +474,7 @@
     }
    ],
    "pub": "2027-01-01T01:22-07:00",
-   "updated": "",
+   "updated": "2027-01-01T15:13-07:00",
    "photo": {
     "f": "img/news/270101-W03.jpg",
     "cap": "古巴領導人米格爾·迪亞斯-卡內爾",
@@ -712,13 +768,20 @@
    "id": "s-270101v01",
    "sid": "270101-V01",
    "tab": "richmond",
-   "title": "溫哥華警續尋八旬失蹤婦　天眼鏡頭見現身商場附近",
-   "summary": "溫哥華警方繼續呼籲公眾協助，尋找失蹤兩日嘅 88 歲患認知障礙症女子。警方取得最新閉路電視片段，發現佢喺 12 月 29 日深夜約 23:40 途經 Lougheed Highway 嘅 Scotiabank。",
-   "why": "如果讀者咁啱搭車途經 Lougheed Highway 一帶，可以幫手留意有冇符合特徵嘅長者。",
+   "title": "溫哥華失蹤八旬婦平安尋回　警證實已同家人團聚",
+   "summary": "溫哥華警方證實，早前獲報失蹤嘅 88 歲長者已經平安尋回。警方指佢目前已經同家人團聚，並感謝公眾同傳媒協助轉發尋人消息。",
+   "why": "大溫居民毋須再留意相關尋人呼籲。",
    "impact": "l",
-   "detail": "天眼鏡頭嚟自 Brentwood Mall，拍到佢當時正向東行。失蹤老婦為白人，身高五呎一吋、重 140 磅，留有黑白短髮，屋企人對佢嘅安危極度憂慮。",
-   "analysis": "患病長者喺嚴冬深夜走失極易出現低溫症，搜救分秒必爭。警方取得具體影像有助收窄搜索範圍，途經 Lougheed Highway 嘅司機同市民應多加留意。",
+   "detail": "溫哥華市警證實，早前獲報失蹤嘅 88 歲長者已經安全搵返，目前已經同家人團聚。警方感謝公眾同傳媒喺轉發資訊同協助搜尋上提供嘅幫手。",
+   "analysis": "失蹤長者平安尋回，反映公眾同傳媒及時轉發警方資訊，對社區協作尋人發揮咗積極作用。",
    "src": [
+    {
+     "n": "溫哥華警察",
+     "g": "vpd",
+     "o": 1,
+     "u": "https://vpd.ca/news/2027/01/01/missing-88-year-old-woman-located-safe/",
+     "p": "溫哥華警方確認失蹤嘅 88 歲老婦已經安全搵返，並同家人團聚。"
+    },
     {
      "n": "溫哥華警察",
      "g": "vpd",
@@ -728,7 +791,7 @@
     }
    ],
    "pub": "2026-12-31T19:12-07:00",
-   "updated": "",
+   "updated": "2027-01-01T15:13-07:00",
    "photo": null,
    "q": [],
    "rel": {
@@ -1182,7 +1245,8 @@
    ],
    "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-270101f03",
@@ -1244,7 +1308,8 @@
    ],
    "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-270101t05",
@@ -1267,7 +1332,15 @@
    ],
    "pub": "2027-01-01T00:35-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/270101-T05.jpg",
+    "cap": "獵鷹9號火箭第一節降落於着陸區1",
+    "by": "SpaceX Photos",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Falcon_9_first_stage_at_LZ-1(two).jpg",
+    "w": 640,
+    "h": 431
+   },
    "q": [
     "SpaceX Falcon 9 launch",
     "SpaceX Starship launch tower",
@@ -1275,7 +1348,8 @@
    ],
    "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-270101t06",
@@ -1313,13 +1387,20 @@
    "id": "s-270101x01",
    "sid": "270101-X01",
    "tab": "cyber",
-   "title": "Anthropic 承認不小心傳送 Claude 標題予防詐平台達兩年",
-   "summary": "Anthropic 承認，喺過去兩年多裏面「不小心」將用戶嘅聊天、專案同成品標題傳送畀防詐平台 Sift，公司喺移除 Claude 桌面應用程式嘅指紋模組後發現呢個問題。",
-   "why": "",
+   "title": "Anthropic 補充意外送位置資料予 Sift　認唔應該傳送",
+   "summary": "AI 公司 Anthropic 星期五再作補充，確認過去超過兩年期間，「無意中」將用戶嘅 Claude 對話標題同位置資料，傳送咗畀第三方防詐騙平台 Sift。公司承認 Sift 唔需要咁多資料，自己唔應該傳送出去。",
+   "why": "有用緊 Claude 嘅讀者可以留意呢連串數據處理失誤，並檢查自己有冇喺對話標題入面留下敏感資料。",
    "impact": "l",
-   "detail": "Anthropic 表示近期發現向用作偵測虛假帳戶同欺詐嘅供應商 Sift 傳送咗聊天、專案同成品標題，事件持續咗兩年多。",
-   "analysis": "第三方供應商集成同數據隱私管理係當前 AI 服務供應商面臨嘅重大挑戰。",
+   "detail": "今次消息最初由 Axios 同 Business Insider 報道。呢次承認發生喺 Anthropic 移除 Claude 桌面版應用程式入面、一個會喺背景收集用戶裝置資料嘅「Umber Finch」模組後幾日。",
+   "analysis": "AI 公司短短幾日內連環爆出背景收集裝置資訊同誤傳位置資料，反映業界喺私隱管控方面仲未夠嚴謹。就算唔係黑客攻擊，企業自己誤傳數據一樣會削弱用戶信心。",
    "src": [
+    {
+     "n": "The Verge",
+     "g": "verge",
+     "o": 0,
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "p": "The Verge 報道 Anthropic 星期五補充指曾誤將 Claude 對話標題同位置資料傳送予防詐平台 Sift 逾兩年。"
+    },
     {
      "n": "The Hacker News",
      "g": "thn",
@@ -1329,7 +1410,7 @@
     }
    ],
    "pub": "2027-01-01T03:32-07:00",
-   "updated": "",
+   "updated": "2027-01-01T15:13-07:00",
    "photo": null,
    "q": [
     "Anthropic logo",
@@ -1337,8 +1418,8 @@
     "Artificial intelligence application"
    ],
    "rel": null,
-   "check": "單一來源（The Hacker News）",
-   "single": 1,
+   "check": "已核實",
+   "single": 0,
    "tried": 1
   },
   {
@@ -1370,7 +1451,8 @@
    ],
    "rel": null,
    "check": "單一來源（The Hacker News）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-270101f04",
@@ -1433,7 +1515,8 @@
    ],
    "rel": null,
    "check": "單一來源（CNBC）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-270101x03",
@@ -1464,7 +1547,8 @@
    ],
    "rel": null,
    "check": "單一來源（The Hacker News）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-270101x04",
@@ -1497,6 +1581,443 @@
    "check": "單一來源（DataBreaches.net）",
    "single": 1,
    "tried": 1
+  },
+  {
+   "id": "s-270101w10",
+   "sid": "270101-W10",
+   "tab": "world",
+   "title": "特朗普與以總理通話討論伊朗　英國暫撤德黑蘭使館人員",
+   "summary": "美國總統特朗普同以色列總理艾森科特通電話，白宮團隊密集評估係咪重啟對伊朗嘅大規模軍事行動。英國外交部基於當前安全形勢，已經預防性暫時撤走在伊朗嘅外交部工作人員，使館轉為遠程辦公。以色列官員透露以軍已進入高度戒備，消息人士指若特朗普最終決定行動，預計以色列會參與打擊。",
+   "why": "",
+   "impact": "m",
+   "detail": "美媒引述官員透露，特朗普雖然對外表示現階段無迫在眉睫嘅行動計劃，但預計仍會喺星期五召集國安核心團隊再次開會討論伊朗問題。以色列傳媒報道，如果美以發動軍事行動，將唔會以更迭伊朗政權為目標，而係展開有限度精準打擊，目標可能係伊朗嘅核設施、基礎同能源設施。另一方面，伊朗亦正同鄰國舉行會談，外界關注外交動向能否緩和局勢。",
+   "analysis": "英方突然暫撤駐當地人員，可能反映其評估區內安全風險急速升溫，憂慮美以會喺短時間內採取精準軍事行動。有關緊張局勢勢必推高波斯灣原油航道同中東地緣政治嘅衝突風險。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883722-20270102.htm",
+     "p": "美媒報道特朗普與艾森科特通話商討伊朗問題，以軍已進入高度戒備等候決策。"
+    },
+    {
+     "n": "BBC",
+     "g": "bbc",
+     "o": 0,
+     "u": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "p": "英國外交部證實鑑於局勢緊繃，已暫時調走駐伊朗嘅全體外交使館人員。"
+    },
+    {
+     "n": "The Guardian",
+     "g": "guardian",
+     "o": 0,
+     "u": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+     "p": "衛報指英方撤館引發外界對美國即將發動軍事打擊嘅恐慌，周邊地區展開密集外交穿梭。"
+    }
+   ],
+   "pub": "2027-01-01T11:48-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/270101-W10.jpg",
+    "cap": "特朗普與國家安全團隊在白宮戰情室開會",
+    "by": "The White House",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump,_Chief_of_Staff_Susie_Wiles,_Chairman_of_the_Joint_Chiefs_of_Staff_Dan_Caine,_Vice_President_JD_Vance,_and_Secretary_of_State_Marco_Rubio_meet_in_the_Situation_Room_of_the_White_House_(54609107505).jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "British Embassy Tehran",
+    "Donald Trump Situation Room"
+   ],
+   "rel": {
+    "d": "2026-12-30",
+    "id": "s-261230w14",
+    "title": "美伊戰事持續逾十個月　Trump 召開會議研議再對伊朗大規模動武"
+   },
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-270101w11",
+   "sid": "270101-W11",
+   "tab": "world",
+   "title": "印控克什米爾近40年最嚴重雪崩　掩埋村落增至72死10失蹤",
+   "summary": "印控克什米爾地區遭遇近半世紀嚟最嚴重冬季風暴之一，引發多宗雪崩掩埋偏遠山區村莊，死亡人數升至72人，仲有至少10人失蹤。印度國防部已調派部隊加入搜救，空軍亦派出直升機及定翼機支援，但極端惡劣天氣同道路中斷令救援受阻。當地行政首長已經下令展開調查，查明事件係咪涉及人為因素。",
+   "why": "",
+   "impact": "l",
+   "detail": "喜馬拉雅地區自上個星期起出現暴雪同大雨，雪崩令至少兩條偏遠村落對外交通中斷。救援人員分別喺古雷茲同圖萊爾地區等五處地點搵到遇難者遺體，有當地居民一戶痛失28名家人。地方官員形容呢場雪災恐怕係自1990年以嚟降雪量最大嘅一次，慘重傷亡完全超出當局預料。",
+   "analysis": "極端氣候令喜馬拉雅山區降雪量超出尋常水平，加上偏遠山區交通受阻，大幅增加救援難度。今次慘劇亦引發外界關注高風險山區村落嘅監測預警同應急疏散能力係咪足夠。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883721-20270102.htm",
+     "p": "印度警方公布雪崩死亡人數增至72人，軍方出動直升機同定翼機協助搜索倖存者。"
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+     "p": ""
+    },
+    {
+     "n": "Al Jazeera",
+     "g": "aljazeera",
+     "o": 0,
+     "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020004.aspx",
+     "p": "中央社報道當地遭遇半世紀罕見風暴，道路大面積中斷阻礙搜救進度。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701010227.aspx",
+     "p": "克什米爾行政首長阿布杜拉下令展開調查，追查係咪有人為因素導致慘劇。"
+    }
+   ],
+   "pub": "2027-01-01T08:20-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": {
+    "d": "2026-12-31",
+    "id": "s-261231w07",
+    "title": "印控克什米爾山村大規模雪崩　官方料逾65人遇難"
+   },
+   "check": "已核實",
+   "single": 0
+  },
+  {
+   "id": "s-270101w12",
+   "sid": "270101-W12",
+   "tab": "world",
+   "title": "元旦極端風暴肆虐北半球　加州水浸法國40萬戶斷電日本大雪",
+   "summary": "2027年開年北半球多國遭遇惡劣極端天氣。強烈冬季風暴侵襲加州洛杉磯導致街道水浸兼約1.8萬戶家庭及企業停電；風暴「埃里克」席捲法國令超過40萬個家庭斷電；日本亦受冷空氣夾擊，多處吹起逾百公里強陣風，北陸地區預測降雪量最高達80厘米。各地當局呼籲民眾留意交通影響並減少不必要外出。",
+   "why": "",
+   "impact": "m",
+   "detail": "加州洛杉磯市區雨量預計達250毫米，高海拔地區更可能超過400毫米，新年活動及美式足球賽事被迫延期。法國大部分地區特別係西部沿海受到狂風暴雨吹襲，山區則出現降雪，兩省發布最高級別紅色預警，道路封閉兼列車取消或延誤。日本氣象廳就警告低氣壓移動緩慢，預計北陸地區24小時降雪量達80厘米，北海道、東北及東海地區達70厘米，新千歲機場已提示旅客留意航班、列車及道路狀況。",
+   "analysis": "北半球極端冬季風暴喺元旦集中爆發，反映極端天氣嘅破壞力正持續上升。各國電力供應同陸空交通網絡喺強風暴雪下備受考驗，預計受影響地區嘅交通延誤短期內難以完全恢復。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883726-20270102.htm",
+     "p": "加州受冬季風暴侵襲致多處水浸及近兩萬戶斷電，洛杉磯市長促居民減少外出。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883717-20270102.htm",
+     "p": "日本受強冷空氣影響多處強風暴雪，東京明治神宮塌樹傷人，新千歲機場發交通警報。"
+    },
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20270101-%E9%A2%A8%E6%9A%B4-%E5%9F%83%E9%87%8C%E5%85%8B-%E4%BE%86%E8%A5%B2-%E6%B3%95%E5%9C%8B%E5%85%A9%E7%9C%81%E7%99%BC%E5%B8%83%E6%9C%80%E9%AB%98%E7%B4%9A%E5%88%A5%E7%B4%85%E8%89%B2%E9%A0%90%E8%AD%A6%EF%BC%8C%E7%B4%8440%E8%90%AC%E6%88%B6%E5%AE%B6%E5%BA%AD%E5%81%9C%E9%9B%BB",
+     "p": "風暴埃里克橫掃法國導致逾40萬戶斷電，兩省發最高級別紅色預警。"
+    }
+   ],
+   "pub": "2027-01-01T09:36-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Los Angeles winter storm flooding",
+    "Japan snowstorm Sapporo"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-270101v05",
+   "sid": "270101-V05",
+   "tab": "richmond",
+   "title": "TransLink 波蘭製新電車　下週一正式載客",
+   "summary": "TransLink 證實，首批由波蘭 Solaris 製造嘅新型無軌電車，預計喺下星期一 1 月 4 號正式喺溫哥華投入常規載客服務。今次投入服務比原定計劃延遲咗幾個月，但為大溫無軌電車車隊帶嚟全新車型。",
+   "why": "溫哥華搭乘無軌電車嘅居民，下星期開始有機會坐到設備更新嘅波蘭製新車。",
+   "impact": "l",
+   "detail": "首部 40 呎長嘅無軌電車喺 2026 年 6 月抵達本地進行測試，原本預計同年 9 月開始載客。TransLink 職員喺 11 月表示已經完成大部分測試，隨後進行最後一輪檢驗同微調，另外亦有一部 60 呎長嘅掛接試驗巴士參與計劃。",
+   "analysis": "新電車投入載客標誌大溫無軌電車車隊展開現代化更新，有助長遠提升行車穩定度。不過項目延遲數月先首航，反映引進歐洲新規格車型喺本地適應上需要更多磨合。",
+   "src": [
+    {
+     "n": "Daily Hive",
+     "g": "dailyhive",
+     "o": 0,
+     "u": "https://dailyhive.com/vancouver/translink-new-trolley-bus-entering-service-january-2027",
+     "p": "TransLink 確認首部波蘭製 Solaris 無軌電車將於 1 月 4 號喺溫哥華正式載客。"
+    }
+   ],
+   "pub": "2027-01-01T13:53-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/270101-V05.jpg",
+    "cap": "溫哥華運輸聯網的無軌電車",
+    "by": "Steve Morgan",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vancouver_trolley_bus_-_New_Flyer_E60LFR.jpg",
+    "w": 640,
+    "h": 411
+   },
+   "q": [
+    "TransLink trolleybus Vancouver",
+    "Solaris Trollino trolleybus",
+    "Vancouver trolley bus TransLink"
+   ],
+   "rel": null,
+   "check": "單一來源（Daily Hive）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101c04",
+   "sid": "270101-C04",
+   "tab": "canada",
+   "title": "特朗普簽署加徵加拿大客車關稅至三成半　工會批走錯方向",
+   "summary": "美國總統特朗普簽署公告，將加拿大客車關稅由 25% 大幅上調至 35%。加拿大工會批評美國加徵關稅令汽車產業倒退，方向完全錯誤。",
+   "why": "",
+   "impact": "m",
+   "detail": "美國總統特朗普喺星期四簽署公告，按照價值將加拿大客車嘅關稅由 25% 提高至 35%。工會對美方加徵關稅表示強烈不滿，批評此舉令汽車業走向錯誤方向。",
+   "analysis": "美加汽車供應鏈深度整合，美國大幅調升客車關稅將直接推高跨國製造成本，對加拿大整體汽車組裝出口造成沉重打擊，後續恐引發加拿大政府採取相應反制或爭端交涉。",
+   "src": [
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/",
+     "p": "工會批評特朗普簽署公告將加國客車關稅加至 35%，令汽車業走錯方向。"
+    }
+   ],
+   "pub": "2027-01-01T09:03-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/270101-C04.jpg",
+    "cap": "奧沙瓦通用汽車廠鳥瞰圖",
+    "by": "P199",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GM_Oshawa.jpg",
+    "w": 640,
+    "h": 640
+   },
+   "q": [
+    "Automotive manufacturing Canada",
+    "Unifor protest Parliament Hill",
+    "Car assembly plant Canada"
+   ],
+   "rel": {
+    "d": "2026-12-31",
+    "id": "s-261231c04",
+    "title": "Donald Trump 簽行政命令　向加國汽車及零件加徵 35% 關稅"
+   },
+   "check": "單一來源（Global News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101w13",
+   "sid": "270101-W13",
+   "tab": "world",
+   "title": "英國撤走駐伊朗使館人員　Trump 據報考慮重大軍事打擊",
+   "summary": "英國正從伊朗撤離使館人員，同時美國總統 Trump 據報正考慮對伊朗發動重大軍事打擊。一名美國官員向 Axios 透露，Trump 預計會喺星期五同國家安全團隊開會，商討伊朗局勢。",
+   "why": "",
+   "impact": "m",
+   "detail": "",
+   "analysis": "如果美軍真係採取行動，中東緊張局勢同能源市場波動好可能會進一步加劇。不過現階段仍處於開會同評估階段，實際行動有待觀察。",
+   "src": [
+    {
+     "n": "CNBC",
+     "g": "cnbc",
+     "o": 0,
+     "u": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+     "p": "CNBC 引述消息指英國從伊朗撤走使館人員，Trump 預計星期五與國家安全團隊開會商討伊朗局勢。"
+    }
+   ],
+   "pub": "2027-01-01T14:01-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Tehran Iran",
+    "British Embassy Tehran",
+    "White House"
+   ],
+   "rel": null,
+   "check": "單一來源（CNBC）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101t07",
+   "sid": "270101-T07",
+   "tab": "tech",
+   "title": "Google 上調 Pixel 11 售價　最高加價 350 美元",
+   "summary": "Google 全面上調 Pixel 11 系列售價，其中 512GB 版本由 1,019 美元升至 1,099 美元，1TB 版本嘅 Pixel 11 Pro 更大幅加價 350 美元，由 1,449 美元升至 1,799 美元。基礎版 256GB Pixel 11 Pro 亦由 1,099 美元加到 1,199 美元。",
+   "why": "打算換 Android 旗艦機嘅讀者可以留意，隨住 AI 需求推高硬件成本，唔少手機型號嘅定價壓力可能會持續。",
+   "impact": "m",
+   "detail": "加價消息最初由科技媒體 Tom's Guide 同 Droid Life 發現。報道指過去一年科技業出現連番加價潮，主要因為 AI 需求強勁，令記憶體同儲存晶片市場供應吃緊。",
+   "analysis": "呢個加幅反映 AI 基建搶佔記憶體產能嘅影響，已經直接傳導去普通消費者嘅手機銀包。如果加價潮繼續蔓延，今年消費者換機嘅周期可能會拖得更長。",
+   "src": [
+    {
+     "n": "The Verge",
+     "g": "verge",
+     "o": 0,
+     "u": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+     "p": "The Verge 報道指受 AI 推高記憶體同儲存成本影響，Google 上調多款 Pixel 11 同 Pro 機型售價。"
+    }
+   ],
+   "pub": "2027-01-01T11:03-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Google Pixel",
+    "Googleplex",
+    "smartphone"
+   ],
+   "rel": null,
+   "check": "單一來源（The Verge）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101t08",
+   "sid": "270101-T08",
+   "tab": "tech",
+   "title": "專為 AI 代理設計語言 Blood 冒起　開發者唔識語法都出到 App",
+   "summary": "一款專為 AI 代理而設嘅程式語言 Blood，最近喺人類開發者之間迅速走紅。Google AI 開發者 Muhammad Farooq 喺 Pragmatic Engineering YouTube 節目形容，Blood 可能係史上第一款令開發者唔識半句語法，都可以一夜之間推出運作到嘅應用程式嘅語言。",
+   "why": "",
+   "impact": "l",
+   "detail": "報道提到 2026 年唔少人已經認為人手寫程式過時，下一步受 AI 自動補全衝擊嘅可能係人類代碼審查。不過，專為 AI 而設嘅程式語言本身，反而成為科技界嘅新熱點。",
+   "analysis": "寫程式嘅角色正由親手打代碼轉向指揮 AI 代理，工具嘅設計對象亦由人類變成機器。長遠嚟講，開發者更需要掌握系統架構同定義問題，而唔單止係背熟某種語言嘅語法。",
+   "src": [
+    {
+     "n": "The Register",
+     "g": "register",
+     "o": 0,
+     "u": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+     "p": "The Register 報道指專為 AI 代理打造嘅程式語言 Blood 正於開發者圈子迅速流行。"
+    }
+   ],
+   "pub": "2027-01-01T09:30-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "computer code programming",
+    "software developer"
+   ],
+   "rel": null,
+   "check": "單一來源（The Register）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101t09",
+   "sid": "270101-T09",
+   "tab": "tech",
+   "title": "清華團隊用番梘泡重現量子波紋　助研究微觀流體",
+   "summary": "北京清華大學研究人員 Yu Zhao 同 Haitao Xu 喺《Science Advances》發表新研究，成功用兩條尼龍線之間嘅水同洗潔精薄膜，模擬出量子流體入面嘅特別波紋。量子流體一般要喺接近絕對零度先存在，而且波紋只有微米級數，但番梘泡薄膜呈現出相同特徵。",
+   "why": "",
+   "impact": "l",
+   "detail": "喺量子流體入面，大量粒子會共享同一個量子態並一齊行動，令流體可以冇摩擦噉流動。研究人員發現番梘水薄膜產生嘅漣漪，同量子流體入面觀察到嘅波紋有相同形狀。",
+   "analysis": "能夠用日常材料去重現極端物理環境嘅現象，可以大幅降低實驗門檻同成本。雖然仲屬基礎研究，但有助物理學界更深入理解微觀世界嘅流動規律。",
+   "src": [
+    {
+     "n": "Ars Technica",
+     "g": "ars",
+     "o": 0,
+     "u": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+     "p": "Ars Technica 引述《Science Advances》研究指清華大學團隊用洗潔精薄膜成功重現量子流體嘅波紋形狀。"
+    }
+   ],
+   "pub": "2027-01-01T12:01-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/270101-T09.jpg",
+    "cap": "番梘泡薄膜的光學干涉現象",
+    "by": "Dietmar Rabich",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Seifenblasen_--_2021_--_6762.jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "soap bubble film",
+    "Tsinghua University"
+   ],
+   "rel": null,
+   "check": "單一來源（Ars Technica）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101t10",
+   "sid": "270101-T10",
+   "tab": "tech",
+   "title": "研究指細菌殘骸可重設生理時鐘　小鼠細胞最多偏移 12 小時",
+   "summary": "由愛丁堡大學同加州大學 Santa Cruz 分校生物學家 Priya Crosby 同 Jacqueline Kimmey 領導嘅團隊發現，細菌就算已經死亡，都可以重設細胞入面嘅生理時鐘。喺實驗室培養皿測試中，接觸細菌令小鼠細胞嘅生理時鐘偏移咗最多 12 個鐘。",
+   "why": "",
+   "impact": "l",
+   "detail": "人體差唔多每個細胞入面都有一組蛋白質，大約每 24 小時升降一次充當內部時鐘，平日主要靠光線、溫度同食飯時間嚟同外界同步。新研究顯示除咗呢啲常見訊號，細菌本身亦可以影響細胞節律。",
+   "analysis": "呢個發現幫科學界開闢咗研究菌群點樣影響生理節律嘅新角度。不過實驗暫時喺培養皿細胞進行，雖然人類細胞都有反應但幅度較細，對人體嘅實際影響仲要等進一步研究確認。",
+   "src": [
+    {
+     "n": "Ars Technica",
+     "g": "ars",
+     "o": 0,
+     "u": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+     "p": "Ars Technica 報道愛丁堡大學同 UC Santa Cruz 團隊發現死菌亦能令實驗室小鼠細胞嘅生理時鐘偏移達 12 小時。"
+    }
+   ],
+   "pub": "2027-01-01T10:01-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "bacteria microscope",
+    "University of Edinburgh"
+   ],
+   "rel": null,
+   "check": "單一來源（Ars Technica）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101x05",
+   "sid": "270101-X05",
+   "tab": "cyber",
+   "title": "AI 錄音品牌 Plaud 證實被入侵　用戶私人錄音恐外洩",
+   "summary": "熱門 AI 錄音同筆記裝置品牌 Plaud 公布發生資料外洩事件，證實有黑客成功存取系統內嘅數據。報道指，用戶或者曾經俾人用 Plaud 裝置錄過音嘅人，佢哋嘅完整錄音、逐字稿同／或者 AI 摘要都有可能已經落入黑客手上。",
+   "why": "如果讀者自己或者身邊人有用過 Plaud 錄音或整理會議筆記，私密對話內容可能有外洩風險，要留意官方後續通知同帳戶保安。",
+   "impact": "m",
+   "detail": "Plaud 主打獨立式 AI 錄音機、扣針同卡片形錄音裝置，近期亦推出咗新款 AI 錄音耳機，聲稱全球有超過 300 萬名用戶。據報道，該公司近期嘅總銷售額可能已經突破 5 億美元。",
+   "analysis": "隨身 AI 錄音裝置將日常對話數碼化再放上雲端，一旦供應商被攻破，私隱殺傷力遠大過一般電郵外洩。用戶依賴呢類便利工具之前，最好考慮清楚邊啲敏感對話唔應該上雲端。",
+   "src": [
+    {
+     "n": "The Verge",
+     "g": "verge",
+     "o": 0,
+     "u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "p": "The Verge 報道 Plaud 公布遭黑客入侵並成功存取數據，用戶錄音、逐字稿同 AI 摘要恐受影響。"
+    }
+   ],
+   "pub": "2027-01-01T14:08-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（The Verge）",
+   "single": 1
   }
  ],
  "history": [
@@ -10808,7 +11329,111 @@
   "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html": "2027-01-01",
   "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html": "2027-01-01",
   "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html": "2027-01-01",
-  "https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling/": "2027-01-01"
+  "https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling/": "2027-01-01",
+  "https://www.info.gov.hk/gia/general/202701/02/P2026123100262.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883727-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883726-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883725-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883724-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883723-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883722-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883721-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883720-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883719-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883718-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883717-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883716-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883715-20270102.htm": "2027-01-01",
+  "https://www.scmp.com/news/china/science/article/3380038/166-degrees-celsius-antarctica-ben-hortons-alarming-return-coldest-continent": "2027-01-01",
+  "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss": "2027-01-01",
+  "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss": "2027-01-01",
+  "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss": "2027-01-01",
+  "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss": "2027-01-01",
+  "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss": "2027-01-01",
+  "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb": "2027-01-01",
+  "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel": "2027-01-01",
+  "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation": "2027-01-01",
+  "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan": "2027-01-01",
+  "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in": "2027-01-01",
+  "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working": "2027-01-01",
+  "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin": "2027-01-01",
+  "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row": "2027-01-01",
+  "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street": "2027-01-01",
+  "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss": "2027-01-01",
+  "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-world-4025-rdf": "2027-01-01",
+  "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020005.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020004.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020003.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020002.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701010228.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701010227.aspx": "2027-01-01",
+  "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E8%A6%81%E8%81%9E%E5%88%86%E6%9E%90/20270101-%E7%BE%85%E9%A6%AC%E6%95%99%E5%AE%97%E6%96%B0%E5%B9%B4%E5%85%83%E6%97%A6%E5%BD%8C%E6%92%92%E5%92%8C%E4%BB%96%E5%B0%8D%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9A%84%E7%AB%8B%E5%A0%B4": "2027-01-01",
+  "https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20270101-%E9%9B%BB%E8%BB%8A%E7%86%B1%E9%8A%B7%E6%8E%A8%E5%8B%95%E6%B3%95%E5%9C%8B%E6%B1%BD%E8%BB%8A%E5%B8%82%E5%A0%B42026%E5%B9%B4%E6%81%A2%E5%BE%A9%E5%A2%9E%E9%95%B7%EF%BC%8C%E4%B8%AD%E5%9C%8B%E5%93%81%E7%89%8C%E8%A1%A8%E7%8F%BE%E4%BA%AE%E7%9C%BC": "2027-01-01",
+  "https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20270101-%E5%B7%B4%E9%BB%8E%E8%AD%A6%E6%96%B9%E4%B8%8B%E4%BB%A4-%E6%96%B0%E5%B9%B4%E9%96%8B%E5%AD%B8%E6%9C%9F%E9%96%93%E7%A6%81%E6%AD%A2%E5%9C%A8%E9%83%A8%E5%88%86%E9%AB%98%E4%B8%AD%E5%92%8C%E5%A4%A7%E5%AD%B8%E9%99%84%E8%BF%91%E8%88%89%E8%A1%8C%E6%9C%AA%E7%B6%93%E7%94%B3%E5%A0%B1%E7%9A%84%E9%9B%86%E6%9C%83": "2027-01-01",
+  "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20270101-%E5%8F%A4%E5%B7%B4%E6%89%BF%E8%AA%8D%E5%9C%A8%E9%81%AD%E7%BE%8E%E8%BB%8D%E8%BD%9F%E7%82%B8%E8%A8%AD%E6%96%BD%E5%85%A7%E8%A3%BD%E9%80%A0-%E9%98%B2%E7%A6%A6%E6%80%A7-%E7%84%A1%E4%BA%BA%E6%A9%9F": "2027-01-01",
+  "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20270101-%E4%BB%A5%E8%89%B2%E5%88%97%E7%A9%BA%E8%A5%B2%E5%8A%A0%E6%B2%99%E8%87%B4%E8%87%B3%E5%B0%9120%E4%BA%BA%E6%AD%BB%E4%BA%A1%EF%BC%8C%E7%82%BA%E6%96%B0%E7%B8%BD%E7%90%86%E4%B8%8A%E4%BB%BB%E4%BB%A5%E4%BE%86%E6%9C%80%E5%9A%B4%E9%87%8D%E5%96%AE%E6%97%A5%E5%82%B7%E4%BA%A1": "2027-01-01",
+  "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20270101-%E5%85%A8%E7%90%83%E5%A4%9A%E5%9C%B0%E6%96%B0%E5%B9%B4%E6%85%B6%E7%A5%9D%E6%B4%BB%E5%8B%95%E7%99%BC%E7%94%9F%E6%84%8F%E5%A4%96-%E7%BE%8E%E5%9C%8B%E5%A4%9A%E5%9C%B0%E6%A7%8D%E6%93%8A%E8%87%B4%E4%BA%BA%E6%AD%BB%E5%82%B7%EF%BC%8C%E6%B3%95%E5%9C%8B%E7%AF%9D%E7%81%AB%E7%88%86%E7%82%B8%E8%87%B423%E4%BA%BA%E5%8F%97%E5%82%B7": "2027-01-01",
+  "https://www.rfi.fr/tw/%E7%94%9F%E6%85%8B/20270101-%E7%82%BA%E9%98%B2%E9%9D%9E%E6%B4%B2%E8%B1%AC%E7%98%9F%E5%82%B3%E6%9F%93-%E4%BB%8A%E5%B9%B4%E5%85%83%E6%97%A6%E8%B5%B7%E5%8F%B0%E7%81%A3%E7%A6%81%E7%94%A8%E5%BB%9A%E9%A4%98%E9%A4%8A%E8%B1%AC": "2027-01-01",
+  "https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20270101-%E9%A2%A8%E6%9A%B4-%E5%9F%83%E9%87%8C%E5%85%8B-%E4%BE%86%E8%A5%B2-%E6%B3%95%E5%9C%8B%E5%85%A9%E7%9C%81%E7%99%BC%E5%B8%83%E6%9C%80%E9%AB%98%E7%B4%9A%E5%88%A5%E7%B4%85%E8%89%B2%E9%A0%90%E8%AD%A6%EF%BC%8C%E7%B4%8440%E8%90%AC%E6%88%B6%E5%AE%B6%E5%BA%AD%E5%81%9C%E9%9B%BB": "2027-01-01",
+  "https://www.richmond-news.com/local-news/richmond-bc-families-can-get-an-ai-owl-to-keep-seniors-company-when-they-cant-13185032": "2027-01-01",
+  "https://www.richmond-news.com/in-the-community/six-things-to-do-in-richmond-bc-this-weekend-january-2027-9305383": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-news/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe-13187110": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-business/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe-13187099": "2027-01-01",
+  "https://www.vancouverisawesome.com/the-mix/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe-13187098": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/penguins-scratch-evgeni-malkin-from-game-against-wild-for-missing-team-meeting-13187351": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/rose-bowl-postponed-until-saturday-due-to-major-rainstorm-in-southern-california-13187209": "2027-01-01",
+  "https://www.vancouverisawesome.com/world-news/rose-bowl-postponed-until-saturday-due-to-major-rainstorm-in-southern-california-13187208": "2027-01-01",
+  "https://www.vancouverisawesome.com/world-news/exiting-governor-commutes-life-prison-sentence-of-making-a-murderer-subject-brendan-dassey-13187179": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-news/canadians-in-several-cities-kick-off-new-year-with-icy-swim-13186794": "2027-01-01",
+  "https://www.vancouverisawesome.com/the-mix/canadians-in-several-cities-kick-off-new-year-with-icy-swim-13186788": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/mcdavid-johnston-celebrini-named-nhls-stars-of-the-month-for-december-13187238": "2027-01-01",
+  "https://www.vancouverisawesome.com/the-mix/los-lobos-co-founder-louie-perez-dies-at-73-after-a-stroke-13187132": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/new-york-rangers-sign-montreal-forward-joseph-veleno-to-contract-extension-13187047": "2027-01-01",
+  "https://www.vancouverisawesome.com/events-and-entertainment/six-things-to-do-in-richmond-bc-this-weekend-january-2027-9305383": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/alexis-sanchez-cf-montreal-mutually-agree-to-terminate-contract-ending-brief-tenure-13186976": "2027-01-01",
+  "https://www.vancouverisawesome.com/world-news/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike-13186937": "2027-01-01",
+  "https://dailyhive.com/vancouver/ll-bean-flagship-store-at-brentwood-to-closer-this-month": "2027-01-01",
+  "https://dailyhive.com/vancouver/translink-new-trolley-bus-entering-service-january-2027": "2027-01-01",
+  "https://dailyhive.com/vancouver/north-vancouver-drone-show-new-years-eve": "2027-01-01",
+  "https://dailyhive.com/vancouver/what-malhotra-said-dad-skipping-canucks-practice-watch-world-juniors": "2027-01-01",
+  "https://dailyhive.com/vancouver/canada-path-world-juniors-gold-medal-game": "2027-01-01",
+  "https://dailyhive.com/vancouver/pinterest-food-trends-2027": "2027-01-01",
+  "https://vpd.ca/news/2027/01/01/missing-88-year-old-woman-located-safe/": "2027-01-01",
+  "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/": "2027-01-01",
+  "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html": "2027-01-01",
+  "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories": "2027-01-01",
+  "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories": "2027-01-01",
+  "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories": "2027-01-01",
+  "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories": "2027-01-01",
+  "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/": "2027-01-01",
+  "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/": "2027-01-01",
+  "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/": "2027-01-01",
+  "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": "2027-01-01",
+  "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike": "2027-01-01",
+  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": "2027-01-01",
+  "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/": "2027-01-01",
+  "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/": "2027-01-01",
+  "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776": "2027-01-01"
  },
  "incidents": [
   {
@@ -12207,9 +12832,31 @@
    "x": 179.9,
    "y": 38.5,
    "label": "Sotheby's（London）"
+  },
+  {
+   "name": "Plaud（AI 錄音裝置品牌）",
+   "region": "其他",
+   "what": "熱門 AI 錄音同筆記裝置品牌 Plaud 公布發生資料外洩事件，證實有黑客成功存取系統內嘅數據",
+   "u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "n": "The Verge",
+   "since": "2027-01-01",
+   "last": "2027-01-01",
+   "s": "s-270101x05"
   }
  ],
  "food": [
+  {
+   "name": "Mon Paris Patisserie",
+   "area": "Vancouver",
+   "address": "Olympic Village",
+   "status": "結業",
+   "cuisine": "法式糕點",
+   "text": "主打精緻法式甜點嘅 Mon Paris Patisserie 宣佈關閉位於 Olympic Village 嘅分店。該店為品牌喺溫哥華市內經營近兩年嘅唯一門市，其 Burnaby 本店則繼續營業。",
+   "u": "https://dailyhive.com/dished/mon-paris-vancouver-2026",
+   "n": "Daily Hive Dished",
+   "last": "2027-01-01",
+   "since": "12/26"
+  },
   {
    "name": "Chambar",
    "area": "Vancouver",
@@ -12450,11 +13097,6 @@
    "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#2e7d32;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">新開</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Banya+Korean+Restaurant+4720+McClelland+Rd+Richmond+BC\" target=\"_blank\" rel=\"noopener\">Banya Korean（Richmond） 📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 韓國菜｜暫未有評分</p><p style=\"margin:0\">Central at Garden City 商場（McClelland Road）、前 Bánh Mì Très Bon 舖位，12 月初開張，主打紫菜飯卷、飯碗、炒年糕、韓式炸雞同雪花冰，有燒酒同米酒。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://nomsmagazine.com/banya-korean-richmond-open/\">Noms Magazine</a></p></article>",
    "last": "2026-12-22",
    "name": "新開Banya Korean（Richmond）"
-  },
-  {
-   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#2e7d32;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">新開</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Wabi+Izakaya+9020+Capstan+Way+Richmond+BC\" target=\"_blank\" rel=\"noopener\">Wabi Izakaya &amp; Sushi Bar（Richmond） 📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 日本居酒屋・壽司｜暫未有評分</p><p style=\"margin:0\">Capstan Way 9020 號、前 Manzo Itamae 舖位，12 月 5 日正式開張嘅居酒屋，有即叫即整嘅壽司刺身吧、串燒同和牛炒飯。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://nomsmagazine.com/new-wabi-izakaya-richmond-open/\">Noms Magazine</a></p></article>",
-   "last": "2026-12-22",
-   "name": "新開Wabi Izakaya & Sushi Bar（Richmond）"
   }
  ],
  "watch": [
@@ -13099,6 +13741,22 @@
    "title": "新一屆美國國會議員宣誓就職",
    "why": "民主黨重奪參眾兩院或牽動政局",
    "s": null
+  },
+  {
+   "d": "2027-01-02",
+   "t": "07:00",
+   "z": true,
+   "title": "香港神託會全港賣旗籌款",
+   "why": "在港親友外出時可留意賣旗活動及提防偽冒籌款",
+   "s": null
+  },
+  {
+   "d": "2027-01-04",
+   "t": "",
+   "z": false,
+   "title": "TransLink 新電車載客",
+   "why": "溫哥華乘客可試搭波蘭製新車",
+   "s": "s-270101v05"
   }
  ],
  "hot": [
@@ -16045,6 +16703,11 @@
    "t": "2027-01-01 08:46",
    "v": 167.9,
    "chg": 0
+  },
+  {
+   "t": "2027-01-01 15:13",
+   "v": 177.9,
+   "chg": 10.0
   }
  ],
  "hsi": [
@@ -16063,24 +16726,24 @@
  ],
  "comments": {
   "hk": "去年訪港旅客破5,549萬創疫後新高，同時政府喺元旦加強打擊包裹阻街、另類煙及破邊洲違規，全面整頓市容旅遊秩序。",
-  "world": "2027年元旦全球戰火未熄，Gaza同俄烏停火再爆致命襲擊，而中美則在AI監管同台海軍售議題上角力升溫。",
-  "richmond": "大溫生活工資升至逾 28 加元，厄爾尼諾預料令冬日持續偏暖，警方續尋失蹤長者。",
-  "canada": "新一年加國料推稅制與買樓禁令變更，民調指加人雖樂觀但憂糧油價格，華府權鬥牽動加國。",
-  "finance": "美股延長交易時段與澳門博彩數據成焦點，投資者關注市場流動性。",
-  "tech": "美國簽署聯網汽車禁令引發業界強烈反彈，香港加密資產申報新制今日生效。",
-  "cyber": "Anthropic承認洩露用戶聊天標題，Foxit呼籲用戶撤銷密鑰應對漏洞。"
+  "world": "古巴局勢升溫美軍部署次輪打擊，北半球多國受暴風雪夾擊，新年伊始全球局勢與天候皆動盪。",
+  "richmond": "溫哥華失蹤長者平安尋回兼有新電車即將載客，Brentwood 大型戶外名店則宣佈月尾結業。",
+  "canada": "特朗普正式向加國客車揮動三成半關稅大棒，汽車業界同工會齊聲批評措施損人不利己。",
+  "finance": "英國撤離駐伊朗使館人員，Trump 據報考慮軍事打擊，中東地緣風險成為焦點。",
+  "tech": "AI 需求推高記憶體成本，Google 上調 Pixel 11 售價；另外為 AI 代理設計嘅 Blood 冒起。",
+  "cyber": "Plaud 證實遭入侵，用戶錄音同摘要恐外洩；Anthropic 亦補充曾誤傳位置資料予第三方。"
  },
  "cache": {
   "wx": {
    "now": {
-    "t": 4,
-    "f": 1,
-    "h": 87,
-    "w": 8,
-    "g": 24,
-    "i": "☁️",
-    "s": "多雲",
-    "at": "09:00"
+    "t": 8,
+    "f": 5,
+    "h": 80,
+    "w": 11,
+    "g": 20,
+    "i": "⛅",
+    "s": "間中多雲",
+    "at": "15:15"
    },
    "days": [
     {
@@ -16089,7 +16752,7 @@
      "s": "多雲",
      "hi": 8,
      "lo": 3,
-     "p": 31,
+     "p": 25,
      "sr": "09:07",
      "ss": "17:25"
     },
@@ -16099,7 +16762,7 @@
      "s": "多雲",
      "hi": 7,
      "lo": 3,
-     "p": 6,
+     "p": 9,
      "sr": "09:07",
      "ss": "17:26"
     },
@@ -16108,18 +16771,18 @@
      "i": "🌧️",
      "s": "驟雨",
      "hi": 6,
-     "lo": 2,
+     "lo": 1,
      "p": 100,
      "sr": "09:06",
      "ss": "17:27"
     },
     {
      "d": "2027-01-04",
-     "i": "🌨️",
-     "s": "有雪",
-     "hi": 5,
-     "lo": 1,
-     "p": 90,
+     "i": "🌧️",
+     "s": "密毛毛雨",
+     "hi": 6,
+     "lo": 2,
+     "p": 87,
      "sr": "09:06",
      "ss": "17:28"
     },
@@ -16129,16 +16792,16 @@
      "s": "細雨",
      "hi": 6,
      "lo": 3,
-     "p": 97,
+     "p": 95,
      "sr": "09:06",
      "ss": "17:29"
     },
     {
      "d": "2027-01-06",
-     "i": "🌦️",
-     "s": "驟雨",
+     "i": "🌧️",
+     "s": "有雨",
      "hi": 9,
-     "lo": 5,
+     "lo": 4,
      "p": 93,
      "sr": "09:06",
      "ss": "17:30"
@@ -16147,9 +16810,9 @@
      "d": "2027-01-07",
      "i": "🌧️",
      "s": "有雨",
-     "hi": 9,
-     "lo": 4,
-     "p": 85,
+     "hi": 10,
+     "lo": 3,
+     "p": 87,
      "sr": "09:06",
      "ss": "17:32"
     },
@@ -16157,38 +16820,38 @@
      "d": "2027-01-08",
      "i": "🌦️",
      "s": "毛毛雨",
-     "hi": 7,
+     "hi": 9,
      "lo": 4,
-     "p": 81,
+     "p": 79,
      "sr": "09:05",
      "ss": "17:33"
     },
     {
      "d": "2027-01-09",
      "i": "🌦️",
-     "s": "細雨",
-     "hi": 7,
-     "lo": 3,
-     "p": 73,
+     "s": "驟雨",
+     "hi": 8,
+     "lo": 4,
+     "p": 69,
      "sr": "09:05",
      "ss": "17:34"
     },
     {
      "d": "2027-01-10",
-     "i": "☁️",
-     "s": "多雲",
-     "hi": 6,
-     "lo": 4,
-     "p": 49,
+     "i": "🌦️",
+     "s": "微雨",
+     "hi": 7,
+     "lo": 3,
+     "p": 51,
      "sr": "09:04",
      "ss": "17:35"
     },
     {
      "d": "2027-01-11",
-     "i": "🌦️",
-     "s": "毛毛雨",
-     "hi": 6,
-     "lo": 3,
+     "i": "🌧️",
+     "s": "密毛毛雨",
+     "hi": 4,
+     "lo": 2,
      "p": 68,
      "sr": "09:04",
      "ss": "17:37"
@@ -16196,30 +16859,30 @@
     {
      "d": "2027-01-12",
      "i": "🌦️",
-     "s": "驟雨",
-     "hi": 7,
-     "lo": 2,
-     "p": 71,
+     "s": "細雨",
+     "hi": 5,
+     "lo": 4,
+     "p": 63,
      "sr": "09:03",
      "ss": "17:38"
     },
     {
      "d": "2027-01-13",
      "i": "🌦️",
-     "s": "細雨",
+     "s": "微雨",
      "hi": 8,
      "lo": 4,
-     "p": 71,
+     "p": 52,
      "sr": "09:03",
      "ss": "17:39"
     },
     {
      "d": "2027-01-14",
      "i": "🌧️",
-     "s": "驟雨",
-     "hi": 11,
-     "lo": 5,
-     "p": 43,
+     "s": "密毛毛雨",
+     "hi": 7,
+     "lo": 4,
+     "p": 52,
      "sr": "09:02",
      "ss": "17:41"
     }
@@ -16233,10 +16896,10 @@
    }
   ],
   "hk": {
-   "t": 16,
-   "h": 53,
+   "t": 15,
+   "h": 54,
    "i": "⛅",
-   "at": "2027-01-02 00:00",
+   "at": "2027-01-02 06:00",
    "sr": "07:03",
    "ss": "17:51",
    "warn": [
@@ -17286,8 +17949,8 @@
     49330.542998565
    ],
    [
-    "2027-01-01 09:10",
-    49067.498889619485
+    "2027-01-01 15:21",
+    47908.555259740155
    ]
   ],
   "boc": [
@@ -20205,7 +20868,7 @@
     "n": "DW",
     "t": "world"
    },
-   11,
+   12,
    ""
   ],
   [
@@ -20490,7 +21153,7 @@
   ]
  ],
  "built": {
-  "data": "2027-01-01T08:46-07:00",
-  "full": "2027-01-01T08:46-07:00"
+  "data": "2027-01-01T15:13-07:00",
+  "full": "2027-01-01T15:13-07:00"
  }
 }

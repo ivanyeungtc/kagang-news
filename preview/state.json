@@ -381,14 +381,23 @@
    ],
    "pub": "2026-12-31T01:07-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261231-H08.jpg",
+    "cap": "洪水橋站",
+    "by": "Knowledge Era",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hung_Shui_Kiu_Station_-_January_2025.jpg",
+    "w": 640,
+    "h": 480
+   },
    "q": [
     "Hung Shui Kiu Hong Kong",
     "Northern Metropolis Hong Kong"
    ],
    "rel": null,
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261231h09",
@@ -411,14 +420,23 @@
    ],
    "pub": "2026-12-31T05:56-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261231-H09.jpg",
+    "cap": "香港旺角道和通菜街",
+    "by": "Mk2010",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mong_Kok_Road_and_Tung_Choi_Street_(Hong_Kong).jpg",
+    "w": 640,
+    "h": 480
+   },
    "q": [
     "Mong Kok Hong Kong street",
     "Hong Kong bookstore"
    ],
    "rel": null,
    "check": "單一來源（Points 誌傳媒）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261231w01",
@@ -649,13 +667,20 @@
    "id": "s-261231w05",
    "sid": "261231-W05",
    "tab": "world",
-   "title": "傳美研再大規模打擊伊朗　油價飆升逾6%伊朗稱備戰",
-   "summary": "美媒報道總統 Donald Trump 週三同國家安全官員開會，商討重啟對伊朗嘅大規模軍事打擊，消息刺激國際油價急升超過 6%，Brent 原油迫近每桶 90 美元。伊朗外長強硬警告已經做好戰爭準備，任何新攻擊都會威脅成個中東。",
-   "why": "中東局勢緊張令國際油價急升，有機會推高嚟緊 BC 省油價同跨太平洋機票成本，揸車或者打算出行嘅讀者可以留意。",
+   "title": "Donald Trump稱未定大舉襲伊朗　以色列中部決定開避難設施",
+   "summary": "美國總統 Donald Trump 接受新聞網站阿克西奧斯訪問時話，未決定係咪重啟對伊朗嘅大規模軍事打擊。不過以色列傳媒報道，由於對重燃戰火嘅擔憂加深，以色列中部多處已經決定向公眾開放防空避難設施。",
+   "why": "中東戰事如果再升級，可能會進一步刺激國際油價波動，間接影響加拿大汽油同物價。",
    "impact": "m",
-   "detail": "The Guardian 報道指，今次討論涉及可能喺 Strait of Hormuz 針對伊朗採取大規模行動，Brent 原油週四一度飆升逾 6% 至每桶約 90 美元，全年計料大升約 45%。伊朗外長特登去今年 2 月 28 日被美以空襲、造成 168 名兒童喪生嘅米納卜市小學門前發表新年講話，指控美方犯下戰爭罪行仲拒絕承擔責任，強調伊朗唔會屈服於威脅，已經準備好應對戰爭。",
-   "analysis": "原油全年升幅已經去到四成半，而家一旦波及 Strait of Hormuz 航運，對全球通脹同利率前景絕對係二次衝擊。白宮會唔會真係喺年底再開戰，抑或只係極限施壓籌碼，市場顯然唔敢博，直接先喺油價反映風險溢價。",
+   "detail": "兩名獲悉星期三國安會議內容嘅華府官員透露，Donald Trump 權衡咗各種方案；其中一名官員話，總統正考慮對伊朗採取新一波軍事行動，會上討論到相關備戰需求，但總統冇作出決定。伊朗外長較早時警告敵人唔好發出威脅，強調伊朗已做好應對戰爭嘅準備。以色列防長 Avigdor Liberman 表示以方已做好準備，但未改變民防指導方針。",
+   "analysis": "Donald Trump 公開淡化「已決定動武」，既可以保留軍事施壓空間，亦避免市場出現更劇烈嘅恐慌反應。然而以色列中部多處決定開放防空避難設施，顯示中東地區對短期內擦槍走火嘅戒心依然好高。",
    "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883617-20270101.htm",
+     "p": "香港電台引述 Donald Trump 指未決定再大舉打擊伊朗，但以色列中部多處已開放防空設施。"
+    },
     {
      "n": "香港電台",
      "g": "rthk",
@@ -686,7 +711,7 @@
     }
    ],
    "pub": "2026-12-31T03:28-07:00",
-   "updated": "",
+   "updated": "2026-12-31T16:54-07:00",
    "photo": null,
    "q": [
     "Strait of Hormuz oil tanker",
@@ -1207,7 +1232,15 @@
    ],
    "pub": "2026-12-31T06:15-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261231-V04.jpg",
+    "cap": "溫哥華聖約翰安德列 theological 教堂",
+    "by": "Join My Church",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St-john-shaughnessy-west-front.jpg",
+    "w": 640,
+    "h": 640
+   },
    "q": [
     "Vancouver luxury houses",
     "Metro Vancouver residential homes",
@@ -1215,7 +1248,8 @@
    ],
    "rel": null,
    "check": "單一來源（Vancouver Is Awesome）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261231v05",
@@ -1552,13 +1586,48 @@
    "id": "s-261231c04",
    "sid": "261231-C04",
    "tab": "canada",
-   "title": "美關稅陰霾未散　加國汽車同鋼鐵業步入新年",
-   "summary": "踏入 2027 年之際，加拿大汽車製造商同鋼鐵生產商依然面對美國可能加徵額外關稅嘅威脅。目前兩國之間嘅新貿易協議仍然遙遙無期，令相關行業前景不明朗。",
-   "why": "",
+   "title": "Donald Trump 簽行政命令　向加國汽車及零件加徵 35% 關稅",
+   "summary": "美國總統 Donald Trump 喺星期四（12 月 31 日）簽署行政命令，宣布對加拿大出口嘅乘用車同汽車零件徵收 35% 關稅。美聯社指今次措施係將加拿大進口汽車關稅由原本 25% 上調至 35%，令美加貿易戰進一步升級。",
+   "why": "汽車關稅大增會衝擊加國製造業同就業，長遠亦可能推高北美汽車供應鏈成本，影響市民買車或者維修開支。",
    "impact": "m",
-   "detail": "由於加美新貿易協議遲遲未能達成共識，汽車同鋼鐵呢兩個依賴跨境供應鏈嘅加拿大主要工業，必須喺充滿關稅變數嘅情況下展開新一年營運。",
-   "analysis": "汽車同鋼鐵係加拿大製造業嘅骨幹，關稅一日未明朗，企業喺投資設廠同聘請人手上都會傾向保守。隨住美方已經率先向精煉銅開徵關稅，業界嘅憂慮只會有增無減。",
+   "detail": "報道形容呢次關稅上調係白宮針對呢個緊密鄰國兼美國其中一個最大出口市場，所發動嘅最新一輪保護主義貿易戰。報道暫未列明新稅率嘅確切生效日期或者加拿大方面嘅最新回應。",
+   "analysis": "由 25% 再加到 35%，顯示美方喺歲末之際繼續採取強硬施壓策略，將關稅當作貿易談判籌碼。加拿大同美國汽車供應鏈高度整合，如果高關稅持續落實，兩國車廠同消費者好快會同時感受到成本上漲壓力。",
    "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-business/trump-to-hit-canada-with-35-per-cent-tariff-on-passenger-vehicles-auto-parts-13185948",
+     "p": "報道指 Donald Trump 簽署行政命令，擬向加拿大乘用車同汽車零件徵收 35% 關稅。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-news/trump-to-hit-canada-with-35-per-cent-tariff-on-passenger-vehicles-auto-parts-13185897",
+     "p": "報道指 Donald Trump 簽署行政命令，擬向加拿大乘用車同汽車零件徵收 35% 關稅。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/the-mix/trump-to-hit-canada-with-35-per-cent-tariff-on-passenger-vehicles-auto-parts-13185946",
+     "p": "報道指 Donald Trump 簽署行政命令，擬向加拿大乘用車同汽車零件徵收 35% 關稅。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/the-mix/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move-13186302",
+     "p": "美聯社報道 Donald Trump 將加拿大進口汽車關稅由 25% 上調至 35%，形容係針對美國最大出口市場之一嘅最新貿易戰行動。"
+    },
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-business/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move-13186306",
+     "p": "美聯社報道 Donald Trump 將加拿大進口汽車關稅由 25% 上調至 35%，形容係針對美國最大出口市場之一嘅最新貿易戰行動。"
+    },
     {
      "n": "Global News",
      "g": "global",
@@ -1568,7 +1637,7 @@
     }
    ],
    "pub": "2026-12-31T09:41-07:00",
-   "updated": "",
+   "updated": "2026-12-31T16:54-07:00",
    "photo": {
     "f": "img/news/261231-C04.jpg",
     "cap": "安大略省聖湯瑪斯市政廳",
@@ -1584,8 +1653,8 @@
     "Canada US border trade"
    ],
    "rel": null,
-   "check": "單一來源（Global News）",
-   "single": 1,
+   "check": "已核實",
+   "single": 0,
    "tried": 1
   },
   {
@@ -1885,13 +1954,20 @@
    "id": "s-261231f03",
    "sid": "261231-F03",
    "tab": "finance",
-   "title": "特朗普傳考慮打擊伊朗　油價急升6%勢創五年最大年升幅",
-   "summary": "有報道指美國總統Donald Trump正考慮對伊朗發動重大新打擊，消息刺激國際油價急升6%，勢創五年嚟最大年度升幅。Brent同WTI原油期貨雙雙造好。",
-   "why": "油價急升加上地緣局勢升溫，日後可能會影響北美能源同入油成本。",
+   "title": "布蘭特期油急升逾7%突破90美元　全年累計升逾四成",
+   "summary": "原油期貨顯著急升，紐約2月期油收報每桶80.87美元，升4.51美元或5.91%；布蘭特3月期油收報每桶90.33美元，升6.01美元或7.13%。",
+   "why": "國際油價急升可能會反映喺BC汽油價同貨運成本之上，揸車同日常物價都值得留意。",
    "impact": "m",
-   "detail": "《紐約時報》報道Donald Trump正考慮對伊朗採取重大新軍事行動，帶動Brent同WTI原油期貨上升。",
-   "analysis": "如果美伊緊張關係進一步升級，原油供應風險勢必加劇通脹壓力，令各國央行貨幣政策更難轉向寬鬆。市場短期會密切關注美方係咪有實質行動。",
+   "detail": "美國總統Trump嘅高級安全官員開會討論對伊朗下一步行動，而Trump已多次警告可能恢復打擊伊朗。另外胡塞武裝襲擊沙特阿拉伯，進一步加大油價上升壓力。外電測算，紐約期油及布蘭特期油喺2026年累計都升逾40%，成為今年升幅最大嘅大宗商品。",
+   "analysis": "中東局勢緊張令市場計入供應中斷嘅風險溢價。如果美伊衝突進一步升級，油價短線好可能繼續維持高波動。",
    "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883625-20270101.htm",
+     "p": "紐約期油收報80.87美元、布蘭特期油破90美元，外電計兩者全年都升逾40%。"
+    },
     {
      "n": "CNBC",
      "g": "cnbc",
@@ -1901,7 +1977,7 @@
     }
    ],
    "pub": "2026-12-31T09:52-07:00",
-   "updated": "",
+   "updated": "2026-12-31T16:54-07:00",
    "photo": null,
    "q": [
     "oil refinery",
@@ -1909,8 +1985,8 @@
     "crude oil pump"
    ],
    "rel": null,
-   "check": "單一來源（CNBC）",
-   "single": 1,
+   "check": "已核實",
+   "single": 0,
    "tried": 1
   },
   {
@@ -1957,13 +2033,20 @@
    "id": "s-261231f05",
    "sid": "261231-F05",
    "tab": "finance",
-   "title": "美股除夕初段跌近1%　道指失守5萬點關口",
-   "summary": "美股喺2026年最後交易日初段向下，三大指數初段跌近1%。",
-   "why": "唔少 Richmond 讀者持有美股或者退休投資組合，市場對息口敏感度升溫會令股市波動加大。",
+   "title": "美股2026年最後交易日跌近1%　三大指數全年照錄升幅",
+   "summary": "美股喺2026年最後一個交易日低收，三大指數都跌近1%。",
+   "why": "如果持有美股或者北美退休金戶口，可以留意全年升幅表現，但單日波動受地緣局勢帶動，唔好單憑年結數字下判斷。",
    "impact": "m",
-   "detail": "投資者對明年聯儲局進一步加息嘅預期升溫，削弱市場風險胃納。",
-   "analysis": "喺聯儲局轉鷹嘅陰影下，美股喺年結前欠缺承接力。明年首季企業業績能否頂住較高息率，將係後市能否企穩嘅關鍵。",
+   "detail": "有報道話美國總統Trump正考慮向伊朗發動新一輪攻擊，觸發油價同美國國債孳息率上升，拖累投資氣氛。雖然除夕收跌，但計全年道指仍然升逾3%，標普500指數升逾6%，納指亦升逾5%。",
+   "analysis": "三大指數喺最後一日回吐，反映資金喺中東局勢同債息抽升之下偏向避險。不過全年計三大指數都企穩正數，顯示今年美股整體仍然保持溫和升勢。",
    "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883633-20270101.htm",
+     "p": "三大指數除夕跌0.88%至0.96%，全年計道指、標普500同納指分別升逾3%、逾6%同逾5%。"
+    },
     {
      "n": "香港電台",
      "g": "rthk",
@@ -1980,7 +2063,7 @@
     }
    ],
    "pub": "2026-12-31T07:43-07:00",
-   "updated": "",
+   "updated": "2026-12-31T16:54-07:00",
    "photo": {
     "f": "img/news/261231-F05.jpg",
     "cap": "華爾街路標",
@@ -2160,14 +2243,23 @@
    ],
    "pub": "2026-12-30T21:01-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261231-F09.jpg",
+    "cap": "上海證券交易所",
+    "by": "钉钉",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shanghai_Stock_Exchange_2.jpg",
+    "w": 640,
+    "h": 480
+   },
    "q": [
     "Shanghai Stock Exchange",
     "Shenzhen Stock Exchange"
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261231f10",
@@ -2190,14 +2282,23 @@
    ],
    "pub": "2026-12-31T02:31-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261231-F10.jpg",
+    "cap": "香港尖沙咀港景峰住宅群",
+    "by": "Ank Kumar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2016-_The_Victoria_Towers(%E6%B8%AF%E6%99%AF%E5%B3%B0),_Tsim_Sha_Tsui,_Hong_Kong_(_Ank_Kumar_)_02.jpg",
+    "w": 640,
+    "h": 427
+   },
    "q": [
     "Hong Kong residential buildings",
     "Taikoo Shing Hong Kong"
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261231f11",
@@ -2220,14 +2321,23 @@
    ],
    "pub": "2026-12-31T02:19-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261231-F11.jpg",
+    "cap": "香港金鐘政府總部",
+    "by": "LN9267",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Central_Government_Offices_and_Legislative_Council_of_the_Hong_Kong_Special_Administrative_Region_12-02-2023.jpg",
+    "w": 640,
+    "h": 480
+   },
    "q": [
     "Central Government Offices Hong Kong",
     "Admiralty Hong Kong"
    ],
    "rel": null,
    "check": "單一來源（香港電台）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261231t01",
@@ -2336,7 +2446,8 @@
    ],
    "rel": null,
    "check": "單一來源（The Register）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261231t04",
@@ -2366,7 +2477,8 @@
    ],
    "rel": null,
    "check": "單一來源（The Register）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261231t05",
@@ -2389,14 +2501,23 @@
    ],
    "pub": "2026-12-31T04:33-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261231-T05.jpg",
+    "cap": "銫噴泉原子鐘",
+    "by": "National Institute of Standards and Technology - Physics Lab",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:NIST-F2_cesium_fountain_atomic_clock.jpg",
+    "w": 640,
+    "h": 457
+   },
    "q": [
     "atomic clock NIST",
     "Microsoft Windows server"
    ],
    "rel": null,
    "check": "單一來源（The Register）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261231t06",
@@ -2426,7 +2547,8 @@
    ],
    "rel": null,
    "check": "單一來源（The Register）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261231t07",
@@ -2456,7 +2578,8 @@
    ],
    "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261231t08",
@@ -2486,7 +2609,8 @@
    ],
    "rel": null,
    "check": "單一來源（unwire.hk）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261231t09",
@@ -2516,7 +2640,8 @@
    ],
    "rel": null,
    "check": "單一來源（Ars Technica）",
-   "single": 1
+   "single": 1,
+   "tried": 1
   },
   {
    "id": "s-261231x01",
@@ -2730,7 +2855,8 @@
     "title": "Google向美國證交會匯報AI模型代碼遭竊　涉雲端測試環境漏洞"
    },
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261231x08",
@@ -2760,7 +2886,15 @@
    ],
    "pub": "2026-12-31T01:33-07:00",
    "updated": "",
-   "photo": null,
+   "photo": {
+    "f": "img/news/261231-X08.jpg",
+    "cap": "美國國家安全局總部",
+    "by": "National Security Agency",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg",
+    "w": 640,
+    "h": 499
+   },
    "q": [
     "National Security Agency headquarters",
     "Cybersecurity and Infrastructure Security Agency"
@@ -2771,7 +2905,8 @@
     "title": "美方因應 AI 發現急促收緊加密算法　NSA 與 CISA 促盡快棄用 3 系統"
    },
    "check": "已核實",
-   "single": 0
+   "single": 0,
+   "tried": 1
   },
   {
    "id": "s-261231x09",
@@ -2808,7 +2943,902 @@
    ],
    "rel": null,
    "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261231h10",
+   "sid": "261231-H10",
+   "tab": "hk",
+   "title": "冬季季候風襲港氣溫驟降　強烈季候風及紅色火災危險警告生效",
+   "summary": "受與冷鋒相關嘅冬季季候風影響，香港多區朝早氣溫比前一日低三至四度，天文台凌晨 03:45 發出強烈季候風信號，並於元旦日發出紅色火災危險警告。天文台預計隨後一兩日早晚相當清涼，星期日早上市區最低約 13 度，新界普遍寒冷。",
+   "why": "",
+   "impact": "l",
+   "detail": "天文台預料本港吹偏北強風，平均風速每小時超過 40 公里，陣風間中達烈風程度。元旦日氣溫徘徊喺 17 度左右，星期六天氣清涼而且風勢較大，下周中後期季候風補充會帶嚟寒冷同乾燥天氣。紅色火災危險警告代表火警極易發生，當局提醒市民去郊野最好帶備乾糧或者煮熟嘅食物，喺郊野非法生火最高可罰款 25,000 港元及監禁一年。",
+   "analysis": "冷空氣南下令香港踏入新年即時轉冷兼乾燥，長者同戶外活動人士要留意保暖同火警風險。預計未來幾日早晚溫差明顯，新界地區嘅居民要特別做好防寒準備。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883626-20270101.htm",
+     "p": "香港電台指冬季季候風影響華南，預測星期日市區最低約 13 度，下周中後期轉趨寒冷乾燥。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883620-20270101.htm",
+     "p": "香港電台報道天文台於 03:45 發出強烈季候風信號，預料本港吹偏北強風。"
+    },
+    {
+     "n": "香港政府新聞公報",
+     "g": "infogov",
+     "o": 1,
+     "u": "https://www.info.gov.hk/gia/general/202701/01/P2027010100199.htm",
+     "p": "香港政府新聞公報稱天文台於元旦日發出紅色火災危險警告，提醒市民郊遊小心防火。"
+    }
+   ],
+   "pub": "2026-12-31T12:50-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261231-H10.jpg",
+    "cap": "香港尖沙咀天文臺道",
+    "by": "Will629",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_TST_Observatory_Road.JPG",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Hong Kong Observatory",
+    "Victoria Harbour",
+    "Hong Kong weather"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261231h11",
+   "sid": "261231-H11",
+   "tab": "hk",
+   "title": "維港除夕煙花首延至15分鐘　觀光船餐爆滿外國客佔七成",
+   "summary": "除夕夜維港跨年倒數煙花匯演首次延長至 15 分鐘，吸引大批市民同旅客兩岸觀賞。有觀光船餐廳負責人話，今年海上煙花套餐早已爆滿，而且外國客比例升至七成，改變咗以往以內地客為主嘅趨勢。",
+   "why": "",
+   "impact": "l",
+   "detail": "該維港觀光船餐廳推出嘅煙花套餐每位 1,580 至 2,380 港元，三艘船共約 900 個位全部爆滿。營運總監話，今次外國客主要來自歐美，亦有過往較少接待嘅土耳其同俄羅斯遊客，對農曆新年市道有信心但會觀望鄰近地區競爭。香港餐飲聯業協會會長楊振年就話，除夕夜唔少海濱食肆訂座率達九成或以上，以西餐為主。",
+   "analysis": "該觀光船餐廳嘅除夕外國客比例明顯上升，反映大型節慶盛事對歐美同新興市場旅客有一定吸引力。不過高價餐飲能否將熱度延續到農曆新年，仍要視乎周邊東南亞旅遊市場嘅搶客力度。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883616-20270101.htm",
+     "p": "香港電台報道維港跨年煙花首延至 15 分鐘，有觀光船餐廳稱外國客佔七成，海濱食肆訂座率達九成以上。"
+    }
+   ],
+   "pub": "2026-12-31T11:27-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261231-H11.jpg",
+    "cap": "香港中國客運碼頭",
+    "by": "Baycrest",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_China_Ferry_Terminal_0512.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Victoria Harbour fireworks",
+    "Victoria Harbour night",
+    "Hong Kong ferry"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231h12",
+   "sid": "261231-H12",
+   "tab": "hk",
+   "title": "除夕倒數後不少內地客返程　深圳灣羅湖延長通關",
+   "summary": "唔少內地旅客喺香港參與跨年倒數後連夜返程，皇崗口岸由凌晨 01:00 起人流逐漸增加。當局安排深圳灣口岸通宵運作，羅湖口岸亦延長服務至元旦日 03:00 疏導人流。",
+   "why": "",
+   "impact": "l",
+   "detail": "有內地旅客睇完煙花後，由尖沙咀搭港鐵到西九龍高鐵站附近轉跨境旅遊巴，大約用咗一個鐘抵達皇崗口岸。亦有深圳旅客擔心人多塞車，提早於約 23:50 喺旺角搭旅遊巴，約 45 分鐘到口岸，形容沿途暢順。皇崗口岸繼續如常維持 24 小時通關安排。",
+   "analysis": "延長口岸服務配合提前規劃嘅跨境巴士分流，有助疏導大型煙花後返程嘅旅客。呢類跨部門疏導模式，日後可能會喺大型節慶繼續採用。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883615-20270101.htm",
+     "p": "香港電台指跨年後內地客經多個口岸返程，旅客反映跨境巴士接駁同過關交通暢順。"
+    }
+   ],
+   "pub": "2026-12-31T11:12-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261231-H12.jpg",
+    "cap": "深圳皇岗口岸新大楼",
+    "by": "Sir1L0n",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_New_Huanggang_Port_in_the_Early_Morning_202608.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Huanggang Port",
+    "Shenzhen Bay Port",
+    "Lok Ma Chau"
+   ],
+   "rel": {
+    "d": "2026-12-30",
+    "id": "s-261230h11",
+    "title": "除夕港鐵通宵行駛兼延口岸通關　海事處籲出海睇匯演勿超載"
+   },
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231h13",
+   "sid": "261231-H13",
+   "tab": "hk",
+   "title": "兩名的士司機涉收額外高速費被捕　警迪士尼喬裝放蛇",
+   "summary": "香港警方採取打擊的士違規行動，大嶼山警區人員前一日喬裝乘客喺香港迪士尼樂園搭的士去沙田同屯門，抵埗後被要求支付 20 至 240 港元「額外高速費用」。警員當場拘捕兩名 33 歲及 78 歲本地男司機。",
+   "why": "",
+   "impact": "l",
+   "detail": "兩名被捕司機涉嫌收取超過訂明收費率嘅的士租用費、冇撥動的士計程錶指示器，以及喺禁區內駕駛。",
+   "analysis": "警方趁節日旅遊高峰喺主要景點放蛇執法，顯示當局正加強打擊針對遊客嘅濫收車資行為。不過單靠零星放蛇未必能根治問題，長遠仍需配合電子支付同投訴機制提高阻嚇力。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883629-20270101.htm",
+     "p": "香港電台報道大嶼山警區喬裝乘客放蛇，拘捕兩名涉濫收額外高速費嘅的士司機。"
+    }
+   ],
+   "pub": "2026-12-31T14:39-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1
+  },
+  {
+   "id": "s-261231w11",
+   "sid": "261231-W11",
+   "tab": "world",
+   "title": "Donald Trump調高加國汽車及零件關稅至35%　重燃貿易戰",
+   "summary": "白宮星期四表示，美國總統 Donald Trump 已將加拿大乘用車及核心汽車零件嘅關稅由 25% 調高至 35%，重燃加美貿易戰，但幅度未及佢早前威脅嘅倍增水平。專家警告，新關稅可能會擾亂北美汽車產業。",
+   "why": "加美貿易戰升溫直接衝擊加拿大汽車工業，亦可能推高本地買車同零件維修成本，並拖累整體經濟。",
+   "impact": "m",
+   "detail": "加拿大核心汽車零件將會面臨 35% 嘅從價關稅；對於符合美墨加貿易協定優惠待遇嘅加拿大乘用車同核心汽車零件，白宮表示關稅只會適用於當中非美國成分嘅價值。北美汽車業係全球第二大汽車市場，規模僅次於中國，專家指高額關稅可能會擾亂北美汽車業。",
+   "analysis": "雖然白宮今次冇真正將關稅加倍，但把稅率推上 35% 已經足以令高度一體化嘅北美汽車供應鏈面臨嚴重成本壓力。加方會唔會推出報復性關稅，將係影響來年加拿大經濟走勢嘅關鍵。",
+   "src": [
+    {
+     "n": "BBC",
+     "g": "bbc",
+     "o": 0,
+     "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "p": "BBC 報道 Donald Trump 調高對加汽車關稅，專家警告將擾亂全球第二大嘅北美汽車業。"
+    },
+    {
+     "n": "The Guardian",
+     "g": "guardian",
+     "o": 0,
+     "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "p": "The Guardian 指白宮將加拿大汽車同零件關稅由 25% 升至 35%，未如早前威脅般翻倍。"
+    }
+   ],
+   "pub": "2026-12-31T16:20-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "White House",
+    "Donald Trump",
+    "Detroit Windsor border"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-261231w12",
+   "sid": "261231-W12",
+   "tab": "world",
+   "title": "Donald Trump向進口精鍊銅徵15%關稅　銅價一度飆逾9%",
+   "summary": "美國總統 Donald Trump 喺 12 月 30 日宣布，由 2027 年 1 月 1 日起對進口精鍊銅徵收 15% 關稅，並計劃喺 2028 年進一步加倍至 30%。消息刺激國際銅價一度飆升超過 9%。",
+   "why": "銅係電子產品同基建關鍵原料，關稅推高國際銅價可能會間接令電器同科技相關成本上升。",
+   "impact": "m",
+   "detail": "銅廣泛用於製造電路，受惠於能源轉型、國防開支增加，以及人工智能同數據中心蓬勃發展，全球對銅嘅需求正持續上升。報道關注新一輪關稅下，AI 產業成本恐將會繼續上漲。",
+   "analysis": "美國喺歲末對進口精鍊銅加徵關稅，反映華府正擴大保護本土關鍵資源同相關產業嘅政策力度。由於 AI 數據中心同能源轉型都依賴銅材，高關稅好可能將成本壓力轉嫁去科技產業鏈。",
+   "src": [
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261231-%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%A3%E5%B8%83%E5%B0%8D%E9%80%B2%E5%8F%A3%E7%B2%BE%E9%8D%8A%E9%8A%85%E5%BE%B5%E6%94%B615-%E9%97%9C%E7%A8%85%EF%BC%8C%E5%9C%8B%E9%9A%9B%E9%8A%85%E5%83%B9%E4%B8%80%E5%BA%A6%E9%A3%86%E5%8D%87%E8%B6%859-%EF%BC%8Cai%E7%94%A2%E6%A5%AD%E6%88%90%E6%9C%AC%E6%81%90%E5%B0%87%E7%B9%BC%E7%BA%8C%E4%B8%8A%E6%BC%B2",
+     "p": "法國國際廣播電台指美國元旦起對精鍊銅徵 15% 關稅，國際銅價一度升逾 9%。"
+    }
+   ],
+   "pub": "2026-12-31T11:15-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Copper cathode",
+    "Copper mining",
+    "White House"
+   ],
+   "rel": null,
+   "check": "單一來源（法國國際廣播電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231w13",
+   "sid": "261231-W13",
+   "tab": "world",
+   "title": "中國駐古巴大使稱在古同胞安全　促美國立即停用武力",
+   "summary": "中國駐古巴大使華昕表示，目前所有喺古巴嘅中國同胞都安全，使館已第一時間發布領事提醒。華昕同時表明中方反對美國任意對古巴使用武力，促請美方立即停止對古巴嘅軍事行動。",
+   "why": "",
+   "impact": "l",
+   "detail": "華昕喺記者會上呼籲喺古巴嘅中國公民密切關注形勢、加強防範，並及時查看使館官網同微信公眾號嘅最新消息。佢強調中方支持古巴捍衛國家主權同尊嚴，敦促美國停止一切形式嘅脅迫施壓，避免將局勢推向更危險嘅境地。",
+   "analysis": "北京喺確認公民安全嘅同時高調批評美軍行動，係延續對古巴嘅外交支持，亦反映中美喺西半球地緣角力加劇。不過中方措辭集中於反對單邊動武同呼籲降溫，短期內未必會直接捲入軍事衝突。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883627-20270101.htm",
+     "p": "香港電台引述中國駐古巴大使華昕稱在古中國公民安全，反對美國對古巴動武。"
+    }
+   ],
+   "pub": "2026-12-31T14:29-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261231-W13.jpg",
+    "cap": "古巴哈瓦那的國家國會大廈",
+    "by": "Fraganda",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:National-Capitol-and-classic-cars-in-Havana-Cuba-225-031-061A.jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "Havana Cuba",
+    "Embassy of China",
+    "Ministry of Foreign Affairs of the People's Republic of China"
+   ],
+   "rel": {
+    "d": "2026-12-28",
+    "id": "s-261228w02",
+    "title": "美軍空襲古巴哈瓦那軍事設施　古巴宣布斷交並批評美方侵略"
+   },
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231v06",
+   "sid": "261231-V06",
+   "tab": "richmond",
+   "title": "溫哥華警再籲尋失蹤 88 歲婦　憂現身東區或 Burnaby",
+   "summary": "溫哥華警察再次呼籲市民協助，尋找一名已經失蹤兩日嘅 88 歲女子。佢患有腦退化症，需要服藥，失蹤嗰陣著嘅衫亦唔適合冬天氣溫。警方相信佢可能身處 East Vancouver 或者 Burnaby 一帶。",
+   "why": "",
+   "impact": "l",
+   "detail": "根據閉路電視片段，呢名女子最後係喺星期二 19:30 喺 Nanaimo SkyTrain Station 附近出現。警方促請社區居民檢查屋企嘅後院同附屬建築物，睇下佢係咪入咗去避寒。警方表示非常擔心佢嘅安危，強調佢係一名需要特別照顧嘅長者。",
+   "analysis": "寒冷天氣對欠缺禦寒衣物兼需要服藥嘅長者風險極高，失蹤超過兩日令尋人時間更加迫切。如果跨區市民或者駕駛人士喺嗰帶留意到有長者獨自徘徊，及早報警可以大大提高搵返佢嘅機會。",
+   "src": [
+    {
+     "n": "溫哥華警察",
+     "g": "vpd",
+     "o": 1,
+     "u": "https://vpd.ca/news/2026/12/31/61901/",
+     "p": "溫哥華警察再次發呼籲尋找失蹤兩日嘅 88 歲患腦退化症女子，並促請 East Vancouver 及 Burnaby 居民檢查後院及附屬建築物。"
+    }
+   ],
+   "pub": "2026-12-31T10:06-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": {
+    "d": "2026-12-30",
+    "id": "s-261230v06",
+    "title": "溫哥華警急尋失蹤 88 歲女子　最後現身 Nanaimo 天車站附近"
+   },
+   "check": "官方公布",
    "single": 0
+  },
+  {
+   "id": "s-261231v07",
+   "sid": "261231-V07",
+   "tab": "richmond",
+   "title": "兩少年爬 Lions Gate Bridge 纜索　警一度封橋並罰款",
+   "summary": "兩名 18 歲青少年喺 12 月 30 日晚爬上 Lions Gate Bridge 嘅纜索，令大橋來回方向行車一度要封閉。溫哥華警察約 20:15 接報趕到現場，發現兩人喺南塔頂來回行。兩人最後俾警方票控罰款。",
+   "why": "",
+   "impact": "l",
+   "detail": "警方指由於當時對兩名青少年同橋下行車都構成安全風險，所以決定暫時封閉雙向交通。警方批評爬上主要大橋唔係無害嘅惡作劇，除咗危及性命之外，亦迫使當局封閉重要嘅交通走廊。",
+   "analysis": "喺主要橋樑進行危險行為唔單止危及自己，仲會即刻癱瘓連接兩岸嘅交通動脈。事件雖然已經解決，但反映警方對呢類惡作劇採取零容忍態度，並透過票控同公開警告阻嚇仿效者。",
+   "src": [
+    {
+     "n": "溫哥華警察",
+     "g": "vpd",
+     "o": 1,
+     "u": "https://vpd.ca/news/2026/12/31/traffic-halted-as-teens-ticketed-for-climbing-lions-gate-bridge/",
+     "p": "溫哥華警察通報兩名 18 歲青少年 12 月 30 日晚爬上 Lions Gate Bridge 纜索同南塔頂，導致交通一度停擺，兩人已被罰款。"
+    }
+   ],
+   "pub": "2026-12-31T11:39-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "官方公布",
+   "single": 0
+  },
+  {
+   "id": "s-261231v08",
+   "sid": "261231-V08",
+   "tab": "richmond",
+   "title": "大溫下週復工料連日落雨　山區公路預計降雪",
+   "summary": "氣象預報顯示，Metro Vancouver 下週假期完結、市民準備復工嗰陣將會持續有雨，但雨量唔算太誇張。至於山區公路則預計會有降雪。",
+   "why": "Richmond 居民下週返工或者返學時要預留多啲交通時間，如果打算揸車經山區公路出行，亦要留意路面降雪情況。",
+   "impact": "l",
+   "detail": "",
+   "analysis": "踏入 2027 年初嘅復工週遇上陰雨天氣，路面交通可能會相對擠塞。同時平地落雨、高山落雪嘅典型冬季天氣，亦有利滑雪場補雪但會增加內陸自駕風險。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/local-weather/snow-in-mountain-passes-rain-for-the-return-to-work-in-metro-vancouver-forecast-13185418",
+     "p": "報道指 Metro Vancouver 下週復工期間會有一輪又一輪降雨但雨勢唔算極端，山區公路則會有雪。"
+    }
+   ],
+   "pub": "2026-12-31T11:45-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Vancouver rain street",
+    "British Columbia mountain pass snow"
+   ],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231v09",
+   "sid": "261231-V09",
+   "tab": "richmond",
+   "title": "Surrey 與 Delta 交界北端　擬再推商住發展項目",
+   "summary": "Surrey 同 Delta 交界北端一帶預計有更多新發展項目，其中一個位於 120A Street 嘅項目申請人提出具體設計。根據 City of Surrey 報告，方案建議喺二樓設商業同戶外休憩空間，天台亦會提供住宅戶外休憩設施。項目現時仍屬建議階段。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "大溫郊區交界一帶近年逐步轉向綜合用途設計，反映發展商希望善用土地同提供社區配套。不過呢類仍屬提案階段嘅項目，最後幾時獲批同動工仍然存在變數。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/real-estate/more-developments-coming-near-north-end-of-surrey-delta-border-13171410",
+     "p": "報道引述 City of Surrey 報告指，120A Street 一個擬議項目計劃結合商業、二樓戶外休憩空間及天台住宅設施。"
+    }
+   ],
+   "pub": "2026-12-31T15:30-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261231-V09.jpg",
+    "cap": "荷蘭公園與素里中心天際線",
+    "by": "Northwest",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holland_Park_and_Surrey_Central_(2025).jpg",
+    "w": 640,
+    "h": 360
+   },
+   "q": [
+    "Surrey British Columbia skyline",
+    "Delta British Columbia street"
+   ],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231b05",
+   "sid": "261231-B05",
+   "tab": "bc",
+   "title": "Whistler Blackcomb 發生三次雪崩　暫無受傷報告",
+   "summary": "卑詩滑雪勝地 Whistler Blackcomb 發生三次雪崩，報道指事件暫時未有造成任何人受傷。",
+   "why": "新年期間打算北上 Whistler 滑雪嘅大溫居民，出發前應該留意雪場最新安全公告。",
+   "impact": "l",
+   "detail": "",
+   "analysis": "雖然今次三次雪崩幸運冇造成傷亡，但正值新年假期滑雪旺季，仍然敲響咗冬季山地安全警鐘。滑雪人士除咗要遵守場內封鎖線指示，前往偏遠雪區亦必須做足安全評估。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/bc-news/no-injuries-reported-in-three-avalanches-at-whistler-blackcomb-13186284",
+     "p": "報道指 Whistler Blackcomb 發生三次雪崩，暫時冇接獲任何受傷報告。"
+    }
+   ],
+   "pub": "2026-12-31T16:03-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Whistler Blackcomb mountain winter",
+    "Blackcomb Mountain ski area"
+   ],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231b06",
+   "sid": "261231-B06",
+   "tab": "bc",
+   "title": "溫哥華島北偏遠社區命案　一名男子遭落案起訴",
+   "summary": "溫哥華島北部偏遠社區 Kyuquot 一間民居發生 21 歲女子遇刺身亡案，現已就案件起訴一名男子，事件涉及 Port McNeill RCMP。報道暫時未披露涉案人身份或者進一步案情。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "案件有人被落案起訴，有助舒緩呢個偏遠小社區對即時治安風險嘅憂慮。不過由於社區規模唔大兼位處偏遠，重大刑事案件對當地鄰里嘅衝擊相信會持續一段時間。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/bc-news/man-charged-in-fatal-stabbing-of-woman-21-in-remote-vancouver-island-community-13186296",
+     "p": "報道指 Port McNeill RCMP 已就 Kyuquot 一宗導致 21 歲女子身亡嘅持刀襲擊案起訴一名男子。"
+    }
+   ],
+   "pub": "2026-12-31T15:50-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": {
+    "d": "2026-12-30",
+    "id": "s-261230b06",
+    "title": "溫哥華島偏遠社區發生命案　21 歲女子遭刺傷身亡"
+   },
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1
+  },
+  {
+   "id": "s-261231b07",
+   "sid": "261231-B07",
+   "tab": "bc",
+   "title": "Kelowna 車行遭盜竊　數十件簽名 NHL 球衣被盜",
+   "summary": "卑詩內陸 Kelowna 一間車行失竊，店內數十件有球員簽名嘅 NHL 冰球球衣以及其他體育紀念品俾賊人偷走。報道暫未公布失竊總值或者疑犯資料。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "簽名球衣同體育收藏品體積細但轉售價值高，近年唔少都成為商業場所盜竊案嘅目標。二手買家喺網上如果見到大量來歷不明嘅簽名紀念品，亦應該提高警覺。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/national-sports/signed-nhl-jerseys-stolen-from-kelowna-bc-car-dealership-13186375",
+     "p": "報道指 Kelowna 一間車行有數十件簽名 NHL 球衣同其他體育紀念品俾人偷走。"
+    }
+   ],
+   "pub": "2026-12-31T16:09-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1
+  },
+  {
+   "id": "s-261231c10",
+   "sid": "261231-C10",
+   "tab": "canada",
+   "title": "美襲古巴後渥太華唔包機撤僑　約 1,694 名加人當地登記",
+   "summary": "美國對古巴發動打擊後，加拿大聯邦政府表明唔會為身在古巴嘅加拿大國民安排撤離航班。Global Affairs Canada 數字顯示，截至星期四（12 月 31 日）共有 1,694 名加人喺當地登記，但部門強調呢個只係估計數字。",
+   "why": "有親友身處古巴或者打算近期由溫哥華出發去當地旅遊嘅市民，要留意最新領事安排，唔好依賴政府包機返加。",
+   "impact": "m",
+   "detail": "",
+   "analysis": "聯邦政府暫時唔安排撤僑包機，可能意味當局認為目前商業航班或者局勢仲未去到必須啟動撤離嘅地步。但登記人數往往未必反映全部實際逗留當地嘅遊客，一旦交通再受阻，旅客可能會面臨回程困難。",
+   "src": [
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12211243/us-strikes-cuba-canada-flights/",
+     "p": "Global News 報道指渥太華唔會喺美軍空襲後安排航班接載古巴加人，截至星期四有 1,694 名加人登記身在當地。"
+    }
+   ],
+   "pub": "2026-12-31T11:57-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261231-C10.jpg",
+    "cap": "古巴哈瓦那何塞馬蒂國際機場",
+    "by": "Tacorontey",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Havana_Airport_Terminal_3_Departures.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Global Affairs Canada Ottawa",
+    "Havana Cuba airport"
+   ],
+   "rel": {
+    "d": "2026-12-28",
+    "id": "s-261228c02",
+    "title": "聯邦更新古巴旅遊警示　促當地加人即時就地避難"
+   },
+   "check": "單一來源（Global News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231c11",
+   "sid": "261231-C11",
+   "tab": "canada",
+   "title": "美國元旦禁中俄等國相關車輛　加官員指唔影響本國",
+   "summary": "美國總統 Donald Trump 喺星期三（12 月 30 日）簽署新法例，由 2027 年 1 月 1 日起禁止進口、製造及銷售同中國、俄羅斯、伊朗或者北韓有關連嘅車輛。不過，加拿大官員表示有關禁令唔會對加拿大造成影響。",
+   "why": "",
+   "impact": "m",
+   "detail": "",
+   "analysis": "加國官員派出定心丸，暫時減輕咗市場對美方新例波及加拿大跨境車市嘅即時憂慮。不過隨着北美汽車政策限制增多，加拿大日後點樣協調同美國嘅貿易規則，仍然係業界關注焦點。",
+   "src": [
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12211552/us-china-vehicle-ban/",
+     "p": "Global News 引述官員指，美國元旦生效嘅中、俄、伊、朝相關車輛禁令唔會影響加拿大。"
+    }
+   ],
+   "pub": "2026-12-31T16:05-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "electric vehicles border Canada United States",
+    "cargo ship cars port"
+   ],
+   "rel": null,
+   "check": "單一來源（Global News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231c12",
+   "sid": "261231-C12",
+   "tab": "canada",
+   "title": "Parks Canada 獲增撥資金　早前裁員後將保住 800 個職位",
+   "summary": "Parks Canada 喺早前宣布裁員之後，最新獲得資金補充，將可以保住 800 個職位。部門提醒仍喺度等待結果嘅員工，唔應該將通知延遲視作壞消息，因為個別職位嘅最終決定尚未全部落實。",
+   "why": "",
+   "impact": "m",
+   "detail": "",
+   "analysis": "Parks Canada 保住 800 個職位，對原本擔心影響國家公園服務同保育工作嘅員工及社區嚟講係好消息。不過機構由宣布裁員到獲增撥資金嘅轉折，亦反映聯邦公共部門喺財政壓力同維持前線服務之間嘅拉鋸。",
+   "src": [
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12211323/parks-canada-jobs/",
+     "p": "Global News 報道 Parks Canada 喺宣布裁員後獲得資金加碼，成功保住 800 個職位，但部分個別職位決定仍未最終拍板。"
+    }
+   ],
+   "pub": "2026-12-31T12:35-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Parks Canada sign Banff",
+    "Canada national park entrance"
+   ],
+   "rel": null,
+   "check": "單一來源（Global News）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231f12",
+   "sid": "261231-F12",
+   "tab": "finance",
+   "title": "Trump加加拿大汽車關稅至35%　白宮稱回應國安威脅",
+   "summary": "美國總統Trump將針對加拿大嘅汽車關稅上調至35%。白宮話呢次最新關稅行動，係為咗回應加拿大損害美國國家安全嘅行為。",
+   "why": "關稅直接針對加拿大汽車業，可能牽動加國經濟、就業同加元走勢，買車或者關注加美貿易嘅居民值得留意。",
+   "impact": "m",
+   "detail": "",
+   "analysis": "關稅升到35%屬於明顯升級，但報道暫時未講明具體生效日期同豁免範圍，市場同車廠都會等白宮公佈更多細節。如果加方提出反制措施，雙邊貿易摩擦好可能會進一步拖累加美供應鏈。",
+   "src": [
+    {
+     "n": "CNBC",
+     "g": "cnbc",
+     "o": 0,
+     "u": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "p": "白宮話Trump因加拿大作出損害美國國家安全嘅行為，將加拿大汽車關稅上調至35%。"
+    }
+   ],
+   "pub": "2026-12-31T16:22-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261231-F12.jpg",
+    "cap": "美國華盛頓白宮",
+    "by": "This image or media was taken or created by Matt H. Wade . T",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:WhiteHouseSouthFacade.JPG",
+    "w": 640,
+    "h": 474
+   },
+   "q": [
+    "White House Washington",
+    "Canada United States border crossing",
+    "automobile factory assembly line"
+   ],
+   "rel": null,
+   "check": "單一來源（CNBC）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231f13",
+   "sid": "261231-F13",
+   "tab": "finance",
+   "title": "美匯指數全年升逾9%　10年期美債息收5.2厘",
+   "summary": "元旦假期前匯市交投淡靜，但美元匯價上升，美匯指數升穿107，全年累計升逾9%，創2015年以嚟最大升幅。美國10年期國債孳息率升14.4個基點至5.2厘，係25年嚟首次喺年底處於5厘以上。",
+   "why": "美元強勢同美債息企喺5厘以上，有機會帶高北美借貸同按揭息口壓力，亦會影響港加兩地之間嘅換匯成本。",
+   "impact": "m",
+   "detail": "美國聯儲局政策會議紀錄顯示，大多數委員認為今年有必要進一步加息，繼續支持美元。其他主要貨幣方面，歐元兌美元報1.054，全年跌逾10%；英鎊兌美元跌至1.267，全年跌6%；美元兌日圓貼近163，全年升4%。",
+   "analysis": "美債息相隔四分之一世紀喺年底站穩5厘以上，反映市場對高息環境持續嘅預期明顯加深。強美元同高債息一旦拖長，會同時考驗新興市場資金流同美國樓按需求。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883632-20270101.htm",
+     "p": "聯儲局紀要偏鷹支持美元升穿107，歐元同英鎊年內跌6%至逾10%，10年期美債息升至5.2厘。"
+    }
+   ],
+   "pub": "2026-12-31T15:26-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261231-F13.jpg",
+    "cap": "聯準會總部大樓建設中",
+    "by": "G. Edward Johnson",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2025_construction_Eccles_Federal_Reserve_Building_Washington_DC_2025-02-10_12-05-42.jpg",
+    "w": 640,
+    "h": 360
+   },
+   "q": [
+    "Federal Reserve building Washington",
+    "US dollar banknotes"
+   ],
+   "rel": {
+    "d": "2026-12-30",
+    "id": "s-261230f08",
+    "title": "美股連跌三日道指瀉493點　美匯指數一度升穿107"
+   },
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231t10",
+   "sid": "261231-T10",
+   "tab": "tech",
+   "title": "美國FAA與航空AI公司達協議　或入股促航空現代化",
+   "summary": "美國聯邦航空管理局（FAA）喺星期四公佈，已經同航空AI公司Air Space Intelligence達成協議，當中包括可能持有對方股份。FAA話今次合作係想改善航空交通同推動現有基礎設施現代化。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "監管機構唔單止採購技術，仲考慮直接持有AI初創股份，做法喺傳統航空基建領域相當罕見。協議具體金額同實際推行時間暫時未明，成效仍然要睇後續落地情況。",
+   "src": [
+    {
+     "n": "CNBC",
+     "g": "cnbc",
+     "o": 0,
+     "u": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+     "p": "FAA話同Air Space Intelligence達成協議同可能入股，目標係改善航空交通同現代化基建。"
+    }
+   ],
+   "pub": "2026-12-31T14:18-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261231-T10.jpg",
+    "cap": "美國聯邦航空管理局雷達站",
+    "by": "Noah Wulf",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Angel_Peak_FAA_Radar_Site_-_Dec_2018.jpg",
+    "w": 640,
+    "h": 427
+   },
+   "q": [
+    "air traffic control tower",
+    "Federal Aviation Administration"
+   ],
+   "rel": null,
+   "check": "單一來源（CNBC）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231t11",
+   "sid": "261231-T11",
+   "tab": "tech",
+   "title": "研究員用iPhone鏡頭加AI　免唱針重建黑膠唱片聲",
+   "summary": "開源AI公司EXO Labs研究團隊創辦成員之一、劍橋數學畢業生Matt Beton，成功唔用唱針播放黑膠唱片。佢用iPhone 17 Pro Max超廣角鏡頭拍低轉緊嘅黑膠紋理，再用OpenAI嘅GPT-6.3 Astra喺Codex入面寫軟件分析重建聲音。",
+   "why": "",
+   "impact": "l",
+   "detail": "報道話佢喺社交平台X公開咗重建出嚟嘅音訊，雖然聽落有少少焗促，但證明光學影像配合AI軟件確實可以讀到黑膠唱片溝紋入面嘅聲音資料。",
+   "analysis": "呢類非接觸式讀取技術雖然未夠質素取代真正唱針，但對保存老舊或者受損黑膠檔案幾有參考價值。隨住手機鏡頭解像度同AI影像處理再進步，以後可能會有更多舊式類比載體數碼化嘅新做法。",
+   "src": [
+    {
+     "n": "The Register",
+     "g": "register",
+     "o": 0,
+     "u": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+     "p": "Matt Beton用iPhone 17 Pro Max影片加GPT-6.3 Astra重建黑膠聲，音質略悶但成功播到。"
+    }
+   ],
+   "pub": "2026-12-31T12:42-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/261231-T11.jpg",
+    "cap": "配備唱頭的唱機",
+    "by": "Franz van Duns",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Groove_and_needle_in_close_embrace_from_beginning_to_end.jpg",
+    "w": 640,
+    "h": 256
+   },
+   "q": [
+    "vinyl record turntable",
+    "iPhone camera lens"
+   ],
+   "rel": null,
+   "check": "單一來源（The Register）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231x10",
+   "sid": "261231-X10",
+   "tab": "cyber",
+   "title": "維珍尼亞州因AI網攻升級　州長宣佈進入緊急狀態",
+   "summary": "美國Virginia州長Abigail Spanberger喺星期四宣佈進入緊急狀態。佢呢個決定係回應針對州政府機構嘅持續網絡攻擊同不斷升級嘅威脅，而呢啲攻擊背後係由AI推動。",
+   "why": "",
+   "impact": "l",
+   "detail": "",
+   "analysis": "繼較早前其他州分之後，又有美國州政府因為AI網攻動用緊急狀態權力，反映公共部門防守壓力越嚟越大。報道暫時未披露受影響系統同損失範圍，但事件凸顯AI已經加快同放大黑客攻擊速度。",
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "g": "bleeping",
+     "o": 0,
+     "u": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+     "p": "Virginia州長因針對州政府機構嘅AI驅動網攻持續升級，喺12月31日宣佈進入緊急狀態。"
+    }
+   ],
+   "pub": "2026-12-31T13:56-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Virginia State Capitol Richmond",
+    "cybersecurity operations center"
+   ],
+   "rel": null,
+   "check": "單一來源（BleepingComputer）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231x11",
+   "sid": "261231-X11",
+   "tab": "cyber",
+   "title": "法國檢方疑同一黑客連環攻擊　涉國民議會等多個網站",
+   "summary": "法國巴黎檢察院喺12月31日話，近期針對國民議會、地籍圖查詢系統同駕駛執照辦理服務等多個政府網站嘅網絡攻擊，懷疑係由同一名黑客發動，可能令數百萬人資料被盜。調查人員指一名用代號「0xRuby」嘅嫌疑人喺論壇同TikTok認領咗部分攻擊，同確認國民議會同地籍圖網站兩單係同一人所為。",
+   "why": "",
+   "impact": "l",
+   "detail": "巴黎檢察官Laure Beccuau辦公室指，該名黑客（有報道拼寫為OxRuby）疑涉及年底假期期間合共四宗政府網攻。嫌疑人之前曾喺黑客論壇PwnForums同TikTok上，聲稱對法國國民議會同地籍圖查詢網站受襲負責。",
+   "analysis": "黑客公開喺論壇同社交平台高調認領政府網攻，雖然方便當局串連調查，但亦會鼓勵其他人模仿。喺法國稅務網日前需要預防性下線之下，當地公共系統短時間內難以完全解除戒備。",
+   "src": [
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261231-%E6%B3%95%E5%9C%8B%E5%A4%9A%E5%80%8B%E6%94%BF%E5%BA%9C%E7%B6%B2%E7%AB%99%E6%8E%A5%E9%80%A3%E9%81%AD%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%EF%BC%8C%E5%B7%B4%E9%BB%8E%E6%AA%A2%E6%96%B9%E6%87%B7%E7%96%91%E6%98%AF%E5%90%8C%E4%B8%80%E9%BB%91%E5%AE%A2%E6%89%80%E7%82%BA",
+     "p": "巴黎檢方確認國民議會同地籍圖查詢網站攻擊係同一人所為，代號「0xRuby」曾喺PwnForums同TikTok認領。"
+    },
+    {
+     "n": "DataBreaches.net",
+     "g": "databreaches",
+     "o": 0,
+     "u": "https://databreaches.net/2026/12/31/france-prosecutors-say-suspect-same-hacker-behind-holiday-cyberattacks/",
+     "p": "檢察官辦公室話疑同一黑客涉及年底假期四宗網攻，恐導致數百萬人資料外洩。"
+    }
+   ],
+   "pub": "2026-12-31T12:18-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": {
+    "d": "2026-12-29",
+    "id": "s-261229x27",
+    "title": "法國稅務房產查詢系統遭攻擊　逾3,500萬業主資料恐被竊"
+   },
+   "check": "已核實",
+   "single": 0
+  },
+  {
+   "id": "s-261231x12",
+   "sid": "261231-X12",
+   "tab": "cyber",
+   "title": "Mistral AI證雲端沙盒遭入侵　客戶代碼風險未解",
+   "summary": "法國公司Mistral AI最近證實，佢哋嘅Vibe沙盒喺11月初曾經俾一名身分不明嘅入侵者存取。受影響客戶上星期已經收到電郵通知，而客戶代碼同機密資料有冇外洩暫時仲未完全搞清楚。",
+   "why": "",
+   "impact": "l",
+   "detail": "呢啲沙盒係Mistral嘅Vibe助理運行編程任務嘅臨時雲端工作區，公司話今次涉及有限數量嘅沙盒。報道指出，呢單可能已經係Mistral AI喺2026年內發生嘅第三宗保安事故。",
+   "analysis": "開發者慣常將未公開代碼同密鑰放入AI編程沙盒，一旦呢類臨時雲端環境被突破，牽連範圍往往比想像中闊。Mistral AI喺一年內連爆多宗事故，可能會動搖企業客戶對佢託管服務嘅信心。",
+   "src": [
+    {
+     "n": "DataBreaches.net",
+     "g": "databreaches",
+     "o": 0,
+     "u": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/",
+     "p": "Mistral AI確認11月初有限數量Vibe沙盒被入侵，可能係今年第三宗保安事故，代碼外洩情況未解。"
+    }
+   ],
+   "pub": "2026-12-31T14:00-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Paris La Defense business district",
+    "data center server racks"
+   ],
+   "rel": null,
+   "check": "單一來源（DataBreaches.net）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-261231x13",
+   "sid": "261231-X13",
+   "tab": "cyber",
+   "title": "加拿大衞生部因網安風險　回收兩款醫療產品",
+   "summary": "加拿大衞生部因為網絡安全風險，宣佈回收兩款醫療產品。受影響產品包括一款用嚟維持預設藥物同輸液劑量嘅軟件，以及部分流動X光機。",
+   "why": "",
+   "impact": "m",
+   "detail": "",
+   "analysis": "醫療設備越嚟越依賴聯網軟件，一旦存在網安風險，問題就唔止係資料外洩，仲有機會影響病人用藥同診斷準確度。報道暫時冇列出品牌同型號，醫療機構需要直接查閱加拿大衞生部嘅正式回收通告。",
+   "src": [
+    {
+     "n": "Global News",
+     "g": "global",
+     "o": 0,
+     "u": "https://globalnews.ca/news/12211245/health-canada-recalls-cybersecurity/",
+     "p": "加拿大衞生部因網安風險回收一款控制藥物輸液劑量軟件，以及部分流動X光機。"
+    }
+   ],
+   "pub": "2026-12-31T13:20-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Health Canada Ottawa",
+    "mobile X-ray machine hospital"
+   ],
+   "rel": null,
+   "check": "單一來源（Global News）",
+   "single": 1,
+   "tried": 1
   }
  ],
  "history": [
@@ -11579,7 +12609,131 @@
   "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html": "2026-12-31",
   "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html": "2026-12-31",
   "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html": "2026-12-31",
-  "https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/": "2026-12-31"
+  "https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883629-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883626-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883620-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883616-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883615-20270101.htm": "2026-12-31",
+  "https://www.info.gov.hk/gia/general/202701/01/P2027010100199.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883638-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883627-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883614-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883634-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883623-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883622-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883619-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883617-20270101.htm": "2026-12-31",
+  "https://www.scmp.com/news/china/science/article/3379912/future-ai-china-says-computational-psychologist-michal-kosinski": "2026-12-31",
+  "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move": "2026-12-31",
+  "https://www.scmp.com/news/us/article/3379999/i-often-dream-him-5-years-chinese-graduates-killing-chicago-still-unresolved": "2026-12-31",
+  "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss": "2026-12-31",
+  "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss": "2026-12-31",
+  "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss": "2026-12-31",
+  "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss": "2026-12-31",
+  "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss": "2026-12-31",
+  "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss": "2026-12-31",
+  "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts": "2026-12-31",
+  "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded": "2026-12-31",
+  "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua": "2026-12-31",
+  "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal": "2026-12-31",
+  "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message": "2026-12-31",
+  "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies": "2026-12-31",
+  "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes": "2026-12-31",
+  "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations": "2026-12-31",
+  "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss": "2026-12-31",
+  "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss": "2026-12-31",
+  "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf": "2026-12-31",
+  "https://www.cna.com.tw/news/aopl/202701010016.aspx": "2026-12-31",
+  "https://www.cna.com.tw/news/aopl/202701010015.aspx": "2026-12-31",
+  "https://www.cna.com.tw/news/aopl/202701010013.aspx": "2026-12-31",
+  "https://www.cna.com.tw/news/aopl/202701010012.aspx": "2026-12-31",
+  "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E8%A6%81%E8%81%9E%E5%88%86%E6%9E%90/20261231-2027%E6%96%B0%E5%B9%B4%E8%B5%B0%E9%80%B2%E6%9A%AE%E6%B0%A3%E6%B2%89%E6%B2%89%E7%9A%84%E4%B8%AD%E5%9C%8B%E5%AE%98%E5%A0%B4": "2026-12-31",
+  "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E4%B8%96%E7%95%8C%E5%A0%B1/20261231-%E7%BE%8E%E5%9C%8B%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E4%BB%A5%E4%B8%AD%E4%BF%84%E6%83%85%E5%A0%B1%E5%9F%BA%E5%9C%B0%E7%82%BA%E7%94%B1%EF%BC%8C%E4%BD%86%E7%BC%BA%E4%B9%8F%E7%A2%BA%E9%91%BF%E8%AD%89%E6%93%9A": "2026-12-31",
+  "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261231-%E9%A6%AC%E5%85%8B%E9%BE%8D%E4%BB%BB%E5%85%A7%E6%9C%80%E5%BE%8C%E4%B8%80%E6%AC%A1%E6%96%B0%E5%B9%B4%E8%87%B4%E8%BE%AD%EF%BC%8C%E6%89%BF%E8%AA%8D%E5%9F%B7%E6%94%BF%E5%8D%81%E5%B9%B4%E6%9C%89%E5%8A%9F%E4%BA%A6%E6%9C%89%E9%81%8E": "2026-12-31",
+  "https://www.rfi.fr/tw/%E4%B8%AD%E6%9D%B1/20261231-%E5%8A%A0%E6%B2%99-%E4%BB%A5%E8%89%B2%E5%88%97%E8%A6%81%E6%B1%82%E5%92%8C%E5%B9%B3%E5%A7%94%E5%93%A1%E6%9C%834%E6%9C%88%E4%B8%AD%E6%97%AC%E5%89%8D%E8%A7%A3%E9%99%A4%E5%93%88%E9%A6%AC%E6%96%AF%E7%9A%84%E6%AD%A6%E8%A3%9D": "2026-12-31",
+  "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261231-%E5%8F%A4%E5%B7%B4%E5%9C%8B%E5%AE%B6%E4%B8%BB%E5%B8%AD-%E9%A1%98%E8%88%87%E7%BE%8E%E6%96%B9%E9%80%9A%E9%81%8E-%E7%9B%B8%E4%BA%92%E5%B0%8A%E9%87%8D%E7%9A%84%E5%B0%8D%E8%A9%B1-%E8%A7%A3%E6%B1%BA%E5%88%86%E6%AD%A7": "2026-12-31",
+  "https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20261231-%E7%BE%8E%E5%9C%8B30%E5%B9%B4%E6%9C%9F%E6%88%BF%E8%B2%B8%E5%88%A9%E7%8E%87%E5%89%B5%E5%85%AD%E5%91%A8%E4%BE%86%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3%E8%87%B37-25-%EF%BC%8C%E6%88%BF%E5%9C%B0%E7%94%A2%E5%B8%82%E5%A0%B4%E6%8C%81%E7%BA%8C%E4%BD%8E%E8%BF%B7": "2026-12-31",
+  "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261231-2026%E5%B9%B4%E7%9A%84%E9%97%9C%E9%8D%B5%E8%A9%9E-%E6%88%B0%E7%88%AD-%E6%B0%A3%E5%80%99%E7%81%BD%E5%AE%B3%E8%88%87ai%EF%BC%8C%E5%85%A8%E7%90%83%E5%9C%A8%E4%B8%8D%E7%A2%BA%E5%AE%9A%E6%80%A7%E4%B8%AD%E8%BF%8E%E6%8E%A52027%E5%B9%B4": "2026-12-31",
+  "https://www.rfi.fr/tw/%E4%BA%9E%E6%B4%B2/20261231-%E4%BB%A5%E6%95%B8%E6%93%9A%E8%AA%AA%E8%A9%B1-%E8%8F%B2%E5%BE%8B%E8%B3%93%E6%94%BF%E5%BA%9C%E5%8B%B8%E6%88%92%E6%B0%91%E7%9C%BE%E9%81%BF%E5%85%8D%E6%96%B0%E5%B9%B4%E7%88%86%E7%AB%B9%E5%82%B7%E5%AE%B3": "2026-12-31",
+  "https://www.rfi.fr/tw/%E4%B8%AD%E5%9C%8B/20261231-%E7%BE%8E%E4%B8%AD%E9%97%9C%E4%BF%822026%E5%B9%B4%E5%9B%9E%E9%A1%A7-%E7%89%B9%E6%9C%97%E6%99%AE%E8%88%87%E7%BF%92%E8%BF%91%E5%B9%B3%E5%9B%9B%E5%BA%A6%E6%9C%83%E9%9D%A2-%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0%E9%9B%A3%E6%8E%A9%E6%88%B0%E7%95%A5%E5%88%86%E6%AD%A7": "2026-12-31",
+  "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261231-%E6%B3%95%E5%9C%8B%E5%A4%9A%E5%80%8B%E6%94%BF%E5%BA%9C%E7%B6%B2%E7%AB%99%E6%8E%A5%E9%80%A3%E9%81%AD%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%EF%BC%8C%E5%B7%B4%E9%BB%8E%E6%AA%A2%E6%96%B9%E6%87%B7%E7%96%91%E6%98%AF%E5%90%8C%E4%B8%80%E9%BB%91%E5%AE%A2%E6%89%80%E7%82%BA": "2026-12-31",
+  "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261231-%E4%BF%84%E7%83%8F%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E7%B8%BD%E9%AB%94%E5%BE%97%E5%88%B0%E9%81%B5%E5%AE%88%EF%BC%8C%E7%83%8F%E5%85%8B%E8%98%AD%E7%A8%B12026%E5%B9%B4%E6%94%B6%E5%BE%A9%E5%A4%B1%E5%9C%B0%E5%89%B5%E5%9B%9B%E5%B9%B4%E6%96%B0%E9%AB%98": "2026-12-31",
+  "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261231-%E5%BE%B7%E5%9C%8B%E7%B8%BD%E7%90%86%E9%BB%98%E8%8C%A8%E6%96%B0%E5%B9%B4%E8%87%B4%E8%BE%AD-%E6%88%91%E5%80%91%E4%B8%8D%E8%83%BD%E8%AE%93%E5%88%86%E8%A3%82%E5%A1%91%E9%80%A0%E6%88%91%E5%80%91%E7%9A%84%E5%9C%8B%E5%AE%B6": "2026-12-31",
+  "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261231-%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%A3%E5%B8%83%E5%B0%8D%E9%80%B2%E5%8F%A3%E7%B2%BE%E9%8D%8A%E9%8A%85%E5%BE%B5%E6%94%B615-%E9%97%9C%E7%A8%85%EF%BC%8C%E5%9C%8B%E9%9A%9B%E9%8A%85%E5%83%B9%E4%B8%80%E5%BA%A6%E9%A3%86%E5%8D%87%E8%B6%859-%EF%BC%8Cai%E7%94%A2%E6%A5%AD%E6%88%90%E6%9C%AC%E6%81%90%E5%B0%87%E7%B9%BC%E7%BA%8C%E4%B8%8A%E6%BC%B2": "2026-12-31",
+  "https://www.richmond-news.com/local-news/newsmaker-of-the-year-a-bridge-proposed-to-replace-george-massey-tunnel-again-13185585": "2026-12-31",
+  "https://www.richmond-news.com/in-the-community/richmond-bc-memorial-bench-honours-dog-killed-in-china-13185565": "2026-12-31",
+  "https://www.vancouverisawesome.com/animal-stories/top-animal-stories-vancouver-bc-2026-13185662": "2026-12-31",
+  "https://www.vancouverisawesome.com/events-and-entertainment/5-things-to-do-this-week-as-2027-kicks-off-in-vancouver-13185919": "2026-12-31",
+  "https://www.vancouverisawesome.com/local-news/viral-vancouver-endurance-cyclist-aims-to-crack-550-km-in-12-hours-for-charity-13185534": "2026-12-31",
+  "https://www.vancouverisawesome.com/local-weather/snow-in-mountain-passes-rain-for-the-return-to-work-in-metro-vancouver-forecast-13185418": "2026-12-31",
+  "https://www.vancouverisawesome.com/national-sports/senators-look-to-carry-success-into-2027-after-finishing-year-atop-atlantic-division-13186372": "2026-12-31",
+  "https://www.vancouverisawesome.com/world-news/planning-commission-approves-trumps-dc-golf-course-project-despite-overwhelming-public-opposition-13186368": "2026-12-31",
+  "https://www.vancouverisawesome.com/national-sports/planning-commission-approves-trumps-dc-golf-course-project-despite-overwhelming-public-opposition-13186373": "2026-12-31",
+  "https://www.vancouverisawesome.com/national-business/families-of-the-67-people-who-died-in-2025-midair-collision-become-lobbyists-for-bill-trump-signed-13184093": "2026-12-31",
+  "https://www.vancouverisawesome.com/the-mix/families-of-the-67-people-who-died-in-2025-midair-collision-become-lobbyists-for-bill-trump-signed-13184091": "2026-12-31",
+  "https://www.vancouverisawesome.com/national-sports/families-of-the-67-people-who-died-in-2025-midair-collision-become-lobbyists-for-bill-trump-signed-13184096": "2026-12-31",
+  "https://www.vancouverisawesome.com/national-business/trump-to-hit-canada-with-35-per-cent-tariff-on-passenger-vehicles-auto-parts-13185948": "2026-12-31",
+  "https://www.vancouverisawesome.com/national-news/trump-to-hit-canada-with-35-per-cent-tariff-on-passenger-vehicles-auto-parts-13185897": "2026-12-31",
+  "https://www.vancouverisawesome.com/the-mix/trump-to-hit-canada-with-35-per-cent-tariff-on-passenger-vehicles-auto-parts-13185946": "2026-12-31",
+  "https://www.vancouverisawesome.com/the-mix/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move-13186302": "2026-12-31",
+  "https://www.vancouverisawesome.com/national-business/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move-13186306": "2026-12-31",
+  "https://www.vancouverisawesome.com/national-sports/signed-nhl-jerseys-stolen-from-kelowna-bc-car-dealership-13186375": "2026-12-31",
+  "https://www.vancouverisawesome.com/national-sports/gm-chayka-takes-responsibility-for-woeful-leafs-in-letter-to-season-ticket-holders-13185950": "2026-12-31",
+  "https://www.vancouverisawesome.com/bc-news/no-injuries-reported-in-three-avalanches-at-whistler-blackcomb-13186284": "2026-12-31",
+  "https://www.vancouverisawesome.com/bc-news/man-charged-in-fatal-stabbing-of-woman-21-in-remote-vancouver-island-community-13186296": "2026-12-31",
+  "https://www.vancouverisawesome.com/the-mix/rose-parade-will-go-ahead-saturday-after-historic-delay-officials-say-13185277": "2026-12-31",
+  "https://www.vancouverisawesome.com/national-business/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent-2026-13186123": "2026-12-31",
+  "https://www.vancouverisawesome.com/the-mix/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent-2026-13186118": "2026-12-31",
+  "https://www.vancouverisawesome.com/real-estate/more-developments-coming-near-north-end-of-surrey-delta-border-13171410": "2026-12-31",
+  "https://dailyhive.com/vancouver/historic-artemis-2-moon-mission-2026": "2026-12-31",
+  "https://vpd.ca/news/2026/12/31/traffic-halted-as-teens-ticketed-for-climbing-lions-gate-bridge/": "2026-12-31",
+  "https://vpd.ca/news/2026/12/31/61901/": "2026-12-31",
+  "https://globalnews.ca/news/12211552/us-china-vehicle-ban/": "2026-12-31",
+  "https://globalnews.ca/news/12211245/health-canada-recalls-cybersecurity/": "2026-12-31",
+  "https://globalnews.ca/news/12210429/brampton-youth-upcycling-soap/": "2026-12-31",
+  "https://globalnews.ca/news/12211323/parks-canada-jobs/": "2026-12-31",
+  "https://globalnews.ca/news/12211243/us-strikes-cuba-canada-flights/": "2026-12-31",
+  "https://globalnews.ca/news/12211256/quebec-foster-families-special-needs/": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883635-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883632-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883633-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883628-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883625-20270101.htm": "2026-12-31",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883624-20270101.htm": "2026-12-31",
+  "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html": "2026-12-31",
+  "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html": "2026-12-31",
+  "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html": "2026-12-31",
+  "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html": "2026-12-31",
+  "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories": "2026-12-31",
+  "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories": "2026-12-31",
+  "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories": "2026-12-31",
+  "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories": "2026-12-31",
+  "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories": "2026-12-31",
+  "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories": "2026-12-31",
+  "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year": "2026-12-31",
+  "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": "2026-12-31",
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": "2026-12-31",
+  "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770": "2026-12-31",
+  "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/": "2026-12-31",
+  "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/": "2026-12-31",
+  "https://databreaches.net/2026/12/31/update-your-claude-install-to-kill-anthropics-data-theft/": "2026-12-31",
+  "https://databreaches.net/2026/12/31/france-prosecutors-say-suspect-same-hacker-behind-holiday-cyberattacks/": "2026-12-31",
+  "https://databreaches.net/2026/12/31/attorney-general-james-secures-1-2-million-from-powerschool-after-2024-data-breach/": "2026-12-31"
  },
  "incidents": [
   {
@@ -12883,9 +14037,47 @@
    "x": 74.9,
    "y": 50.1,
    "label": "Vail Resorts（Broomfield）"
+  },
+  {
+   "name": "美國維珍尼亞州政府機構",
+   "region": "北美",
+   "what": "受AI驅動嘅升級網絡攻擊同持續威脅影響，州長喺12月31日宣佈進入緊急狀態。",
+   "u": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "n": "BleepingComputer",
+   "since": "2026-12-31",
+   "last": "2026-12-31",
+   "s": "s-261231x10",
+   "x": 104.0,
+   "y": 53.1,
+   "label": "美國維珍尼亞州政府機構（Virginia）"
+  },
+  {
+   "name": "法國國民議會",
+   "region": "歐洲",
+   "what": "年底假期遭黑客攻擊，巴黎檢方指疑同地籍圖查詢等系統屬同一名代號「0xRuby」黑客所為。",
+   "u": "https://www.rfi.fr/tw/%E6%94%BF%E6%B2%BB/20261231-%E6%B3%95%E5%9C%8B%E5%A4%9A%E5%80%8B%E6%94%BF%E5%BA%9C%E7%B6%B2%E7%AB%99%E6%8E%A5%E9%80%A3%E9%81%AD%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%EF%BC%8C%E5%B7%B4%E9%BB%8E%E6%AA%A2%E6%96%B9%E6%87%B7%E7%96%91%E6%98%AF%E5%90%8C%E4%B8%80%E9%BB%91%E5%AE%A2%E6%89%80%E7%82%BA",
+   "n": "法國國際廣播電台",
+   "since": "2026-12-31",
+   "last": "2026-12-31",
+   "s": "s-261231x11",
+   "x": 182.3,
+   "y": 41.1,
+   "label": "法國國民議會（Paris）"
   }
  ],
  "food": [
+  {
+   "name": "Chambar",
+   "area": "Vancouver",
+   "address": "",
+   "status": "結業",
+   "cuisine": "餐廳",
+   "text": "溫哥華經營咗 22 年嘅餐廳 Chambar 宣布結業，最後營業日定喺 2027 年 1 月 9 日。聯合創辦人 Karri Green 接受訪問時談及餐廳對溫哥華餐飲文化嘅貢獻以及決定結業嘅原因。",
+   "u": "https://scoutmagazine.ca/chambar-restaurant-closing-vancouver/",
+   "n": "Scout Magazine",
+   "last": "2026-12-31",
+   "since": "12/30"
+  },
   {
    "name": "Zia's Cafe and Grill",
    "area": "Richmond",
@@ -13119,11 +14311,6 @@
    "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#2e7d32;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">新開</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Wabi+Izakaya+9020+Capstan+Way+Richmond+BC\" target=\"_blank\" rel=\"noopener\">Wabi Izakaya &amp; Sushi Bar（Richmond） 📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 日本居酒屋・壽司｜暫未有評分</p><p style=\"margin:0\">Capstan Way 9020 號、前 Manzo Itamae 舖位，12 月 5 日正式開張嘅居酒屋，有即叫即整嘅壽司刺身吧、串燒同和牛炒飯。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://nomsmagazine.com/new-wabi-izakaya-richmond-open/\">Noms Magazine</a></p></article>",
    "last": "2026-12-22",
    "name": "新開Wabi Izakaya & Sushi Bar（Richmond）"
-  },
-  {
-   "html": "<article style=\"border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:10px 12px;margin:0 0 10px\"><h4 style=\"margin:0 0 4px\"><span style=\"display:inline-block;font-size:12px;font-weight:700;color:#fff;background:#2e7d32;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:2px\">新開</span><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Cha+Kee+Continental+Sexsmith+Rd+Richmond+BC\" target=\"_blank\" rel=\"noopener\">茶記（Cha Kee）（Richmond）📍</a></h4><p class=\"rt\" style=\"margin:0 0 4px;font-size:13px;opacity:.85\">🍽️ 港式茶餐廳｜暫未有評分</p><p style=\"margin:0\">人氣港式美食廣場檔口喺 Sexsmith Road 嘅 Continental 商場開咗第一間堂食茶餐廳，12 月 6 日正式開張，主打鐵板餐、咖喱麵包碗、燒味飯同蛋撻。</p><p class=\"chk\" style=\"margin:4px 0 0\">單一來源・<a href=\"https://nomsmagazine.com/new-cha-kee-continental-richmond-open/\">Noms Magazine</a></p></article>",
-   "last": "2026-12-22",
-   "name": "新開茶記（Cha Kee）（Richmond）"
   }
  ],
  "watch": [
@@ -13720,6 +14907,38 @@
    "title": "法國稅務網預計恢復服務",
    "why": "預防性網攻停運期完結，留意有否延期",
    "s": "s-261231x04"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "",
+   "z": false,
+   "title": "美國精鍊銅 15% 關稅生效",
+   "why": "銅價波動恐推高科技同 AI 產業成本",
+   "s": "s-261231w12"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "",
+   "z": false,
+   "title": "英國能源價格上限上調 26%",
+   "why": "英國家庭元旦起面臨更高電費煤氣壓力",
+   "s": null
+  },
+  {
+   "d": "2027-01-03",
+   "t": "",
+   "z": true,
+   "title": "香港市區最低氣溫料 13 度",
+   "why": "受冬季季候風影響，新界地區普遍寒冷",
+   "s": "s-261231h10"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "",
+   "z": false,
+   "title": "美國禁中俄伊朝相關車輛法例生效",
+   "why": "加國官員話唔會影響加拿大",
+   "s": "s-261231c11"
   }
  ],
  "hot": [
@@ -16331,6 +17550,11 @@
    "t": "2026-12-31 11:15",
    "v": 167.9,
    "chg": 0
+  },
+  {
+   "t": "2026-12-31 16:54",
+   "v": 167.9,
+   "chg": 0
   }
  ],
  "hsi": [
@@ -16348,31 +17572,32 @@
   }
  ],
  "comments": {
-  "hk": "踏入 2027 年香港多項公用收費加價，同時爆出港安醫院同警察招募系統保安事故，醫療私隱同數碼安全值得高度關注。",
-  "world": "跨年夜中東同古巴局勢同步繃緊，油價飆升加美國立法禁售中國車，新一年地緣政治同貿易磨擦看來有增無減。",
-  "richmond": "除夕夜北溫有無人機表演，大溫樓市回顧亦見有豪宅十年蝕逾四成，Steveston 則有中東餐廳重開。",
-  "bc": "踏入 2027 年，卑詩居民將迎來 FortisBC 加價等多項收費同法例變動，省府亦公布今年熱門嬰兒名。",
-  "canada": "美國元旦起向精煉銅徵收 15% 關稅，汽車同鋼鐵業仍受貿易陰霾困擾，加國外長則籲美勿對古巴再動武。",
-  "finance": "2026年最後交易日中港股市全年報跌，油銅齊飆加上加息預期升溫，明年通脹同息口依然係最大考驗。",
-  "tech": "AI搶記憶體令零件加價壓力湧向手機廠，另一邊歐洲企業同開源界都開始重視主權同效能優化。"
+  "hk": "香港踏入元旦氣溫急降並掛起紅色火警警告，除夕煙花亦吸引唔少外國客，市道與過關運作整體暢順。",
+  "world": "Donald Trump 連環加關稅推高加美貿易戰同銅價，伊朗局勢同美古對峙亦令全球市場喺不安中迎接新年。",
+  "richmond": "除夕焦點落喺兩少年爬橋封路同警方再尋失蹤長者，下週復工料轉為陰雨天氣，山區公路亦預計降雪。",
+  "bc": "Whistler 發生三次雪崩幸無傷亡，溫哥華島命案有人被起訴，Kelowna 則發生車行簽名球衣失竊案。",
+  "canada": "美國對加國汽車及零件加徵 35% 關稅，加政府亦拒為古巴加人包機，新一年貿易同外交考驗同步升溫。",
+  "finance": "除夕美股跌近1%兼債息升至5.2厘，Trump仲將加拿大汽車關稅加到35%，新一年貿易同息口壓力都唔細。",
+  "tech": "除夕科技新聞比較淡靜，焦點落喺美國FAA同航空AI公司傾合作，仲有研究員試用iPhone鏡頭加AI讀黑膠碟。",
+  "cyber": "Virginia因AI網攻宣佈緊急狀態，法國亦查緊連環政府網攻，AI令跨國同官方系統受襲風險明顯升溫。"
  },
  "cache": {
   "wx": {
    "now": {
-    "t": 6,
+    "t": 7,
     "f": 4,
     "h": 85,
-    "w": 9,
-    "g": 19,
+    "w": 6,
+    "g": 17,
     "i": "☁️",
     "s": "多雲",
-    "at": "11:30"
+    "at": "17:00"
    },
    "days": [
     {
      "d": "2026-12-31",
-     "i": "🌨️",
-     "s": "細雪",
+     "i": "🌦️",
+     "s": "微雨",
      "hi": 8,
      "lo": 4,
      "p": 52,
@@ -16381,41 +17606,41 @@
     },
     {
      "d": "2027-01-01",
-     "i": "🌦️",
-     "s": "細雨",
-     "hi": 7,
-     "lo": 1,
-     "p": 37,
+     "i": "🌧️",
+     "s": "有雨",
+     "hi": 6,
+     "lo": 3,
+     "p": 25,
      "sr": "09:07",
      "ss": "17:25"
     },
     {
      "d": "2027-01-02",
-     "i": "🌦️",
-     "s": "微雨",
-     "hi": 4,
+     "i": "🌫️",
+     "s": "有霧",
+     "hi": 5,
      "lo": 1,
-     "p": 21,
+     "p": 10,
      "sr": "09:07",
      "ss": "17:26"
     },
     {
      "d": "2027-01-03",
-     "i": "🌦️",
-     "s": "微雨",
-     "hi": 5,
+     "i": "🌨️",
+     "s": "驟雪",
+     "hi": 4,
      "lo": 2,
-     "p": 79,
+     "p": 77,
      "sr": "09:06",
      "ss": "17:27"
     },
     {
      "d": "2027-01-04",
-     "i": "🌨️",
-     "s": "有雪",
+     "i": "❄️",
+     "s": "大雪",
      "hi": 4,
      "lo": 1,
-     "p": 87,
+     "p": 85,
      "sr": "09:06",
      "ss": "17:28"
     },
@@ -16424,7 +17649,7 @@
      "i": "🌦️",
      "s": "細雨",
      "hi": 6,
-     "lo": 4,
+     "lo": 3,
      "p": 97,
      "sr": "09:06",
      "ss": "17:29"
@@ -16432,10 +17657,10 @@
     {
      "d": "2027-01-06",
      "i": "🌧️",
-     "s": "驟雨",
-     "hi": 9,
-     "lo": 4,
-     "p": 93,
+     "s": "有雨",
+     "hi": 10,
+     "lo": 6,
+     "p": 96,
      "sr": "09:06",
      "ss": "17:30"
     },
@@ -16444,58 +17669,58 @@
      "i": "🌦️",
      "s": "細雨",
      "hi": 9,
-     "lo": 4,
-     "p": 77,
+     "lo": 5,
+     "p": 82,
      "sr": "09:06",
      "ss": "17:32"
     },
     {
      "d": "2027-01-08",
      "i": "🌦️",
-     "s": "細雨",
-     "hi": 7,
-     "lo": 4,
-     "p": 72,
+     "s": "毛毛雨",
+     "hi": 9,
+     "lo": 6,
+     "p": 75,
      "sr": "09:05",
      "ss": "17:33"
     },
     {
      "d": "2027-01-09",
-     "i": "🌦️",
-     "s": "毛毛雨",
-     "hi": 5,
-     "lo": 4,
-     "p": 69,
+     "i": "🌧️",
+     "s": "有雨",
+     "hi": 7,
+     "lo": 5,
+     "p": 72,
      "sr": "09:05",
      "ss": "17:34"
     },
     {
      "d": "2027-01-10",
      "i": "🌦️",
-     "s": "驟雨",
-     "hi": 9,
-     "lo": 5,
-     "p": 60,
+     "s": "微雨",
+     "hi": 7,
+     "lo": 4,
+     "p": 64,
      "sr": "09:04",
      "ss": "17:35"
     },
     {
      "d": "2027-01-11",
-     "i": "🌫️",
-     "s": "有霧",
-     "hi": 7,
+     "i": "🌦️",
+     "s": "細雨",
+     "hi": 6,
      "lo": 4,
-     "p": 53,
+     "p": 62,
      "sr": "09:04",
      "ss": "17:37"
     },
     {
      "d": "2027-01-12",
      "i": "🌦️",
-     "s": "毛毛雨",
-     "hi": 6,
-     "lo": 4,
-     "p": 45,
+     "s": "微雨",
+     "hi": 8,
+     "lo": 5,
+     "p": 52,
      "sr": "09:03",
      "ss": "17:38"
     },
@@ -16503,9 +17728,9 @@
      "d": "2027-01-13",
      "i": "🌦️",
      "s": "毛毛雨",
-     "hi": 7,
-     "lo": 5,
-     "p": 40,
+     "hi": 6,
+     "lo": 3,
+     "p": 46,
      "sr": "09:03",
      "ss": "17:39"
     }
@@ -16519,13 +17744,16 @@
    }
   ],
   "hk": {
-   "t": 20,
-   "h": 64,
-   "i": "☁️",
-   "at": "2027-01-01 02:00",
+   "t": 17,
+   "h": 59,
+   "i": "🌤️",
+   "at": "2027-01-01 08:00",
    "sr": "07:03",
    "ss": "17:51",
-   "warn": [],
+   "warn": [
+    "強烈季候風信號",
+    "火災危險警告（紅色）"
+   ],
    "general": "受冬季季候風及一道廣闊雲帶影響，今明兩日華南沿岸顯著轉涼，風勢頗大，週末期間早晚相當清涼，內陸地區寒冷。預料覆蓋華南的雲帶會在下週初短暫轉薄，該區日間氣溫略為回升，早晚仍然相當清涼。冬季季候風補充會在下週中後期為華南帶來寒冷及乾燥的天氣，該區天色較為明朗。",
    "days": [
     {
@@ -16534,7 +17762,7 @@
      "i": "❄️",
      "hi": 21,
      "lo": 16,
-     "s": "天氣顯著轉涼。大致多雲。初時有一兩陣微雨。日間部分時間天色明朗及乾燥",
+     "s": "天氣乾燥。大致多雲。日間部分時間天色明朗",
      "p": "低"
     },
     {
@@ -17530,10 +18758,6 @@
   ],
   "btc": [
    [
-    "2026-12-21 17:00",
-    44995.40832491647
-   ],
-   [
     "2026-12-22 17:00",
     48022.25674403499
    ],
@@ -17570,8 +18794,12 @@
     49962.02764672835
    ],
    [
-    "2026-12-31 11:30",
-    49063.59078402168
+    "2026-12-31 17:00",
+    49330.542998565
+   ],
+   [
+    "2026-12-31 17:06",
+    49344.33133694332
    ]
   ],
   "boc": [
@@ -20457,7 +21685,7 @@
     "n": "BBC",
     "t": "world"
    },
-   33,
+   37,
    ""
   ],
   [
@@ -20489,7 +21717,7 @@
     "n": "DW",
     "t": "world"
    },
-   11,
+   12,
    ""
   ],
   [
@@ -20553,7 +21781,7 @@
     "n": "溫哥華警察",
     "t": "richmond"
    },
-   9,
+   10,
    ""
   ],
   [
@@ -20774,7 +22002,7 @@
   ]
  ],
  "built": {
-  "data": "2026-12-31T11:15-07:00",
-  "full": "2026-12-31T11:15-07:00"
+  "data": "2026-12-31T16:54-07:00",
+  "full": "2026-12-31T16:54-07:00"
  }
 }

@@ -1490,13 +1490,27 @@
    "id": "s-270101f05",
    "sid": "270101-F05",
    "tab": "finance",
-   "title": "分析指美伊局勢持續僵持　專家對 2027 年能否停火存分歧",
-   "summary": "隨住去年 6 月嘅協議破裂，美國同伊朗繼續就制裁同海軍封鎖問題爭持不下。分析師對於 2027 年能否達成停火協議存在分歧，預料衝突將會持續一段長時間。",
-   "why": "",
-   "impact": "l",
-   "detail": "美伊雙方矛盾未解，地緣政治風險仍然困擾市場。",
-   "analysis": "中東地緣政治局勢緊張，隨時可能牽動環球能源市場神經。",
+   "title": "美以向伊朗發動新空襲　場外油價急升比特幣下跌",
+   "summary": "美國總統 Donald Trump 話美方已經向伊朗發動空襲，並警告如果伊朗報復兼針對區內能源設施，美方會摧毀佢嘅基建。雖然美股元旦休市，但美以展開新一輪打擊後，原油價格喺 Hyperliquid 等場外平台急升，比特幣就跟住下跌。",
+   "why": "雖然美國市場元旦休市，但國際油價同加密貨幣一旦喺復市後持續波動，可能影響本地油價同居民嘅投資組合。",
+   "impact": "m",
+   "detail": "今輪新一輪打擊喺元旦日發生，美國金融市場因假期休市，未有即時常規交易報價。報道提到原油價格喺 Hyperliquid 等場外平台急升，同時比特幣價格下跌；Donald Trump 亦公開警告德黑蘭，如果伊朗以區內能源資產作為報復目標，美方會摧毀伊朗基建。",
+   "analysis": "區內能源設施一旦成為報復目標，油價波動風險會明顯加劇。美股復市後資金會唔會轉去避險資產，係短期市場最重要嘅觀察點。",
    "src": [
+    {
+     "n": "CNBC",
+     "g": "cnbc",
+     "o": 0,
+     "u": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+     "p": "Donald Trump 話美方已向伊朗發動空襲，警告伊朗若針對區內能源設施報復，將摧毀佢嘅基建。"
+    },
+    {
+     "n": "MarketWatch",
+     "g": "marketwatch",
+     "o": 0,
+     "u": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+     "p": "受美以新一輪打擊影響，雖然美股元旦休市，但原油價格喺場外平台急升，比特幣亦下跌。"
+    },
     {
      "n": "CNBC",
      "g": "cnbc",
@@ -1506,7 +1520,7 @@
     }
    ],
    "pub": "2027-01-01T01:05-07:00",
-   "updated": "",
+   "updated": "2027-01-01T19:55-07:00",
    "photo": null,
    "q": [
     "US Navy warship",
@@ -1514,8 +1528,8 @@
     "Middle East geopolitical map"
    ],
    "rel": null,
-   "check": "單一來源（CNBC）",
-   "single": 1,
+   "check": "已核實",
+   "single": 0,
    "tried": 1
   },
   {
@@ -1831,13 +1845,167 @@
    "id": "s-270101w13",
    "sid": "270101-W13",
    "tab": "world",
-   "title": "英國撤走駐伊朗使館人員　Trump 據報考慮重大軍事打擊",
-   "summary": "英國正從伊朗撤離使館人員，同時美國總統 Trump 據報正考慮對伊朗發動重大軍事打擊。一名美國官員向 Axios 透露，Trump 預計會喺星期五同國家安全團隊開會，商討伊朗局勢。",
-   "why": "",
+   "title": "美以對伊朗發動大規模聯合空襲　伊朗發射三十多枚導彈報復",
+   "summary": "美軍與以色列國防軍對伊朗境內發動新一輪大規模空襲，襲擊軍事指揮部同防空系統等目標。伊朗隨即發射30多枚彈道導彈同無人機向以色列同美軍基地報復。",
+   "why": "中東局勢急劇升級可能加劇全球地緣政治動盪，影響國際油價同環球金融市場走勢。",
    "impact": "m",
-   "detail": "",
-   "analysis": "如果美軍真係採取行動，中東緊張局勢同能源市場波動好可能會進一步加劇。不過現階段仍處於開會同評估階段，實際行動有待觀察。",
+   "detail": "美國總統指控伊朗策劃暗殺美方官員同重啟核武研發，警告若伊朗報復將徹底毀滅其經濟。美軍中央司令部指正對伊朗革命衛隊展開大規模作戰，首度使用炸彈之母。伊朗則關閉領空並將醫院調至高度警戒。",
+   "analysis": "美以聯手重開戰端令中東戰局進入新危險階段，短期內難以透過外交通路平息。美國國內對軍事行動分歧嚴重，或對華府決策構成壓力。",
    "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883746-20270102.htm",
+     "p": "美以聯合空襲伊朗軍事目標，伊朗發射30多枚彈道導彈回應。"
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883744-20270102.htm",
+     "p": ""
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883735-20270102.htm",
+     "p": ""
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883732-20270102.htm",
+     "p": ""
+    },
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883728-20270102.htm",
+     "p": ""
+    },
+    {
+     "n": "The Guardian",
+     "g": "guardian",
+     "o": 0,
+     "u": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "p": ""
+    },
+    {
+     "n": "The Guardian",
+     "g": "guardian",
+     "o": 0,
+     "u": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+     "p": "Trump證實發動飛彈同無人機打擊，重啟長達十個月嘅衝突。"
+    },
+    {
+     "n": "The Guardian",
+     "g": "guardian",
+     "o": 0,
+     "u": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+     "p": ""
+    },
+    {
+     "n": "NPR",
+     "g": "npr",
+     "o": 0,
+     "u": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020037.aspx",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020034.aspx",
+     "p": "消息指美以行動預計持續數天，美軍首度對伊朗投下炸彈之母。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020032.aspx",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020028.aspx",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020026.aspx",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020022.aspx",
+     "p": "Trump指打擊因伊朗行徑肆無忌憚，美國民主黨人則預告推動立法終止戰事。"
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020019.aspx",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020017.aspx",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020016.aspx",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020015.aspx",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020013.aspx",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020011.aspx",
+     "p": ""
+    },
+    {
+     "n": "中央社",
+     "g": "cna",
+     "o": 0,
+     "u": "https://www.cna.com.tw/news/aopl/202701020008.aspx",
+     "p": ""
+    },
     {
      "n": "CNBC",
      "g": "cnbc",
@@ -1847,7 +2015,7 @@
     }
    ],
    "pub": "2027-01-01T14:01-07:00",
-   "updated": "",
+   "updated": "2027-01-01T19:55-07:00",
    "photo": null,
    "q": [
     "Tehran Iran",
@@ -1855,8 +2023,8 @@
     "White House"
    ],
    "rel": null,
-   "check": "單一來源（CNBC）",
-   "single": 1,
+   "check": "已核實",
+   "single": 0,
    "tried": 1
   },
   {
@@ -2018,6 +2186,382 @@
    "rel": null,
    "check": "單一來源（The Verge）",
    "single": 1
+  },
+  {
+   "id": "s-270101h08",
+   "sid": "270101-H08",
+   "tab": "hk",
+   "title": "社區藥物名冊首幾日運作順暢　當局擬一兩年內增至二百種",
+   "summary": "香港社區藥物名冊日前推出，涵蓋151項藥物。醫務衞生局官員表示，名冊推出幾日嚟運作順暢，未來一至兩年內期望將藥物種類增加至200種。",
+   "why": "",
+   "impact": "l",
+   "detail": "現時慢病共治計劃下，第一層非專利藥物每種每周收費2港元，其餘5種專利藥物每種每周收費30港元。當局指扣除每年200港元資助後，相信九成以上病人等同免費攞藥，並強調適度收費可防止市民積存或誤用藥物。",
+   "analysis": "政府透過微量收費建立社區藥物供應鏈，有助規範市民嘅用藥習慣。預料隨住藥物種類擴展，更多慢病患者會轉到社區基層醫療配藥。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883740-20270102.htm",
+     "p": "醫衞局官員表示社區藥物名冊運作順暢，預計一至兩年內藥物數目可增至200種。"
+    }
+   ],
+   "pub": "2027-01-01T18:34-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/270101-H08.jpg",
+    "cap": "香港中醫醫院藥房",
+    "by": "Nfhgfoou Poonm",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_TKO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_%E7%99%BD%E5%8B%9D%E8%A7%92_Pak_Shing_Kok_%E9%A6%99%E6%B8%AF%E4%B8%AD%E9%86%AB%E9%86%AB%E9%99%A2_The_Chinese_Medicine_Hospital_of_Hong_Kong_%E8%97%A5%E6%88%BF_pharmacy_room_December_2025_N13P_02.jpg",
+    "w": 640,
+    "h": 480
+   },
+   "q": [
+    "Hong Kong pharmacy",
+    "Hospital Authority Hong Kong"
+   ],
+   "rel": {
+    "d": "2026-12-29",
+    "id": "s-261229h11",
+    "title": "社區藥物名冊即日起推出　涵蓋151項藥物基層醫療病人受惠"
+   },
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101h09",
+   "sid": "270101-H09",
+   "tab": "hk",
+   "title": "警方發現假冒反詐騙協調中心網站　呼籲市民切勿點擊或提供資料",
+   "summary": "警方發現有人建立假冒警務處反詐騙協調中心嘅虛假網站，意圖誘騙市民提交個人資料。警方提醒市民切勿點擊相關連結，官方網址為 www.adcc.gov.hk。",
+   "why": "",
+   "impact": "l",
+   "detail": "涉事假冒網站網址為 adcc18222.com。警方指市民如果曾向該網站提供個人資料、戶口資料或密碼，應盡快向警方報案，亦可致電 18222 熱線或利用防騙視伏器查詢。",
+   "analysis": "騙徒利用市民對防騙機構嘅信任建立假網站，欺騙性極高。公眾喺輸入敏感個人資料前，必須反覆核實網址。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883747-20270102.htm",
+     "p": "警方呼籲市民提防假冒反詐騙協調中心網站，切勿點擊超連結。"
+    },
+    {
+     "n": "香港政府新聞公報",
+     "g": "infogov",
+     "o": 1,
+     "u": "https://www.info.gov.hk/gia/general/202701/02/P2027010200069.htm",
+     "p": "警方提醒市民小心核對網址，若曾提交資料應盡快報案。"
+    }
+   ],
+   "pub": "2027-01-01T18:00-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Hong Kong Police Force",
+    "Phishing scam security"
+   ],
+   "rel": null,
+   "check": "已核實",
+   "single": 0,
+   "tried": 1
+  },
+  {
+   "id": "s-270101h10",
+   "sid": "270101-H10",
+   "tab": "hk",
+   "title": "政府正籌備回歸三十周年活動　各人才計劃吸逾三十三萬人",
+   "summary": "政府正籌備慶祝香港回歸特區成立30周年活動，並會聚焦北部都會區及AI城市大腦等五大方向。截至去年11月底，各項人才入境計劃已吸引超過33萬名人才來港。",
+   "why": "",
+   "impact": "l",
+   "detail": "相關官員接受訪問時提到，各項人才計劃累計收到約72萬宗申請。政府將配合十五五規劃，發揮香港喺戰略上嘅獨特優勢，推進高質量發展同改善民生。",
+   "analysis": "政府高調預告回歸周年活動並公布人才數據，意喺展現治理成效。未來發展關鍵喺北部都會區同科技項目能否切實落地。",
+   "src": [
+    {
+     "n": "香港電台",
+     "g": "rthk",
+     "o": 0,
+     "u": "https://news.rthk.hk/rthk/ch/component/k2/1883743-20270102.htm",
+     "p": "陳國基指政府正籌辦回歸30周年活動，並透露各人才計劃已接獲72萬宗申請及吸引33萬人來港。"
+    }
+   ],
+   "pub": "2027-01-01T18:52-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Hong Kong Government Headquarters",
+    "Chan Kwok-ki"
+   ],
+   "rel": null,
+   "check": "單一來源（香港電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101w14",
+   "sid": "270101-W14",
+   "tab": "world",
+   "title": "中國商飛純電動客機完成首飛　商業應用前景仍待觀察",
+   "summary": "中國商飛研發嘅 CE-25A 純電動客機成功完成首次載人飛行，標誌着中國喺電動航空技術取得進展。不過分析指出，該款電動客機目前嘅商業應用前景依然有限。",
+   "why": "",
+   "impact": "l",
+   "detail": "外媒報道指中國喺電動飛機領域嘅突破震撼全球航空業。然而受限於現時電池技術同續航能力，純電動客機要大規模投入商業營運仍面臨挑戰。",
+   "analysis": "中國積極布局綠色航空科技，試圖喺未來航空市場佔據技術制高點。不過要實現全面商用，仍需喺電池能量密度同安全認證上取得更大突破。",
+   "src": [
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E4%B8%96%E7%95%8C%E5%A0%B1/20270101-%E4%B8%AD%E5%9C%8B%E9%9B%BB%E5%8B%95%E9%A3%9B%E6%A9%9F%E5%8F%96%E5%BE%97%E7%9A%84%E7%AA%81%E7%A0%B4%EF%BC%8C%E9%9C%87%E5%8B%95%E4%BA%86%E5%85%A8%E7%90%83%E8%88%AA%E7%A9%BA%E6%A5%AD",
+     "p": "中國商飛 CE-25A 純電動客機完成首飛，雖然技術有突破但商業前景受限。"
+    }
+   ],
+   "pub": "2027-01-01T16:01-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Comac aircraft",
+    "Electric aircraft"
+   ],
+   "rel": null,
+   "check": "單一來源（法國國際廣播電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101w15",
+   "sid": "270101-W15",
+   "tab": "world",
+   "title": "南海永興島學校學生人數上升　當局持續改善淡水及網絡設施",
+   "summary": "南海永興島上嘅永興學校本學期新增四年級班別，學生人數增加至66人。當地政府同時表示，正積極改善島上嘅淡水供應同5G網絡建設。",
+   "why": "",
+   "impact": "l",
+   "detail": "三沙電視台報道指，永興學校學生人數持續上升，反映當地人口規模有增長趨勢。當局透過加強基礎設施同教育資源，提升島上生活條件。",
+   "analysis": "北京透過擴建學校同基礎設施，加強對南海爭議島礁嘅實質行政管轄同人口定居。此舉亦意喺向外界展示島上生活環境日趨成熟。",
+   "src": [
+    {
+     "n": "SCMP",
+     "g": "scmp",
+     "o": 0,
+     "u": "https://www.scmp.com/news/china/diplomacy/article/3380073/beijings-south-china-sea-outpost-reports-rising-number-pupils-only-school",
+     "p": "南海永興島永興學校開辦四年級，學生增至66人，島上淡水及網絡設施獲改善。"
+    }
+   ],
+   "pub": "2027-01-01T19:00-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/270101-W15.jpg",
+    "cap": "三沙市升旗儀式",
+    "by": "China News Service",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%B2%99%E5%8D%87%E6%97%97%E4%BB%AA%E5%BC%8F.png",
+    "w": 640,
+    "h": 359
+   },
+   "q": [
+    "Woody Island South China Sea",
+    "Sansha City"
+   ],
+   "rel": null,
+   "check": "單一來源（SCMP）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101w16",
+   "sid": "270101-W16",
+   "tab": "world",
+   "title": "美國解密情報指古巴無人機項目　主要依賴中國提供技術",
+   "summary": "美國政府公布解密情報報告，指古巴喺發展軍用無人機系統方面，主要依賴中國提供嘅技術支援。美方此舉正值兩國關係緊張加劇之際。",
+   "why": "",
+   "impact": "l",
+   "detail": "報告指出古巴嘅無人機項目獲得中國技術協助。早前美方亦曾指控伊朗與古巴無人機項目有關連。古巴方面目前正面臨經濟困難同美國嘅制裁壓力。",
+   "analysis": "美國披露相關情報，意喺指控中國喺西半球擴展軍事影響力。呢項指控可能成為美方對古巴同中國採取進一步制裁嘅藉口。",
+   "src": [
+    {
+     "n": "法國國際廣播電台",
+     "g": "rfi",
+     "o": 0,
+     "u": "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20270101-%E7%BE%8E%E5%9C%8B%E6%83%85%E5%A0%B1%E9%83%A8%E9%96%80-%E5%8F%A4%E5%B7%B4%E5%92%8C%E5%B0%BC%E5%8A%A0%E6%8B%89%E7%93%9C%E4%BE%9D%E8%B3%B4%E4%B8%AD%E5%9C%8B%E6%8F%90%E4%BE%9B%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%8A%80%E8%A1%93",
+     "p": "美國解密報告指出古巴軍用無人機系統主要依賴中國技術。"
+    }
+   ],
+   "pub": "2027-01-01T15:31-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Military drone",
+    "US State Department"
+   ],
+   "rel": null,
+   "check": "單一來源（法國國際廣播電台）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101v06",
+   "sid": "270101-V06",
+   "tab": "richmond",
+   "title": "象限儀座流星雨將迎高峰　大溫 1 月 3 至 4 日可觀賞",
+   "summary": "年度其中一場最矚目嘅象限儀座流星雨（Quadrantid meteor shower）即將喺大溫地區迎來高峰期。流星雨由 12 月 12 日持續活躍至 1 月 12 日，並會喺 2027 年 1 月 3 日至 4 日達到最高峰。",
+   "why": "",
+   "impact": "l",
+   "detail": "據報道指，市民可以參考觀測貼士同前往太空中心參與相關活動。",
+   "analysis": "由於一月初大溫往往多雲多雨，能否順利睇到流星雨好視乎當晚天色清唔清朗。即使天氣唔理想，太空中心舉辦嘅相關活動亦為本地家庭提供多一個去處。",
+   "src": [
+    {
+     "n": "Vancouver Is Awesome",
+     "g": "glacier",
+     "o": 0,
+     "u": "https://www.vancouverisawesome.com/local-weather/one-of-the-years-best-meteor-showers-is-about-to-peak-in-metro-vancouver-13187430",
+     "p": "象限儀座流星雨活躍期為 12 月 12 日至 1 月 12 日，並將於 1 月 3 日至 4 日喺大溫迎來高峰。"
+    }
+   ],
+   "pub": "2027-01-01T18:45-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "Quadrantid meteor shower",
+    "meteor shower night sky",
+    "H.R. MacMillan Space Centre Vancouver"
+   ],
+   "rel": null,
+   "check": "單一來源（Vancouver Is Awesome）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101b01",
+   "sid": "270101-B01",
+   "tab": "bc",
+   "title": "卑詩省迎 2027 年首批元旦嬰兒　兩院午夜正齊迎新生命",
+   "summary": "根據卑詩省府公布，全省首批 2027 年元旦嬰兒喺 1 月 1 日 00:00 出世。其中一名男嬰喺 New Westminster 嘅 Royal Columbian Hospital 誕生，重 6 磅 4 安士，另一名嬰兒則喺 B.C. Women's Hospital 出世。",
+   "why": "",
+   "impact": "l",
+   "detail": "Fraser Health 亦喺社交平台分享更多消息，透露喺 Royal Columbian Hospital 迎來男嬰嘅一對父母感到好自豪。至於另一名於 00:00 誕生嘅元旦寶寶，則喺 B.C. Women's Hospital 順利出世。",
+   "analysis": "每年元旦零時正誕生嘅新生嬰兒都係省內新年傳統焦點，為社區帶嚟喜慶氣氛。隨住新一年展開，省內醫院產科同醫護人員喺節日期間繼續維持運作，確保母嬰安全。",
+   "src": [
+    {
+     "n": "Daily Hive",
+     "g": "dailyhive",
+     "o": 0,
+     "u": "https://dailyhive.com/vancouver/bc-first-new-years-baby-2027",
+     "p": "卑詩省府及 Fraser Health 公布，2027 年首批元旦嬰兒於 1 月 1 日 00:00 分別喺 Royal Columbian Hospital 同 B.C. Women's Hospital 出世。"
+    }
+   ],
+   "pub": "2027-01-01T15:10-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [],
+   "rel": null,
+   "check": "單一來源（Daily Hive）",
+   "single": 1
+  },
+  {
+   "id": "s-270101t11",
+   "sid": "270101-T11",
+   "tab": "tech",
+   "title": "中國浮空風電完成萬米試驗　充氦平台駐空破萬米",
+   "summary": "據報中國「雲川 10000」浮空風電項目喺西藏完成萬米級驗證試驗，最大駐空海拔達 10,017 米，刷新繫留浮空器穩定駐空高度紀錄。系統用充氦平台托起發電機上高空捕風，再經電纜傳電返地面，今次試驗檢驗咗穩定性同收集風場數據，但冇講期間有冇實際發電或者併網。",
+   "why": "",
+   "impact": "l",
+   "detail": "呢個 10,017 米數字係海拔高度，而唔係離地高度，試驗同時採集海拔 4,000 米至 10,000 米高度層嘅風場參數同氣象數據，畀日後改良技術用。新研製嘅發電機重量已降到幾百公斤，至於向山區同海島供電就仲係未來構想。構造方面，報道參考另一套浮空風電系統 S1500，主氣囊同環翼形成巨型涵道，等比地面強勁穩定幾倍嘅高空風驅動葉輪。北京日報 2025 年 9 月曾指呢類系統毋須建大噸位塔筒，比傳統陸上風機可慳 40% 材料、每度電成本跌 30%，但冇交代計算基準。央視新聞就話，今次階段性驗證咗高空風力發電嘅工程可行性。",
+   "analysis": "今次測試主要驗證高空駐留穩定性同收集氣象數據，距離真正商業化併網發電仲有相當距離。加上過往提過嘅成本減幅冇披露計算基準，實際效益要等後續實測先知。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2027/01/02/china-floating-wind-test/life-tech/green-2/?utm_source=rss&utm_medium=rss&utm_campaign=china-floating-wind-test",
+     "p": "報道指「雲川 10000」喺西藏完成萬米級驗證試驗，最大駐空海拔達 10,017 米，但未交代有冇實際發電或併網。"
+    }
+   ],
+   "pub": "2027-01-01T19:00-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "wind turbine",
+    "weather balloon",
+    "Tibet plateau"
+   ],
+   "rel": null,
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101t12",
+   "sid": "270101-T12",
+   "tab": "tech",
+   "title": "Switch 2 超頻工具上架　試跑 PC 版 GTA 4 達 60 幀",
+   "summary": "主機改裝玩家 naga 喺 GitHub 發布首個 Switch 2 超頻工具 Ounce-clk，只限已越獄主機用，最高可推 CPU 時脈到 1702 MHz。開發者試過經兼容層跑 PC 版《俠盜獵車手 4》，1440p 大致穩定 60 幀；用模擬器跑 PS3 原版《惡魔之魂》以 1080p 幾乎維持 60 幀。",
+   "why": "",
+   "impact": "l",
+   "detail": "Switch 2 原先手提模式 CPU 時脈係 1100 MHz，底座模式係 998 MHz，GPU 就分別係 561 MHz 同 1007 MHz。Ounce-clk 最高可以將 CPU、GPU 同記憶體時脈分別推高至 1702 MHz、1389 MHz 同 3750 MHz，以底座模式計 CPU 最高設定比原裝高約 7 成。用家要有越獄環境 kaiHEN 1.0.0 或以上版本，同埋自製選單介面 Ultrahand 2.7.0 或以上版本先用得。開發者測試《俠盜獵車手 4》時用兼容層 Autorun 轉換 x86/x64 遊戲，喺自由城揸車時間中跌到大約 50 幀。",
+   "analysis": "超頻工具展現咗新主機嘅硬件潛力，但始終要先越獄兼大幅拉高時脈，散熱同續航損耗風險會相應增加。對一般玩家嚟講，目前仲屬於小眾改裝玩意。",
+   "src": [
+    {
+     "n": "unwire.hk",
+     "g": "unwire",
+     "o": 0,
+     "u": "https://unwire.hk/2027/01/02/switch-2-ounce-clk-overclock/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=switch-2-ounce-clk-overclock",
+     "p": "Ounce-clk 首個版本發布，可令已越獄 Switch 2 底座 CPU 時脈升約 7 成並提升模擬測試表現。"
+    }
+   ],
+   "pub": "2027-01-01T18:03-07:00",
+   "updated": "",
+   "photo": {
+    "f": "img/news/270101-T12.jpg",
+    "cap": "手提模式下的任天堂Switch 2",
+    "by": "Crisco 1492",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
+    "w": 640,
+    "h": 289
+   },
+   "q": [
+    "Nintendo Switch",
+    "handheld game console",
+    "circuit board"
+   ],
+   "rel": null,
+   "check": "單一來源（unwire.hk）",
+   "single": 1,
+   "tried": 1
+  },
+  {
+   "id": "s-270101x06",
+   "sid": "270101-X06",
+   "tab": "cyber",
+   "title": "針對 iOS 27 漏洞利用鏈現身　經 Safari 免互動感染",
+   "summary": "iVerify 同 Report URI 發表新發現，指首個已知針對 iOS 27 嘅漏洞利用鏈 d0wnp0ur 已經出現，並被攻擊者積極使用。黑客透過被入侵嘅網站，經 Apple 嘅 Safari 瀏覽器感染目標，成個過程唔需要用戶有任何互動。",
+   "why": "如果你用緊 iOS 27 同 Safari 上網，應該避免開唔明來歷嘅連結，並密切留意 Apple 有冇推出相關保安更新。",
+   "impact": "m",
+   "detail": "呢套代號叫 d0wnp0ur 嘅漏洞利用代碼，建基於另一套叫 sl0pra1n 嘅漏洞利用鏈。報道話佢具體利用咗 CVE-2026-132519 嘅可用漏洞利用程式。不過目前公開嘅資料節錄未有講 Apple 嘅修補進度，亦未交代具體受影響範圍。",
+   "analysis": "免互動經瀏覽器入侵嘅風險特別高，連謹慎嘅用戶只要睇到受污染網頁都可能中招。Apple 幾時確認漏洞並推送修補程式，將會係最大關鍵。",
+   "src": [
+    {
+     "n": "The Hacker News",
+     "g": "thn",
+     "o": 0,
+     "u": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+     "p": "iVerify 同 Report URI 揭發首個針對 iOS 27 嘅免互動漏洞利用鏈 d0wnp0ur，正經被入侵網站同 Safari 活躍攻擊目標。"
+    }
+   ],
+   "pub": "2027-01-01T18:52-07:00",
+   "updated": "",
+   "photo": null,
+   "q": [
+    "iPhone",
+    "Apple Safari",
+    "smartphone cybersecurity"
+   ],
+   "rel": null,
+   "check": "單一來源（The Hacker News）",
+   "single": 1,
+   "tried": 1
   }
  ],
  "history": [
@@ -11433,7 +11977,93 @@
   "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": "2027-01-01",
   "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/": "2027-01-01",
   "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/": "2027-01-01",
-  "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776": "2027-01-01"
+  "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883747-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883743-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883741-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883740-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883737-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883729-20270102.htm": "2027-01-01",
+  "https://www.info.gov.hk/gia/general/202701/02/P2027010200200.htm": "2027-01-01",
+  "https://www.info.gov.hk/gia/general/202701/02/P2027010200069.htm": "2027-01-01",
+  "https://hongkongfp.com/2027/01/02/explainer-hong-kongs-national-security-crackdown-month-78/": "2027-01-01",
+  "https://www.scmp.com/opinion/world-opinion/article/3379557/why-britain-no-position-lecture-hong-kong": "2027-01-01",
+  "https://www.scmp.com/news/hong-kong/education/article/3380091/blonde-and-barbie-parents-demands-shape-preschool-english-teacher-hiring": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883746-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883744-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883738-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883735-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883732-20270102.htm": "2027-01-01",
+  "https://news.rthk.hk/rthk/ch/component/k2/1883728-20270102.htm": "2027-01-01",
+  "https://www.scmp.com/news/china/diplomacy/article/3380073/beijings-south-china-sea-outpost-reports-rising-number-pupils-only-school": "2027-01-01",
+  "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia": "2027-01-01",
+  "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations": "2027-01-01",
+  "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump": "2027-01-01",
+  "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction": "2027-01-01",
+  "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis": "2027-01-01",
+  "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure": "2027-01-01",
+  "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss": "2027-01-01",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss": "2027-01-01",
+  "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran": "2027-01-01",
+  "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas": "2027-01-01",
+  "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020037.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020035.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020034.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020032.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020031.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020030.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020028.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020026.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020025.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020022.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020019.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020017.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020016.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020015.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020013.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020011.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020010.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020008.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020007.aspx": "2027-01-01",
+  "https://www.cna.com.tw/news/aopl/202701020006.aspx": "2027-01-01",
+  "https://www.rfi.fr/tw/%E5%B0%88%E6%AC%84%E6%AA%A2%E7%B4%A2/%E6%B3%95%E5%9C%8B%E4%B8%96%E7%95%8C%E5%A0%B1/20270101-%E4%B8%AD%E5%9C%8B%E9%9B%BB%E5%8B%95%E9%A3%9B%E6%A9%9F%E5%8F%96%E5%BE%97%E7%9A%84%E7%AA%81%E7%A0%B4%EF%BC%8C%E9%9C%87%E5%8B%95%E4%BA%86%E5%85%A8%E7%90%83%E8%88%AA%E7%A9%BA%E6%A5%AD": "2027-01-01",
+  "https://www.rfi.fr/tw/%E5%9C%8B%E9%9A%9B/20270101-%E7%BE%8E%E5%9C%8B%E6%83%85%E5%A0%B1%E9%83%A8%E9%96%80-%E5%8F%A4%E5%B7%B4%E5%92%8C%E5%B0%BC%E5%8A%A0%E6%8B%89%E7%93%9C%E4%BE%9D%E8%B3%B4%E4%B8%AD%E5%9C%8B%E6%8F%90%E4%BE%9B%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%8A%80%E8%A1%93": "2027-01-01",
+  "https://www.rfi.fr/tw/%E7%A4%BE%E6%9C%83/20270101-%E5%8D%B0%E6%8E%A7%E5%85%8B%E4%BB%80%E7%B1%B3%E7%88%BE%E9%9B%AA%E5%B4%A9%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B8%E5%8D%87%E8%87%B372%E4%BA%BA": "2027-01-01",
+  "https://www.vancouverisawesome.com/local-weather/one-of-the-years-best-meteor-showers-is-about-to-peak-in-metro-vancouver-13187430": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/nhl-roundup-stamkos-scores-in-5th-round-of-shootout-as-predators-beat-panthers-4-3-13187821": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/hughes-scores-twice-adds-assist-to-power-wild-past-penguins-5-2-13187822": "2027-01-01",
+  "https://www.vancouverisawesome.com/world-news/us-and-israel-launch-joint-campaign-against-iran-as-unpopular-war-intensifies-anew-13187566": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/nhl-players-union-files-grievance-after-nikita-kucherovs-suspension-by-lightning-13187750": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/canada-moves-schultz-to-top-power-play-unit-ahead-of-quarterfinal-clash-with-slovakia-13187610": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/celebrinis-point-streak-ends-as-flyers-top-sharks-2-1-to-halt-3-game-slide-13187705": "2027-01-01",
+  "https://www.vancouverisawesome.com/the-mix/police-probe-suspected-targeted-bc-home-invasion-13187702": "2027-01-01",
+  "https://www.vancouverisawesome.com/bc-news/police-probe-suspected-targeted-bc-home-invasion-13187700": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-news/manitoba-workers-compensation-board-hit-by-cyberattack-personal-information-exposed-13187591": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/moore-commesso-help-chicago-blackhawks-beat-boston-bruins-3-2-13187611": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/immanuel-quickley-back-for-raptors-versus-clippers-jakob-poeltl-out-13187609": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/calgary-flames-sign-ahl-winger-alex-gallant-to-one-year-contract-13187567": "2027-01-01",
+  "https://www.vancouverisawesome.com/national-sports/steven-stamkos-scores-shootout-winner-as-predators-defeat-panthers-4-3-13187568": "2027-01-01",
+  "https://dailyhive.com/vancouver/bc-first-new-years-baby-2027": "2027-01-01",
+  "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html": "2027-01-01",
+  "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories": "2027-01-01",
+  "https://unwire.hk/2027/01/02/china-floating-wind-test/life-tech/green-2/?utm_source=rss&utm_medium=rss&utm_campaign=china-floating-wind-test": "2027-01-01",
+  "https://unwire.hk/2027/01/02/switch-2-ounce-clk-overclock/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=switch-2-ounce-clk-overclock": "2027-01-01",
+  "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html": "2027-01-01"
  },
  "incidents": [
   {
@@ -16708,6 +17338,11 @@
    "t": "2027-01-01 15:13",
    "v": 177.9,
    "chg": 10.0
+  },
+  {
+   "t": "2027-01-01 19:55",
+   "v": 177.9,
+   "chg": 10.0
   }
  ],
  "hsi": [
@@ -16725,25 +17360,26 @@
   }
  ],
  "comments": {
-  "hk": "去年訪港旅客破5,549萬創疫後新高，同時政府喺元旦加強打擊包裹阻街、另類煙及破邊洲違規，全面整頓市容旅遊秩序。",
-  "world": "古巴局勢升溫美軍部署次輪打擊，北半球多國受暴風雪夾擊，新年伊始全球局勢與天候皆動盪。",
-  "richmond": "溫哥華失蹤長者平安尋回兼有新電車即將載客，Brentwood 大型戶外名店則宣佈月尾結業。",
-  "canada": "特朗普正式向加國客車揮動三成半關稅大棒，汽車業界同工會齊聲批評措施損人不利己。",
-  "finance": "英國撤離駐伊朗使館人員，Trump 據報考慮軍事打擊，中東地緣風險成為焦點。",
-  "tech": "AI 需求推高記憶體成本，Google 上調 Pixel 11 售價；另外為 AI 代理設計嘅 Blood 冒起。",
-  "cyber": "Plaud 證實遭入侵，用戶錄音同摘要恐外洩；Anthropic 亦補充曾誤傳位置資料予第三方。"
+  "hk": "社區藥物名冊運作順暢，警方提醒防範假冒網站，特區政府籌劃回歸三十周年活動。",
+  "world": "美以對伊朗發動大規模聯合空襲局勢急劇升級，中國商飛電動客機完成首飛。",
+  "richmond": "今日大溫焦點落喺民生工資同交通安排，警方亦正調查懷疑針對性入屋行劫案，而流星雨將於週末迎來高峰。",
+  "canada": "加國踏入 2027 年多項新規生效，美方加徵本國客車關稅至三成半同聯邦遙距工作守則備受關注。",
+  "finance": "美以向伊朗發動新空襲，雖然美股元旦休市，但場外油價急升、比特幣下跌，復市後波動值得留意。",
+  "tech": "中國浮空風電完成萬米級駐空試驗，另外 Switch 2 越獄超頻工具上架可試跑 PC 版大作。",
+  "cyber": "首個已知針對 iOS 27 嘅免互動漏洞利用鏈 d0wnp0ur 現身，經被入侵網站同 Safari 活躍攻擊目標。",
+  "bc": "卑詩省踏入 2027 年即迎來首批元旦嬰兒，分別喺兩間醫院於凌晨零時正誕生。"
  },
  "cache": {
   "wx": {
    "now": {
-    "t": 8,
-    "f": 5,
-    "h": 80,
-    "w": 11,
-    "g": 20,
-    "i": "⛅",
-    "s": "間中多雲",
-    "at": "15:15"
+    "t": 3,
+    "f": 0,
+    "h": 81,
+    "w": 7,
+    "g": 7,
+    "i": "☀️",
+    "s": "天晴",
+    "at": "20:00"
    },
    "days": [
     {
@@ -16760,18 +17396,18 @@
      "d": "2027-01-02",
      "i": "☁️",
      "s": "多雲",
-     "hi": 7,
-     "lo": 3,
-     "p": 9,
+     "hi": 8,
+     "lo": 1,
+     "p": 6,
      "sr": "09:07",
      "ss": "17:26"
     },
     {
      "d": "2027-01-03",
      "i": "🌧️",
-     "s": "驟雨",
+     "s": "有雨",
      "hi": 6,
-     "lo": 1,
+     "lo": 3,
      "p": 100,
      "sr": "09:06",
      "ss": "17:27"
@@ -16779,39 +17415,39 @@
     {
      "d": "2027-01-04",
      "i": "🌧️",
-     "s": "密毛毛雨",
+     "s": "有雨",
      "hi": 6,
      "lo": 2,
-     "p": 87,
+     "p": 85,
      "sr": "09:06",
      "ss": "17:28"
     },
     {
      "d": "2027-01-05",
-     "i": "🌦️",
-     "s": "細雨",
+     "i": "🌧️",
+     "s": "有雨",
      "hi": 6,
-     "lo": 3,
-     "p": 95,
+     "lo": 4,
+     "p": 98,
      "sr": "09:06",
      "ss": "17:29"
     },
     {
      "d": "2027-01-06",
-     "i": "🌧️",
-     "s": "有雨",
+     "i": "🌦️",
+     "s": "細雨",
      "hi": 9,
      "lo": 4,
-     "p": 93,
+     "p": 94,
      "sr": "09:06",
      "ss": "17:30"
     },
     {
      "d": "2027-01-07",
-     "i": "🌧️",
-     "s": "有雨",
-     "hi": 10,
-     "lo": 3,
+     "i": "🌦️",
+     "s": "驟雨",
+     "hi": 8,
+     "lo": 2,
      "p": 87,
      "sr": "09:06",
      "ss": "17:32"
@@ -16820,69 +17456,69 @@
      "d": "2027-01-08",
      "i": "🌦️",
      "s": "毛毛雨",
-     "hi": 9,
-     "lo": 4,
-     "p": 79,
+     "hi": 8,
+     "lo": 3,
+     "p": 89,
      "sr": "09:05",
      "ss": "17:33"
     },
     {
      "d": "2027-01-09",
-     "i": "🌦️",
-     "s": "驟雨",
-     "hi": 8,
-     "lo": 4,
-     "p": 69,
+     "i": "🌧️",
+     "s": "密毛毛雨",
+     "hi": 5,
+     "lo": 3,
+     "p": 74,
      "sr": "09:05",
      "ss": "17:34"
     },
     {
      "d": "2027-01-10",
      "i": "🌦️",
-     "s": "微雨",
+     "s": "毛毛雨",
      "hi": 7,
-     "lo": 3,
-     "p": 51,
+     "lo": 4,
+     "p": 65,
      "sr": "09:04",
      "ss": "17:35"
     },
     {
      "d": "2027-01-11",
      "i": "🌧️",
-     "s": "密毛毛雨",
-     "hi": 4,
-     "lo": 2,
-     "p": 68,
+     "s": "驟雨",
+     "hi": 6,
+     "lo": 4,
+     "p": 79,
      "sr": "09:04",
      "ss": "17:37"
     },
     {
      "d": "2027-01-12",
-     "i": "🌦️",
-     "s": "細雨",
-     "hi": 5,
-     "lo": 4,
-     "p": 63,
+     "i": "🌧️",
+     "s": "驟雨",
+     "hi": 7,
+     "lo": 3,
+     "p": 72,
      "sr": "09:03",
      "ss": "17:38"
     },
     {
      "d": "2027-01-13",
-     "i": "🌦️",
-     "s": "微雨",
-     "hi": 8,
-     "lo": 4,
-     "p": 52,
+     "i": "🌧️",
+     "s": "有雨",
+     "hi": 7,
+     "lo": 3,
+     "p": 69,
      "sr": "09:03",
      "ss": "17:39"
     },
     {
      "d": "2027-01-14",
-     "i": "🌧️",
-     "s": "密毛毛雨",
-     "hi": 7,
+     "i": "🌦️",
+     "s": "細雨",
+     "hi": 5,
      "lo": 4,
-     "p": 52,
+     "p": 45,
      "sr": "09:02",
      "ss": "17:41"
     }
@@ -16896,10 +17532,10 @@
    }
   ],
   "hk": {
-   "t": 15,
-   "h": 54,
+   "t": 17,
+   "h": 50,
    "i": "⛅",
-   "at": "2027-01-02 06:00",
+   "at": "2027-01-02 11:00",
    "sr": "07:03",
    "ss": "17:51",
    "warn": [
@@ -16913,7 +17549,7 @@
      "i": "❄️",
      "hi": 17,
      "lo": 14,
-     "s": "大致多雲及乾燥。早晚相當清涼。日間部分時間天色明朗",
+     "s": "天氣清涼。大致多雲及乾燥。下午部分時間天色明朗",
      "p": "低"
     },
     {
@@ -17909,10 +18545,6 @@
   ],
   "btc": [
    [
-    "2026-12-22 17:00",
-    48022.25674403499
-   ],
-   [
     "2026-12-23 17:00",
     47005.32981073412
    ],
@@ -17949,8 +18581,12 @@
     49330.542998565
    ],
    [
-    "2027-01-01 15:21",
-    47908.555259740155
+    "2027-01-01 17:00",
+    47342.683435352636
+   ],
+   [
+    "2027-01-01 20:06",
+    47135.39268183648
    ]
   ],
   "boc": [
@@ -21153,7 +21789,7 @@
   ]
  ],
  "built": {
-  "data": "2027-01-01T15:13-07:00",
-  "full": "2027-01-01T15:13-07:00"
+  "data": "2027-01-01T19:55-07:00",
+  "full": "2027-01-01T19:55-07:00"
  }
 }
